@@ -1,0 +1,556 @@
+{
+  "frames": {
+    "room15_bath_mat_A": {
+      "frame": {
+        "x": 836,
+        "y": 314,
+        "w": 159,
+        "h": 120
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 159,
+        "h": 120
+      },
+      "sourceSize": {
+        "w": 159,
+        "h": 120
+      }
+    },
+    "room15_bath_mat_B": {
+      "frame": {
+        "x": 997,
+        "y": 314,
+        "w": 166,
+        "h": 119
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 166,
+        "h": 119
+      },
+      "sourceSize": {
+        "w": 166,
+        "h": 119
+      }
+    },
+    "room15_bath_mat_C": {
+      "frame": {
+        "x": 663,
+        "y": 314,
+        "w": 171,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 171,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 171,
+        "h": 122
+      }
+    },
+    "room15_eucalyptus_bundle_A": {
+      "frame": {
+        "x": 597,
+        "y": 314,
+        "w": 64,
+        "h": 123
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 123
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 123
+      }
+    },
+    "room15_eucalyptus_bundle_B": {
+      "frame": {
+        "x": 544,
+        "y": 314,
+        "w": 51,
+        "h": 129
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 51,
+        "h": 129
+      },
+      "sourceSize": {
+        "w": 51,
+        "h": 129
+      }
+    },
+    "room15_eucalyptus_bundle_C": {
+      "frame": {
+        "x": 378,
+        "y": 314,
+        "w": 78,
+        "h": 143
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 78,
+        "h": 143
+      },
+      "sourceSize": {
+        "w": 78,
+        "h": 143
+      }
+    },
+    "room15_linen_stack_A": {
+      "frame": {
+        "x": 1333,
+        "y": 314,
+        "w": 52,
+        "h": 55
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 52,
+        "h": 55
+      },
+      "sourceSize": {
+        "w": 52,
+        "h": 55
+      }
+    },
+    "room15_linen_stack_B": {
+      "frame": {
+        "x": 1387,
+        "y": 314,
+        "w": 51,
+        "h": 51
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 51,
+        "h": 51
+      },
+      "sourceSize": {
+        "w": 51,
+        "h": 51
+      }
+    },
+    "room15_linen_stack_C": {
+      "frame": {
+        "x": 1440,
+        "y": 314,
+        "w": 55,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 55,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 55,
+        "h": 50
+      }
+    },
+    "room15_steam_bench_A": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 265,
+        "h": 312
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 265,
+        "h": 312
+      },
+      "sourceSize": {
+        "w": 265,
+        "h": 312
+      }
+    },
+    "room15_steam_bench_B": {
+      "frame": {
+        "x": 558,
+        "y": 0,
+        "w": 266,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 266,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 266,
+        "h": 288
+      }
+    },
+    "room15_steam_bench_C": {
+      "frame": {
+        "x": 267,
+        "y": 0,
+        "w": 289,
+        "h": 295
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 289,
+        "h": 295
+      },
+      "sourceSize": {
+        "w": 289,
+        "h": 295
+      }
+    },
+    "room15_steam_heater_A": {
+      "frame": {
+        "x": 1924,
+        "y": 0,
+        "w": 106,
+        "h": 167
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 106,
+        "h": 167
+      },
+      "sourceSize": {
+        "w": 106,
+        "h": 167
+      }
+    },
+    "room15_steam_heater_B": {
+      "frame": {
+        "x": 458,
+        "y": 314,
+        "w": 84,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 142
+      }
+    },
+    "room15_steam_heater_C": {
+      "frame": {
+        "x": 0,
+        "y": 314,
+        "w": 107,
+        "h": 159
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 107,
+        "h": 159
+      },
+      "sourceSize": {
+        "w": 107,
+        "h": 159
+      }
+    },
+    "room15_towel_stand_A": {
+      "frame": {
+        "x": 1575,
+        "y": 0,
+        "w": 117,
+        "h": 215
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 117,
+        "h": 215
+      },
+      "sourceSize": {
+        "w": 117,
+        "h": 215
+      }
+    },
+    "room15_towel_stand_B": {
+      "frame": {
+        "x": 1825,
+        "y": 0,
+        "w": 97,
+        "h": 181
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 97,
+        "h": 181
+      },
+      "sourceSize": {
+        "w": 97,
+        "h": 181
+      }
+    },
+    "room15_towel_stand_C": {
+      "frame": {
+        "x": 1694,
+        "y": 0,
+        "w": 129,
+        "h": 210
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 210
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 210
+      }
+    },
+    "room15_treatment_table_A": {
+      "frame": {
+        "x": 1089,
+        "y": 0,
+        "w": 232,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 247
+      }
+    },
+    "room15_treatment_table_B": {
+      "frame": {
+        "x": 1323,
+        "y": 0,
+        "w": 250,
+        "h": 216
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 250,
+        "h": 216
+      },
+      "sourceSize": {
+        "w": 250,
+        "h": 216
+      }
+    },
+    "room15_treatment_table_C": {
+      "frame": {
+        "x": 826,
+        "y": 0,
+        "w": 261,
+        "h": 255
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 261,
+        "h": 255
+      },
+      "sourceSize": {
+        "w": 261,
+        "h": 255
+      }
+    },
+    "room15_water_basin_A": {
+      "frame": {
+        "x": 205,
+        "y": 314,
+        "w": 82,
+        "h": 152
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 82,
+        "h": 152
+      },
+      "sourceSize": {
+        "w": 82,
+        "h": 152
+      }
+    },
+    "room15_water_basin_B": {
+      "frame": {
+        "x": 289,
+        "y": 314,
+        "w": 87,
+        "h": 147
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 87,
+        "h": 147
+      },
+      "sourceSize": {
+        "w": 87,
+        "h": 147
+      }
+    },
+    "room15_water_basin_C": {
+      "frame": {
+        "x": 109,
+        "y": 314,
+        "w": 94,
+        "h": 155
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 94,
+        "h": 155
+      },
+      "sourceSize": {
+        "w": 94,
+        "h": 155
+      }
+    },
+    "room15_wooden_bucket_A": {
+      "frame": {
+        "x": 1278,
+        "y": 314,
+        "w": 53,
+        "h": 83
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 83
+      },
+      "sourceSize": {
+        "w": 53,
+        "h": 83
+      }
+    },
+    "room15_wooden_bucket_B": {
+      "frame": {
+        "x": 1165,
+        "y": 314,
+        "w": 56,
+        "h": 85
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 56,
+        "h": 85
+      },
+      "sourceSize": {
+        "w": 56,
+        "h": 85
+      }
+    },
+    "room15_wooden_bucket_C": {
+      "frame": {
+        "x": 1223,
+        "y": 314,
+        "w": 53,
+        "h": 84
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 84
+      },
+      "sourceSize": {
+        "w": 53,
+        "h": 84
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room15-decor_28e3859e.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 473
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room15-decor"
+  }
+}

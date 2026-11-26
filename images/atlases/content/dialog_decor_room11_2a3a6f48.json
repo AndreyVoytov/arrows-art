@@ -1,0 +1,96 @@
+{
+  "frames": {
+    "room11_airfield": {
+      "frame": {
+        "x": 454,
+        "y": 0,
+        "w": 183,
+        "h": 141
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 141
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 141
+      }
+    },
+    "room11_cellar_plan": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 163
+      }
+    },
+    "room11_detective": {
+      "frame": {
+        "x": 239,
+        "y": 0,
+        "w": 213,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 213,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 213,
+        "h": 142
+      }
+    },
+    "room11_voice_message": {
+      "frame": {
+        "x": 127,
+        "y": 0,
+        "w": 110,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 110,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 163
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room11_2a3a6f48.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 163
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room11"
+  }
+}

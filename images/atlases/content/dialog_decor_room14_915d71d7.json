@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "room14_diver": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 213,
+        "h": 121
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 213,
+        "h": 121
+      },
+      "sourceSize": {
+        "w": 213,
+        "h": 121
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room14_915d71d7.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 121
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room14"
+  }
+}

@@ -1,0 +1,556 @@
+{
+  "frames": {
+    "room11_cat_bed_A": {
+      "frame": {
+        "x": 0,
+        "y": 234,
+        "w": 186,
+        "h": 139
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 139
+      },
+      "sourceSize": {
+        "w": 186,
+        "h": 139
+      }
+    },
+    "room11_cat_bed_B": {
+      "frame": {
+        "x": 1534,
+        "y": 0,
+        "w": 186,
+        "h": 155
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 155
+      },
+      "sourceSize": {
+        "w": 186,
+        "h": 155
+      }
+    },
+    "room11_cat_bed_C": {
+      "frame": {
+        "x": 1722,
+        "y": 0,
+        "w": 186,
+        "h": 149
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 186,
+        "h": 149
+      },
+      "sourceSize": {
+        "w": 186,
+        "h": 149
+      }
+    },
+    "room11_cat_rug_A": {
+      "frame": {
+        "x": 1097,
+        "y": 0,
+        "w": 308,
+        "h": 182
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 308,
+        "h": 182
+      },
+      "sourceSize": {
+        "w": 308,
+        "h": 182
+      }
+    },
+    "room11_cat_rug_B": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 299,
+        "h": 186
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 299,
+        "h": 186
+      },
+      "sourceSize": {
+        "w": 299,
+        "h": 186
+      }
+    },
+    "room11_cat_rug_C": {
+      "frame": {
+        "x": 749,
+        "y": 0,
+        "w": 346,
+        "h": 183
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 346,
+        "h": 183
+      },
+      "sourceSize": {
+        "w": 346,
+        "h": 183
+      }
+    },
+    "room11_cat_tree_A": {
+      "frame": {
+        "x": 298,
+        "y": 0,
+        "w": 148,
+        "h": 206
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 148,
+        "h": 206
+      },
+      "sourceSize": {
+        "w": 148,
+        "h": 206
+      }
+    },
+    "room11_cat_tree_B": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 232
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 232
+      },
+      "sourceSize": {
+        "w": 147,
+        "h": 232
+      }
+    },
+    "room11_cat_tree_C": {
+      "frame": {
+        "x": 149,
+        "y": 0,
+        "w": 147,
+        "h": 227
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 147,
+        "h": 227
+      },
+      "sourceSize": {
+        "w": 147,
+        "h": 227
+      }
+    },
+    "room11_cat_tree_secondary_A": {
+      "frame": {
+        "x": 1910,
+        "y": 0,
+        "w": 125,
+        "h": 140
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 140
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 140
+      }
+    },
+    "room11_cat_tree_secondary_B": {
+      "frame": {
+        "x": 1407,
+        "y": 0,
+        "w": 125,
+        "h": 170
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 125,
+        "h": 170
+      },
+      "sourceSize": {
+        "w": 125,
+        "h": 170
+      }
+    },
+    "room11_cat_tree_secondary_C": {
+      "frame": {
+        "x": 188,
+        "y": 234,
+        "w": 126,
+        "h": 138
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 126,
+        "h": 138
+      },
+      "sourceSize": {
+        "w": 126,
+        "h": 138
+      }
+    },
+    "room11_feeding_station_A": {
+      "frame": {
+        "x": 1207,
+        "y": 234,
+        "w": 102,
+        "h": 90
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 90
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 90
+      }
+    },
+    "room11_feeding_station_B": {
+      "frame": {
+        "x": 856,
+        "y": 234,
+        "w": 102,
+        "h": 101
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 101
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 101
+      }
+    },
+    "room11_feeding_station_C": {
+      "frame": {
+        "x": 1102,
+        "y": 234,
+        "w": 103,
+        "h": 93
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 93
+      }
+    },
+    "room11_flower_planter_A": {
+      "frame": {
+        "x": 770,
+        "y": 234,
+        "w": 84,
+        "h": 113
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 113
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 113
+      }
+    },
+    "room11_flower_planter_B": {
+      "frame": {
+        "x": 684,
+        "y": 234,
+        "w": 84,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 114
+      }
+    },
+    "room11_flower_planter_C": {
+      "frame": {
+        "x": 598,
+        "y": 234,
+        "w": 84,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 116
+      }
+    },
+    "room11_toy_basket_A": {
+      "frame": {
+        "x": 1399,
+        "y": 234,
+        "w": 86,
+        "h": 70
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 70
+      },
+      "sourceSize": {
+        "w": 86,
+        "h": 70
+      }
+    },
+    "room11_toy_basket_B": {
+      "frame": {
+        "x": 1487,
+        "y": 234,
+        "w": 86,
+        "h": 68
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 68
+      },
+      "sourceSize": {
+        "w": 86,
+        "h": 68
+      }
+    },
+    "room11_toy_basket_C": {
+      "frame": {
+        "x": 1311,
+        "y": 234,
+        "w": 86,
+        "h": 74
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 86,
+        "h": 74
+      },
+      "sourceSize": {
+        "w": 86,
+        "h": 74
+      }
+    },
+    "room11_window_perch_A": {
+      "frame": {
+        "x": 316,
+        "y": 234,
+        "w": 139,
+        "h": 132
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 139,
+        "h": 132
+      },
+      "sourceSize": {
+        "w": 139,
+        "h": 132
+      }
+    },
+    "room11_window_perch_B": {
+      "frame": {
+        "x": 457,
+        "y": 234,
+        "w": 139,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 139,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 139,
+        "h": 118
+      }
+    },
+    "room11_window_perch_C": {
+      "frame": {
+        "x": 960,
+        "y": 234,
+        "w": 140,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 140,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 140,
+        "h": 98
+      }
+    },
+    "room11_yarn_ball_A": {
+      "frame": {
+        "x": 1575,
+        "y": 234,
+        "w": 27,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 25
+      }
+    },
+    "room11_yarn_ball_B": {
+      "frame": {
+        "x": 1604,
+        "y": 234,
+        "w": 26,
+        "h": 25
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 25
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 25
+      }
+    },
+    "room11_yarn_ball_C": {
+      "frame": {
+        "x": 1632,
+        "y": 234,
+        "w": 26,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 24
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room11-decor_c760b58c.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 373
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room11-decor"
+  }
+}

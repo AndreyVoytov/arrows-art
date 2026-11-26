@@ -1,0 +1,1786 @@
+{
+  "key": "room13",
+  "background": "room13_room_bg",
+  "backgroundAtlasKey": "rooms_room13-repair",
+  "atlases": [
+    "rooms_room13-repair",
+    "rooms_room13-surfaces",
+    "rooms_room13-decor",
+    "dialog_decor_room13",
+    "characters_kate",
+    "characters_richard",
+    "characters_anna"
+  ],
+  "content": {
+    "actionPointOrder": [
+      "room13_old_herb_crock_right",
+      "room13_old_butcher_cart",
+      "room13_old_harvest_bins",
+      "room13_pay_dialogue1",
+      "room13_old_herb_pot_left",
+      "room13_old_wall_lantern",
+      "room13_old_work_mat_front",
+      "room13_old_sorting_stool",
+      "room13_old_aging_rack",
+      "room13_old_work_mat_rear",
+      "room13_pay_dialogue2",
+      "room13_old_preserving_dresser",
+      "room13_old_picnic_hamper",
+      "room13_old_walls",
+      "room13_old_floor",
+      "room13_floor",
+      "room13_walls",
+      "room13_work_mat_rear",
+      "room13_pay_dialogue3",
+      "room13_work_mat_front",
+      "room13_wall_lantern",
+      "room13_picnic_hamper",
+      "room13_aging_rack",
+      "room13_harvest_bins",
+      "room13_butcher_cart",
+      "room13_pay_dialogue4",
+      "room13_preserving_dresser",
+      "room13_herb_pot_left",
+      "room13_herb_crock_right",
+      "room13_sorting_stool"
+    ]
+  },
+  "allActionPoints": [
+    {
+      "key": "room13_old_floor",
+      "type": "repair",
+      "name_key": "room13_old_floor_loc",
+      "multiobjects": [
+        "room13_old_floor"
+      ],
+      "x": 361,
+      "y": 607,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_walls",
+      "type": "repair",
+      "name_key": "room13_old_walls_loc",
+      "multiobjects": [
+        "room13_old_walls"
+      ],
+      "x": 361.5,
+      "y": 507.5,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_work_mat_rear",
+      "type": "repair",
+      "name_key": "room13_old_work_mat_rear_loc",
+      "multiobjects": [
+        "room13_old_work_mat_rear"
+      ],
+      "x": 551.5,
+      "y": 577.9,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_work_mat_front",
+      "type": "repair",
+      "name_key": "room13_old_work_mat_front_loc",
+      "multiobjects": [
+        "room13_old_work_mat_front"
+      ],
+      "x": 470,
+      "y": 752,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_wall_lantern",
+      "type": "repair",
+      "name_key": "room13_old_wall_lantern_loc",
+      "multiobjects": [
+        "room13_old_wall_lantern"
+      ],
+      "x": 166,
+      "y": 380,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_aging_rack",
+      "type": "repair",
+      "name_key": "room13_old_aging_rack_loc",
+      "multiobjects": [
+        "room13_old_aging_rack"
+      ],
+      "x": 317.5,
+      "y": 416,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_preserving_dresser",
+      "type": "repair",
+      "name_key": "room13_old_preserving_dresser_loc",
+      "multiobjects": [
+        "room13_old_preserving_dresser"
+      ],
+      "x": 567.5,
+      "y": 488.5,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_picnic_hamper",
+      "type": "repair",
+      "name_key": "room13_old_picnic_hamper_loc",
+      "multiobjects": [
+        "room13_old_picnic_hamper"
+      ],
+      "x": 238,
+      "y": 597.5,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_butcher_cart",
+      "type": "repair",
+      "name_key": "room13_old_butcher_cart_loc",
+      "multiobjects": [
+        "room13_old_butcher_cart"
+      ],
+      "x": 419.8,
+      "y": 563.4,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_sorting_stool",
+      "type": "repair",
+      "name_key": "room13_old_sorting_stool_loc",
+      "multiobjects": [
+        "room13_old_sorting_stool"
+      ],
+      "x": 479,
+      "y": 635.5,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_harvest_bins",
+      "type": "repair",
+      "name_key": "room13_old_harvest_bins_loc",
+      "multiobjects": [
+        "room13_old_harvest_bins"
+      ],
+      "x": 594.9,
+      "y": 636.6,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_herb_pot_left",
+      "type": "repair",
+      "name_key": "room13_old_herb_pot_left_loc",
+      "multiobjects": [
+        "room13_old_herb_pot_left"
+      ],
+      "x": 491.5,
+      "y": 332.5,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_old_herb_crock_right",
+      "type": "repair",
+      "name_key": "room13_old_herb_crock_right_loc",
+      "multiobjects": [
+        "room13_old_herb_crock_right"
+      ],
+      "x": 591,
+      "y": 399,
+      "price": 550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_floor",
+      "type": "decor",
+      "name_key": "room13_floor_loc",
+      "multiobjects": [
+        "room13_floor",
+        "room13_floor_variant_2",
+        "room13_floor_variant_3"
+      ],
+      "x": 407.4,
+      "y": 619.4
+    },
+    {
+      "key": "room13_walls",
+      "type": "decor",
+      "name_key": "room13_walls_loc",
+      "multiobjects": [
+        "room13_walls",
+        "room13_walls_variant_2",
+        "room13_walls_variant_3"
+      ],
+      "x": 354.1,
+      "y": 504
+    },
+    {
+      "key": "room13_work_mat_rear",
+      "type": "decor",
+      "name_key": "room13_work_mat_rear_loc",
+      "multiobjects": [
+        "room13_work_mat_rear",
+        "room13_work_mat_rear_variant_2",
+        "room13_work_mat_rear_variant_3"
+      ],
+      "x": 551.5,
+      "y": 577.4
+    },
+    {
+      "key": "room13_work_mat_front",
+      "type": "decor",
+      "name_key": "room13_work_mat_front_loc",
+      "multiobjects": [
+        "room13_work_mat_front",
+        "room13_work_mat_front_variant_2",
+        "room13_work_mat_front_variant_3"
+      ],
+      "x": 470.5,
+      "y": 752
+    },
+    {
+      "key": "room13_wall_lantern",
+      "type": "decor",
+      "name_key": "room13_wall_lantern_loc",
+      "multiobjects": [
+        "room13_wall_lantern",
+        "room13_wall_lantern_variant_2",
+        "room13_wall_lantern_variant_3"
+      ],
+      "x": 165.5,
+      "y": 380
+    },
+    {
+      "key": "room13_aging_rack",
+      "type": "decor",
+      "name_key": "room13_aging_rack_loc",
+      "multiobjects": [
+        "room13_aging_rack",
+        "room13_aging_rack_variant_2",
+        "room13_aging_rack_variant_3"
+      ],
+      "x": 317.5,
+      "y": 415
+    },
+    {
+      "key": "room13_preserving_dresser",
+      "type": "decor",
+      "name_key": "room13_preserving_dresser_loc",
+      "multiobjects": [
+        "room13_preserving_dresser",
+        "room13_preserving_dresser_variant_2",
+        "room13_preserving_dresser_variant_3"
+      ],
+      "x": 567,
+      "y": 489
+    },
+    {
+      "key": "room13_picnic_hamper",
+      "type": "decor",
+      "name_key": "room13_picnic_hamper_loc",
+      "multiobjects": [
+        "room13_picnic_hamper",
+        "room13_picnic_hamper_variant_2",
+        "room13_picnic_hamper_variant_3"
+      ],
+      "x": 238,
+      "y": 597
+    },
+    {
+      "key": "room13_butcher_cart",
+      "type": "decor",
+      "name_key": "room13_butcher_cart_loc",
+      "multiobjects": [
+        "room13_butcher_cart",
+        "room13_butcher_cart_variant_2",
+        "room13_butcher_cart_variant_3"
+      ],
+      "x": 346.5,
+      "y": 579
+    },
+    {
+      "key": "room13_sorting_stool",
+      "type": "decor",
+      "name_key": "room13_sorting_stool_loc",
+      "multiobjects": [
+        "room13_sorting_stool",
+        "room13_sorting_stool_variant_2",
+        "room13_sorting_stool_variant_3"
+      ],
+      "x": 479.5,
+      "y": 635.5
+    },
+    {
+      "key": "room13_harvest_bins",
+      "type": "decor",
+      "name_key": "room13_harvest_bins_loc",
+      "multiobjects": [
+        "room13_harvest_bins",
+        "room13_harvest_bins_variant_2",
+        "room13_harvest_bins_variant_3"
+      ],
+      "x": 594.4,
+      "y": 636.6
+    },
+    {
+      "key": "room13_herb_pot_left",
+      "type": "decor",
+      "name_key": "room13_herb_pot_left_loc",
+      "multiobjects": [
+        "room13_herb_pot_left",
+        "room13_herb_pot_left_variant_2",
+        "room13_herb_pot_left_variant_3"
+      ],
+      "x": 491.5,
+      "y": 332
+    },
+    {
+      "key": "room13_herb_crock_right",
+      "type": "decor",
+      "name_key": "room13_herb_crock_right_loc",
+      "multiobjects": [
+        "room13_herb_crock_right",
+        "room13_herb_crock_right_variant_2",
+        "room13_herb_crock_right_variant_3"
+      ],
+      "x": 591.5,
+      "y": 398
+    },
+    {
+      "key": "room13_pay_dialogue1",
+      "type": "dialog",
+      "dialogId": "room13_d3",
+      "multiobject": "",
+      "price": 550,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room13_pay_dialogue1_loc"
+    },
+    {
+      "key": "room13_pay_dialogue2",
+      "type": "dialog",
+      "dialogId": "room13_d6",
+      "multiobject": "",
+      "price": 550,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room13_pay_dialogue2_loc"
+    },
+    {
+      "key": "room13_pay_dialogue3",
+      "type": "dialog",
+      "dialogId": "room13_d8",
+      "multiobject": "",
+      "price": 550,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room13_pay_dialogue3_loc"
+    },
+    {
+      "key": "room13_pay_dialogue4",
+      "type": "dialog",
+      "dialogId": "room13_d10",
+      "multiobject": "",
+      "price": 550,
+      "priceType": "coins",
+      "x": 358,
+      "y": 700,
+      "name_key": "room13_pay_dialogue4_loc"
+    }
+  ],
+  "allMultiobjects": [
+    {
+      "key": "room13_old_floor",
+      "parts": [
+        "room13_old_floor"
+      ]
+    },
+    {
+      "key": "room13_old_walls",
+      "parts": [
+        "room13_old_walls"
+      ]
+    },
+    {
+      "key": "room13_old_work_mat_rear",
+      "parts": [
+        "room13_old_work_mat_rear"
+      ]
+    },
+    {
+      "key": "room13_old_work_mat_front",
+      "parts": [
+        "room13_old_work_mat_front"
+      ]
+    },
+    {
+      "key": "room13_old_wall_lantern",
+      "parts": [
+        "room13_old_wall_lantern"
+      ]
+    },
+    {
+      "key": "room13_old_aging_rack",
+      "parts": [
+        "room13_old_aging_rack"
+      ]
+    },
+    {
+      "key": "room13_old_preserving_dresser",
+      "parts": [
+        "room13_old_preserving_dresser"
+      ]
+    },
+    {
+      "key": "room13_old_picnic_hamper",
+      "parts": [
+        "room13_old_picnic_hamper"
+      ]
+    },
+    {
+      "key": "room13_old_butcher_cart",
+      "parts": [
+        "room13_old_butcher_cart"
+      ]
+    },
+    {
+      "key": "room13_old_sorting_stool",
+      "parts": [
+        "room13_old_sorting_stool"
+      ]
+    },
+    {
+      "key": "room13_old_harvest_bins",
+      "parts": [
+        "room13_old_harvest_bins"
+      ]
+    },
+    {
+      "key": "room13_old_herb_pot_left",
+      "parts": [
+        "room13_old_herb_pot_left"
+      ]
+    },
+    {
+      "key": "room13_old_herb_crock_right",
+      "parts": [
+        "room13_old_herb_crock_right"
+      ]
+    },
+    {
+      "key": "room13_floor",
+      "parts": [
+        "room13_floor_A"
+      ],
+      "price": 2200,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_floor_variant_2",
+      "parts": [
+        "room13_floor_B"
+      ],
+      "price": 125,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_floor_variant_3",
+      "parts": [
+        "room13_floor_C"
+      ],
+      "price": 2750,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_walls",
+      "parts": [
+        "room13_walls_A"
+      ],
+      "price": 2200,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_walls_variant_2",
+      "parts": [
+        "room13_walls_B"
+      ],
+      "price": 125,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_walls_variant_3",
+      "parts": [
+        "room13_walls_C"
+      ],
+      "price": 2750,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_work_mat_rear",
+      "parts": [
+        "room13_work_mat_rear_A"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_work_mat_rear_variant_2",
+      "parts": [
+        "room13_work_mat_rear_B"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_work_mat_rear_variant_3",
+      "parts": [
+        "room13_work_mat_rear_C"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_work_mat_front",
+      "parts": [
+        "room13_work_mat_front_A"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_work_mat_front_variant_2",
+      "parts": [
+        "room13_work_mat_front_B"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_work_mat_front_variant_3",
+      "parts": [
+        "room13_work_mat_front_C"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_wall_lantern",
+      "parts": [
+        "room13_wall_lantern_A"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_wall_lantern_variant_2",
+      "parts": [
+        "room13_wall_lantern_B"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_wall_lantern_variant_3",
+      "parts": [
+        "room13_wall_lantern_C"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_aging_rack",
+      "parts": [
+        "room13_aging_rack_A"
+      ],
+      "price": 2200,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_aging_rack_variant_2",
+      "parts": [
+        "room13_aging_rack_B"
+      ],
+      "price": 125,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_aging_rack_variant_3",
+      "parts": [
+        "room13_aging_rack_C"
+      ],
+      "price": 2750,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_preserving_dresser",
+      "parts": [
+        "room13_preserving_dresser_A"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_preserving_dresser_variant_2",
+      "parts": [
+        "room13_preserving_dresser_B"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_preserving_dresser_variant_3",
+      "parts": [
+        "room13_preserving_dresser_C"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_picnic_hamper",
+      "parts": [
+        "room13_picnic_hamper_A"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_picnic_hamper_variant_2",
+      "parts": [
+        "room13_picnic_hamper_B"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_picnic_hamper_variant_3",
+      "parts": [
+        "room13_picnic_hamper_C"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_butcher_cart",
+      "parts": [
+        "room13_butcher_cart_A"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_butcher_cart_variant_2",
+      "parts": [
+        "room13_butcher_cart_B"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_butcher_cart_variant_3",
+      "parts": [
+        "room13_butcher_cart_C"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_sorting_stool",
+      "parts": [
+        "room13_sorting_stool_A"
+      ],
+      "price": 1550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_sorting_stool_variant_2",
+      "parts": [
+        "room13_sorting_stool_B"
+      ],
+      "price": 50,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_sorting_stool_variant_3",
+      "parts": [
+        "room13_sorting_stool_C"
+      ],
+      "price": 1240,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_harvest_bins",
+      "parts": [
+        "room13_harvest_bins_A"
+      ],
+      "price": 80,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_harvest_bins_variant_2",
+      "parts": [
+        "room13_harvest_bins_B"
+      ],
+      "price": 1560,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_harvest_bins_variant_3",
+      "parts": [
+        "room13_harvest_bins_C"
+      ],
+      "price": 1950,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_herb_pot_left",
+      "parts": [
+        "room13_herb_pot_left_A"
+      ],
+      "price": 50,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_herb_pot_left_variant_2",
+      "parts": [
+        "room13_herb_pot_left_B"
+      ],
+      "price": 1240,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_herb_pot_left_variant_3",
+      "parts": [
+        "room13_herb_pot_left_C"
+      ],
+      "price": 1550,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_herb_crock_right",
+      "parts": [
+        "room13_herb_crock_right_A"
+      ],
+      "price": 50,
+      "priceType": "diamonds"
+    },
+    {
+      "key": "room13_herb_crock_right_variant_2",
+      "parts": [
+        "room13_herb_crock_right_B"
+      ],
+      "price": 1240,
+      "priceType": "coins"
+    },
+    {
+      "key": "room13_herb_crock_right_variant_3",
+      "parts": [
+        "room13_herb_crock_right_C"
+      ],
+      "price": 1550,
+      "priceType": "coins"
+    }
+  ],
+  "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer.",
+  "allParts": [
+    {
+      "key": "room13_old_floor",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 358,
+      "y": 646.5,
+      "angle": null
+    },
+    {
+      "key": "room13_floor_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 358,
+      "y": 646.5,
+      "angle": null
+    },
+    {
+      "key": "room13_floor_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 358,
+      "y": 646.5,
+      "angle": null
+    },
+    {
+      "key": "room13_floor_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 358,
+      "y": 646.5,
+      "angle": null
+    },
+    {
+      "key": "room13_old_walls",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 359.5,
+      "y": 428,
+      "angle": null
+    },
+    {
+      "key": "room13_old_work_mat_rear",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 531.5,
+      "y": 612.5,
+      "angle": 0
+    },
+    {
+      "key": "room13_old_work_mat_front",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 470,
+      "y": 708,
+      "angle": 135
+    },
+    {
+      "key": "room13_old_wall_lantern",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 166,
+      "y": 380,
+      "angle": 135
+    },
+    {
+      "key": "room13_old_aging_rack",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 317.5,
+      "y": 416,
+      "angle": 225
+    },
+    {
+      "key": "room13_old_preserving_dresser",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 567.5,
+      "y": 488.5,
+      "angle": 0
+    },
+    {
+      "key": "room13_old_picnic_hamper",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 238,
+      "y": 597.5,
+      "angle": 0
+    },
+    {
+      "key": "room13_old_butcher_cart",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 350,
+      "y": 580,
+      "angle": 0
+    },
+    {
+      "key": "room13_old_sorting_stool",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 479,
+      "y": 643.5,
+      "angle": 0
+    },
+    {
+      "key": "room13_old_harvest_bins",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 588,
+      "y": 633.5,
+      "angle": 135
+    },
+    {
+      "key": "room13_old_herb_pot_left",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 491.5,
+      "y": 332.5,
+      "angle": 0
+    },
+    {
+      "key": "room13_old_herb_crock_right",
+      "type": "repair",
+      "atlas_name": "rooms_room13-repair",
+      "x": 637.5,
+      "y": 399,
+      "angle": 0
+    },
+    {
+      "key": "room13_walls_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 359,
+      "y": 427.5,
+      "angle": null
+    },
+    {
+      "key": "room13_walls_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 357,
+      "y": 432,
+      "angle": null
+    },
+    {
+      "key": "room13_walls_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 360,
+      "y": 423.5,
+      "angle": null
+    },
+    {
+      "key": "room13_work_mat_rear_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 531.5,
+      "y": 612,
+      "angle": 180
+    },
+    {
+      "key": "room13_work_mat_rear_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 531.5,
+      "y": 612.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_work_mat_rear_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 531,
+      "y": 612.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_work_mat_front_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 470.5,
+      "y": 708,
+      "angle": 180
+    },
+    {
+      "key": "room13_work_mat_front_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 469.5,
+      "y": 708,
+      "angle": 180
+    },
+    {
+      "key": "room13_work_mat_front_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 470,
+      "y": 708,
+      "angle": 180
+    },
+    {
+      "key": "room13_wall_lantern_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 165.5,
+      "y": 380,
+      "angle": 315
+    },
+    {
+      "key": "room13_wall_lantern_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 166,
+      "y": 379,
+      "angle": 315
+    },
+    {
+      "key": "room13_wall_lantern_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-surfaces",
+      "x": 166,
+      "y": 380,
+      "angle": 315
+    },
+    {
+      "key": "room13_aging_rack_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 317.5,
+      "y": 415,
+      "angle": 180
+    },
+    {
+      "key": "room13_aging_rack_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 317.5,
+      "y": 416.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_aging_rack_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 317.5,
+      "y": 412.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_preserving_dresser_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 567,
+      "y": 489,
+      "angle": 315
+    },
+    {
+      "key": "room13_preserving_dresser_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 568,
+      "y": 486.5,
+      "angle": 315
+    },
+    {
+      "key": "room13_preserving_dresser_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 567,
+      "y": 485.5,
+      "angle": 315
+    },
+    {
+      "key": "room13_picnic_hamper_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 238,
+      "y": 597,
+      "angle": 180
+    },
+    {
+      "key": "room13_picnic_hamper_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 237.5,
+      "y": 591,
+      "angle": 180
+    },
+    {
+      "key": "room13_picnic_hamper_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 238.5,
+      "y": 593,
+      "angle": 180
+    },
+    {
+      "key": "room13_butcher_cart_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 350.5,
+      "y": 579,
+      "angle": 180
+    },
+    {
+      "key": "room13_butcher_cart_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 350,
+      "y": 577.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_butcher_cart_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 350,
+      "y": 579,
+      "angle": 180
+    },
+    {
+      "key": "room13_sorting_stool_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 479.5,
+      "y": 643.5,
+      "angle": 45
+    },
+    {
+      "key": "room13_sorting_stool_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 478,
+      "y": 639,
+      "angle": 45
+    },
+    {
+      "key": "room13_sorting_stool_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 479.5,
+      "y": 638,
+      "angle": 45
+    },
+    {
+      "key": "room13_harvest_bins_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 588.5,
+      "y": 632,
+      "angle": 180
+    },
+    {
+      "key": "room13_harvest_bins_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 588,
+      "y": 634,
+      "angle": 180
+    },
+    {
+      "key": "room13_harvest_bins_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 587.5,
+      "y": 628.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_herb_pot_left_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 491.5,
+      "y": 332,
+      "angle": 180
+    },
+    {
+      "key": "room13_herb_pot_left_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 491.5,
+      "y": 329.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_herb_pot_left_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 492,
+      "y": 329.5,
+      "angle": 180
+    },
+    {
+      "key": "room13_herb_crock_right_A",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 637.5,
+      "y": 398,
+      "angle": 180
+    },
+    {
+      "key": "room13_herb_crock_right_B",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 638,
+      "y": 397,
+      "angle": 180
+    },
+    {
+      "key": "room13_herb_crock_right_C",
+      "type": "decor",
+      "atlas_name": "rooms_room13-decor",
+      "x": 637.5,
+      "y": 400.5,
+      "angle": 180
+    }
+  ],
+  "award": 60,
+  "hasRepair": true,
+  "sourcePsdRevision": "18f31651b69a261348050ce061a3c193e2220aaf65db614966f7442b7d0ff21c",
+  "dialogs": [
+    {
+      "id": "room13_d1",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "on_room_enter",
+          "trigger_key": "room13"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d1_r1",
+          "char_key": "kate",
+          "char_state": "kate_smile",
+          "position": "right",
+          "text_key": "room13_d1_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d1_r2",
+          "char_key": "richard",
+          "char_state": "richard_smile",
+          "position": "left",
+          "text_key": "room13_d1_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d1_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d1_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d1_r4",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "left",
+          "text_key": "room13_d1_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d2",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room13_old_wall_lantern"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d2_r1",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d2_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d2_r2",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d2_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d3",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room13_pay_dialogue1"
+        }
+      ],
+      "award": 15,
+      "replicas": [
+        {
+          "id": "room13_d3_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d3_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d3_r2",
+          "char_key": "richard",
+          "char_state": "richard_smile",
+          "position": "right",
+          "text_key": "room13_d3_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d3_r3",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "room13_d3_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d3_r4",
+          "char_key": "richard",
+          "char_state": "richard_smile",
+          "position": "right",
+          "text_key": "room13_d3_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "diamonds"
+    },
+    {
+      "id": "room13_d4",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room13_old_aging_rack"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d4_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d4_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d4_r2",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d4_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d4_r3",
+          "char_key": "anna",
+          "char_state": "anna_sad",
+          "position": "left",
+          "text_key": "room13_d4_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d5",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room13_old_picnic_hamper"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d5_r1",
+          "char_key": "kate",
+          "char_state": "kate_neutral",
+          "position": "right",
+          "text_key": "room13_d5_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d5_r2",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "left",
+          "text_key": "room13_d5_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d5_r3",
+          "char_key": "kate",
+          "char_state": "kate_smile",
+          "position": "right",
+          "text_key": "room13_d5_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d6",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room13_pay_dialogue2"
+        }
+      ],
+      "award": 15,
+      "replicas": [
+        {
+          "id": "room13_d6_r1",
+          "char_key": "kate",
+          "char_state": "kate_neutral",
+          "position": "right",
+          "text_key": "room13_d6_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d6_r2",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "left",
+          "text_key": "room13_d6_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d6_r3",
+          "char_key": "anna",
+          "char_state": "anna_sad",
+          "position": "left",
+          "text_key": "room13_d6_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d6_r4",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "left",
+          "text_key": "room13_d6_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d6_r5",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d6_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "diamonds"
+    },
+    {
+      "id": "room13_d7",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "on_room_clean",
+          "trigger_key": "room13"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d7_r1",
+          "char_key": "anna",
+          "char_state": "anna_sad",
+          "position": "left",
+          "text_key": "room13_d7_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d7_r2",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d7_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d7_r3",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "room13_d7_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d8",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room13_pay_dialogue3"
+        }
+      ],
+      "award": 15,
+      "replicas": [
+        {
+          "id": "room13_d8_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d8_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d8_r2",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d8_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d8_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d8_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d8_r4",
+          "char_key": "kate",
+          "char_state": "kate_neutral",
+          "position": "right",
+          "text_key": "room13_d8_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d8_r5",
+          "char_key": "anna",
+          "char_state": "anna_sad",
+          "position": "left",
+          "text_key": "room13_d8_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "diamonds"
+    },
+    {
+      "id": "room13_d9",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room13_preserving_dresser"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d9_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d9_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d9_r2",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d9_r2_loc",
+          "decor_key": "room13_apricots",
+          "dialog_decor_atlas": "dialog_decor_room13"
+        },
+        {
+          "id": "room13_d9_r3",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "room13_d9_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d10",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "room13_pay_dialogue4"
+        }
+      ],
+      "award": 15,
+      "replicas": [
+        {
+          "id": "room13_d10_r1",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d10_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d10_r2",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d10_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d10_r3",
+          "char_key": "richard",
+          "char_state": "richard_neutral",
+          "position": "right",
+          "text_key": "room13_d10_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d10_r4",
+          "char_key": "kate",
+          "char_state": "kate_neutral",
+          "position": "right",
+          "text_key": "room13_d10_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d10_r5",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d10_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "diamonds"
+    },
+    {
+      "id": "room13_d11",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "room13_sorting_stool"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d11_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d11_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d11_r2",
+          "char_key": "richard",
+          "char_state": "richard_smile",
+          "position": "right",
+          "text_key": "room13_d11_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d11_r3",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "room13_d11_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "room13_d12",
+      "roomId": "room13",
+      "conditions": [
+        {
+          "trigger_type": "on_room_finished",
+          "trigger_key": "room13"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "room13_d12_r1",
+          "char_key": "anna",
+          "char_state": "anna_sad",
+          "position": "left",
+          "text_key": "room13_d12_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d12_r2",
+          "char_key": "richard",
+          "char_state": "richard_smile",
+          "position": "right",
+          "text_key": "room13_d12_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d12_r3",
+          "char_key": "kate",
+          "char_state": "kate_neutral",
+          "position": "right",
+          "text_key": "room13_d12_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "room13_d12_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "room13_d12_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    }
+  ]
+}

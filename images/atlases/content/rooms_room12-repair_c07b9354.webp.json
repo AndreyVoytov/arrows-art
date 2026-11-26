@@ -1,0 +1,256 @@
+{
+  "frames": {
+    "room12_old_bed": {
+      "frame": {
+        "x": 1444,
+        "y": 0,
+        "w": 305,
+        "h": 247
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 305,
+        "h": 247
+      },
+      "sourceSize": {
+        "w": 305,
+        "h": 247
+      }
+    },
+    "room12_old_computer_desk": {
+      "frame": {
+        "x": 1751,
+        "y": 0,
+        "w": 225,
+        "h": 214
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 225,
+        "h": 214
+      },
+      "sourceSize": {
+        "w": 225,
+        "h": 214
+      }
+    },
+    "room12_old_desk_chair": {
+      "frame": {
+        "x": 1099,
+        "y": 962,
+        "w": 118,
+        "h": 114
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 114
+      },
+      "sourceSize": {
+        "w": 118,
+        "h": 114
+      }
+    },
+    "room12_old_desk_lamp": {
+      "frame": {
+        "x": 1978,
+        "y": 0,
+        "w": 30,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 48
+      }
+    },
+    "room12_old_floor": {
+      "frame": {
+        "x": 0,
+        "y": 962,
+        "w": 720,
+        "h": 410
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 410
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 410
+      }
+    },
+    "room12_old_model_rocket": {
+      "frame": {
+        "x": 2010,
+        "y": 0,
+        "w": 32,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 42
+      }
+    },
+    "room12_old_music_station": {
+      "frame": {
+        "x": 722,
+        "y": 962,
+        "w": 184,
+        "h": 180
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 184,
+        "h": 180
+      },
+      "sourceSize": {
+        "w": 184,
+        "h": 180
+      }
+    },
+    "room12_old_plant": {
+      "frame": {
+        "x": 1313,
+        "y": 962,
+        "w": 76,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 76,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 76,
+        "h": 80
+      }
+    },
+    "room12_old_pouf": {
+      "frame": {
+        "x": 1219,
+        "y": 962,
+        "w": 92,
+        "h": 91
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 91
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 91
+      }
+    },
+    "room12_old_reading_rug": {
+      "frame": {
+        "x": 908,
+        "y": 962,
+        "w": 189,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 189,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 189,
+        "h": 116
+      }
+    },
+    "room12_old_walls": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 720,
+        "h": 484
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 484
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 484
+      }
+    },
+    "room12_room_bg": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 960
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 960
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 960
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room12-repair_c07b9354.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1372
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room12-repair"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "frames": {
+    "room12_city_bag": {
+      "frame": {
+        "x": 249,
+        "y": 0,
+        "w": 183,
+        "h": 161
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 183,
+        "h": 161
+      },
+      "sourceSize": {
+        "w": 183,
+        "h": 161
+      }
+    },
+    "room12_guest_guitar": {
+      "frame": {
+        "x": 93,
+        "y": 0,
+        "w": 154,
+        "h": 163
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 154,
+        "h": 163
+      },
+      "sourceSize": {
+        "w": 154,
+        "h": 163
+      }
+    },
+    "room12_rocket": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 167
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 91,
+        "h": 167
+      },
+      "sourceSize": {
+        "w": 91,
+        "h": 167
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room12_198f5d18.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 167
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room12"
+  }
+}

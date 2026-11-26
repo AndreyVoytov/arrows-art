@@ -1,0 +1,556 @@
+{
+  "frames": {
+    "room12_bed_A": {
+      "frame": {
+        "x": 1333,
+        "y": 0,
+        "w": 308,
+        "h": 226
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 308,
+        "h": 226
+      },
+      "sourceSize": {
+        "w": 308,
+        "h": 226
+      }
+    },
+    "room12_bed_B": {
+      "frame": {
+        "x": 548,
+        "y": 0,
+        "w": 308,
+        "h": 238
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 308,
+        "h": 238
+      },
+      "sourceSize": {
+        "w": 308,
+        "h": 238
+      }
+    },
+    "room12_bed_C": {
+      "frame": {
+        "x": 238,
+        "y": 0,
+        "w": 308,
+        "h": 245
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 308,
+        "h": 245
+      },
+      "sourceSize": {
+        "w": 308,
+        "h": 245
+      }
+    },
+    "room12_computer_desk_A": {
+      "frame": {
+        "x": 1099,
+        "y": 0,
+        "w": 232,
+        "h": 230
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 232,
+        "h": 230
+      },
+      "sourceSize": {
+        "w": 232,
+        "h": 230
+      }
+    },
+    "room12_computer_desk_B": {
+      "frame": {
+        "x": 858,
+        "y": 0,
+        "w": 239,
+        "h": 236
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 239,
+        "h": 236
+      },
+      "sourceSize": {
+        "w": 239,
+        "h": 236
+      }
+    },
+    "room12_computer_desk_C": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 255
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 236,
+        "h": 255
+      },
+      "sourceSize": {
+        "w": 236,
+        "h": 255
+      }
+    },
+    "room12_desk_chair_A": {
+      "frame": {
+        "x": 164,
+        "y": 257,
+        "w": 118,
+        "h": 135
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 135
+      },
+      "sourceSize": {
+        "w": 118,
+        "h": 135
+      }
+    },
+    "room12_desk_chair_B": {
+      "frame": {
+        "x": 284,
+        "y": 257,
+        "w": 118,
+        "h": 130
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 118,
+        "h": 130
+      },
+      "sourceSize": {
+        "w": 118,
+        "h": 130
+      }
+    },
+    "room12_desk_chair_C": {
+      "frame": {
+        "x": 404,
+        "y": 257,
+        "w": 116,
+        "h": 124
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 116,
+        "h": 124
+      },
+      "sourceSize": {
+        "w": 116,
+        "h": 124
+      }
+    },
+    "room12_desk_lamp_A": {
+      "frame": {
+        "x": 1574,
+        "y": 257,
+        "w": 27,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 50
+      }
+    },
+    "room12_desk_lamp_B": {
+      "frame": {
+        "x": 1515,
+        "y": 257,
+        "w": 28,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 28,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 28,
+        "h": 50
+      }
+    },
+    "room12_desk_lamp_C": {
+      "frame": {
+        "x": 1545,
+        "y": 257,
+        "w": 27,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 27,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 27,
+        "h": 50
+      }
+    },
+    "room12_model_rocket_A": {
+      "frame": {
+        "x": 1603,
+        "y": 257,
+        "w": 26,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 26,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 26,
+        "h": 42
+      }
+    },
+    "room12_model_rocket_B": {
+      "frame": {
+        "x": 1658,
+        "y": 257,
+        "w": 24,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 42
+      }
+    },
+    "room12_model_rocket_C": {
+      "frame": {
+        "x": 1631,
+        "y": 257,
+        "w": 25,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 25,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 25,
+        "h": 42
+      }
+    },
+    "room12_music_station_A": {
+      "frame": {
+        "x": 1643,
+        "y": 0,
+        "w": 165,
+        "h": 175
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 165,
+        "h": 175
+      },
+      "sourceSize": {
+        "w": 165,
+        "h": 175
+      }
+    },
+    "room12_music_station_B": {
+      "frame": {
+        "x": 0,
+        "y": 257,
+        "w": 162,
+        "h": 149
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 162,
+        "h": 149
+      },
+      "sourceSize": {
+        "w": 162,
+        "h": 149
+      }
+    },
+    "room12_music_station_C": {
+      "frame": {
+        "x": 1810,
+        "y": 0,
+        "w": 160,
+        "h": 157
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 160,
+        "h": 157
+      },
+      "sourceSize": {
+        "w": 160,
+        "h": 157
+      }
+    },
+    "room12_plant_A": {
+      "frame": {
+        "x": 1119,
+        "y": 257,
+        "w": 64,
+        "h": 107
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 107
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 107
+      }
+    },
+    "room12_plant_B": {
+      "frame": {
+        "x": 1056,
+        "y": 257,
+        "w": 61,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 61,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 61,
+        "h": 108
+      }
+    },
+    "room12_plant_C": {
+      "frame": {
+        "x": 1972,
+        "y": 0,
+        "w": 64,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 108
+      }
+    },
+    "room12_pouf_A": {
+      "frame": {
+        "x": 1185,
+        "y": 257,
+        "w": 104,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 104,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 104,
+        "h": 98
+      }
+    },
+    "room12_pouf_B": {
+      "frame": {
+        "x": 1396,
+        "y": 257,
+        "w": 117,
+        "h": 93
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 117,
+        "h": 93
+      },
+      "sourceSize": {
+        "w": 117,
+        "h": 93
+      }
+    },
+    "room12_pouf_C": {
+      "frame": {
+        "x": 1291,
+        "y": 257,
+        "w": 103,
+        "h": 98
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 103,
+        "h": 98
+      },
+      "sourceSize": {
+        "w": 103,
+        "h": 98
+      }
+    },
+    "room12_reading_rug_A": {
+      "frame": {
+        "x": 522,
+        "y": 257,
+        "w": 182,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 182,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 182,
+        "h": 118
+      }
+    },
+    "room12_reading_rug_B": {
+      "frame": {
+        "x": 880,
+        "y": 257,
+        "w": 174,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 174,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 174,
+        "h": 117
+      }
+    },
+    "room12_reading_rug_C": {
+      "frame": {
+        "x": 706,
+        "y": 257,
+        "w": 172,
+        "h": 118
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 172,
+        "h": 118
+      },
+      "sourceSize": {
+        "w": 172,
+        "h": 118
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room12-decor_024f945c.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 406
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room12-decor"
+  }
+}

@@ -144,6 +144,17 @@
       ],
       "updatedAt": "2026-10-09T21:00:02.679141+00:00"
     },
+    "characters_richard": {
+      "sourceDir": "images/characters/richard",
+      "digest": "3e3bd8716ca4c97842b794d53d3ddb206bfc2cf82b7e364eed9b01063173bff8",
+      "outputs": [
+        "images/atlases/content/characters_richard_3e3bd871.png",
+        "images/atlases/content/characters_richard_3e3bd871.webp",
+        "images/atlases/content/characters_richard_3e3bd871.json",
+        "images/atlases/content/characters_richard_3e3bd871.webp.json"
+      ],
+      "updatedAt": "2026-11-21T22:01:28.235317+00:00"
+    },
     "characters_robert": {
       "sourceDir": "images/characters/robert",
       "digest": "dffdfca13902d1b8192aee657afb6753796ea39b5b75296179c34b4f7b3ed16d",
@@ -209,6 +220,61 @@
         "images/atlases/content/dialog_decor_room10_ee217aa7.webp.json"
       ],
       "updatedAt": "2026-10-23T21:43:27.177228+00:00"
+    },
+    "dialog_decor_room11": {
+      "sourceDir": "images/dialog_decor/room11",
+      "digest": "2a3a6f484168754009b4bb562257508a794bd9bc9df8b559a7b5268cff855b74",
+      "outputs": [
+        "images/atlases/content/dialog_decor_room11_2a3a6f48.png",
+        "images/atlases/content/dialog_decor_room11_2a3a6f48.webp",
+        "images/atlases/content/dialog_decor_room11_2a3a6f48.json",
+        "images/atlases/content/dialog_decor_room11_2a3a6f48.webp.json"
+      ],
+      "updatedAt": "2026-11-22T23:18:04.352049+00:00"
+    },
+    "dialog_decor_room12": {
+      "sourceDir": "images/dialog_decor/room12",
+      "digest": "198f5d187d44cf7e9d643364d9efefe1b8c1b9a8380a7d9632bd9c4704489a3e",
+      "outputs": [
+        "images/atlases/content/dialog_decor_room12_198f5d18.png",
+        "images/atlases/content/dialog_decor_room12_198f5d18.webp",
+        "images/atlases/content/dialog_decor_room12_198f5d18.json",
+        "images/atlases/content/dialog_decor_room12_198f5d18.webp.json"
+      ],
+      "updatedAt": "2026-11-22T23:18:07.218048+00:00"
+    },
+    "dialog_decor_room13": {
+      "sourceDir": "images/dialog_decor/room13",
+      "digest": "7a15b37f2cacaadf75ae90779f6ed39f22150d2b8694c25c959b823a99dd1542",
+      "outputs": [
+        "images/atlases/content/dialog_decor_room13_7a15b37f.png",
+        "images/atlases/content/dialog_decor_room13_7a15b37f.webp",
+        "images/atlases/content/dialog_decor_room13_7a15b37f.json",
+        "images/atlases/content/dialog_decor_room13_7a15b37f.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:16.196819+00:00"
+    },
+    "dialog_decor_room14": {
+      "sourceDir": "images/dialog_decor/room14",
+      "digest": "915d71d791f3689bc7f0d0f70e8f62175d4f677a215b25262de1e8b929ea4585",
+      "outputs": [
+        "images/atlases/content/dialog_decor_room14_915d71d7.png",
+        "images/atlases/content/dialog_decor_room14_915d71d7.webp",
+        "images/atlases/content/dialog_decor_room14_915d71d7.json",
+        "images/atlases/content/dialog_decor_room14_915d71d7.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:17.998745+00:00"
+    },
+    "dialog_decor_room15": {
+      "sourceDir": "images/dialog_decor/room15",
+      "digest": "f4fbbbdcb9748f8673eace0e234d114d77aab49cdd5c68aa138f202cd4046f1b",
+      "outputs": [
+        "images/atlases/content/dialog_decor_room15_f4fbbbdc.png",
+        "images/atlases/content/dialog_decor_room15_f4fbbbdc.webp",
+        "images/atlases/content/dialog_decor_room15_f4fbbbdc.json",
+        "images/atlases/content/dialog_decor_room15_f4fbbbdc.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:20.471574+00:00"
     },
     "dialog_decor_room2": {
       "sourceDir": "images/dialog_decor/room2",
@@ -322,14 +388,14 @@
     },
     "event_intro_black_friday": {
       "sourceDir": "images/event_intro/black_friday",
-      "digest": "bee83a8ba1be3038e202fcd2deca64c340d06ec514f7c7c058c9b92eae813368",
+      "digest": "179f66ac1353388ec6cbf4e843b9c4190574019e838df4c695f6204b0f71166e",
       "outputs": [
-        "images/atlases/content/event_intro_black_friday_bee83a8b.png",
-        "images/atlases/content/event_intro_black_friday_bee83a8b.webp",
-        "images/atlases/content/event_intro_black_friday_bee83a8b.json",
-        "images/atlases/content/event_intro_black_friday_bee83a8b.webp.json"
+        "images/atlases/content/event_intro_black_friday_179f66ac.png",
+        "images/atlases/content/event_intro_black_friday_179f66ac.webp",
+        "images/atlases/content/event_intro_black_friday_179f66ac.json",
+        "images/atlases/content/event_intro_black_friday_179f66ac.webp.json"
       ],
-      "updatedAt": "2026-11-19T22:44:47.566363+00:00"
+      "updatedAt": "2026-11-26T08:36:06.601944+00:00"
     },
     "event_intro_halloween": {
       "sourceDir": "images/event_intro/halloween",
@@ -462,6 +528,61 @@
         "images/atlases/content/offer_room10_set_fa22f77e.webp.json"
       ],
       "updatedAt": "2026-10-21T14:43:07.976083+00:00"
+    },
+    "offer_room11_set": {
+      "sourceDir": "images/offer/room11_set",
+      "digest": "80a92e23e7d5829cf2c7c139e46be9fda19e0a694cd7b4764199bde423fcf43e",
+      "outputs": [
+        "images/atlases/content/offer_room11_set_80a92e23.png",
+        "images/atlases/content/offer_room11_set_80a92e23.webp",
+        "images/atlases/content/offer_room11_set_80a92e23.json",
+        "images/atlases/content/offer_room11_set_80a92e23.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:29.417515+00:00"
+    },
+    "offer_room12_set": {
+      "sourceDir": "images/offer/room12_set",
+      "digest": "39caea3e722fa61a04732939a46383a8f3f89e3a97b764db4b5d198ff376979f",
+      "outputs": [
+        "images/atlases/content/offer_room12_set_39caea3e.png",
+        "images/atlases/content/offer_room12_set_39caea3e.webp",
+        "images/atlases/content/offer_room12_set_39caea3e.json",
+        "images/atlases/content/offer_room12_set_39caea3e.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:38.690335+00:00"
+    },
+    "offer_room13_set": {
+      "sourceDir": "images/offer/room13_set",
+      "digest": "f12d5ab603548bb11b67e49b4fa2d441f1ff6ae58a6304af753e30c598dfafc4",
+      "outputs": [
+        "images/atlases/content/offer_room13_set_f12d5ab6.png",
+        "images/atlases/content/offer_room13_set_f12d5ab6.webp",
+        "images/atlases/content/offer_room13_set_f12d5ab6.json",
+        "images/atlases/content/offer_room13_set_f12d5ab6.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:48.174571+00:00"
+    },
+    "offer_room14_set": {
+      "sourceDir": "images/offer/room14_set",
+      "digest": "af8a24495b6dd9b0320c4d0c884befa2149971acdf36668d315926ba342d30a3",
+      "outputs": [
+        "images/atlases/content/offer_room14_set_af8a2449.png",
+        "images/atlases/content/offer_room14_set_af8a2449.webp",
+        "images/atlases/content/offer_room14_set_af8a2449.json",
+        "images/atlases/content/offer_room14_set_af8a2449.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:48:58.471220+00:00"
+    },
+    "offer_room15_set": {
+      "sourceDir": "images/offer/room15_set",
+      "digest": "ef424f8c0c7e77ef97d1289dcd847b2bd99ad33950143a2758a5ec977bbac8ef",
+      "outputs": [
+        "images/atlases/content/offer_room15_set_ef424f8c.png",
+        "images/atlases/content/offer_room15_set_ef424f8c.webp",
+        "images/atlases/content/offer_room15_set_ef424f8c.json",
+        "images/atlases/content/offer_room15_set_ef424f8c.webp.json"
+      ],
+      "updatedAt": "2026-11-21T21:49:06.431380+00:00"
     },
     "offer_room2_set": {
       "sourceDir": "images/offer/room2_set",
@@ -616,6 +737,171 @@
         "images/atlases/content/rooms_room10-surfaces_da20b40b.webp.json"
       ],
       "updatedAt": "2026-10-09T20:48:16.867722+00:00"
+    },
+    "rooms_room11-decor": {
+      "sourceDir": "images/rooms/room11-decor",
+      "digest": "c760b58c3022b0fc9dcf192d95932deea65aaa09b68d390026449a53ad42ec69",
+      "outputs": [
+        "images/atlases/content/rooms_room11-decor_c760b58c.png",
+        "images/atlases/content/rooms_room11-decor_c760b58c.webp",
+        "images/atlases/content/rooms_room11-decor_c760b58c.json",
+        "images/atlases/content/rooms_room11-decor_c760b58c.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:29:03.686340+00:00"
+    },
+    "rooms_room11-repair": {
+      "sourceDir": "images/rooms/room11-repair",
+      "digest": "49462b1aa4e5f103db8bdd5f510ffdf5a9db180e85068c530fd695d425f8cc2d",
+      "outputs": [
+        "images/atlases/content/rooms_room11-repair_49462b1a.png",
+        "images/atlases/content/rooms_room11-repair_49462b1a.webp",
+        "images/atlases/content/rooms_room11-repair_49462b1a.json",
+        "images/atlases/content/rooms_room11-repair_49462b1a.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:38:11.684503+00:00"
+    },
+    "rooms_room11-surfaces": {
+      "sourceDir": "images/rooms/room11-surfaces",
+      "digest": "106e1200935c9e90f8dcdf9c21dc240a9c7ac291e7f9042c2ead37ed7a1e8558",
+      "outputs": [
+        "images/atlases/content/rooms_room11-surfaces_106e1200.png",
+        "images/atlases/content/rooms_room11-surfaces_106e1200.webp",
+        "images/atlases/content/rooms_room11-surfaces_106e1200.json",
+        "images/atlases/content/rooms_room11-surfaces_106e1200.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:38:20.704887+00:00"
+    },
+    "rooms_room12-decor": {
+      "sourceDir": "images/rooms/room12-decor",
+      "digest": "024f945c67c4eb74034132de278613e8f81d8f841e2c569d03b9956af5115405",
+      "outputs": [
+        "images/atlases/content/rooms_room12-decor_024f945c.png",
+        "images/atlases/content/rooms_room12-decor_024f945c.webp",
+        "images/atlases/content/rooms_room12-decor_024f945c.json",
+        "images/atlases/content/rooms_room12-decor_024f945c.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:29:34.834397+00:00"
+    },
+    "rooms_room12-repair": {
+      "sourceDir": "images/rooms/room12-repair",
+      "digest": "c07b935410f45d6e300a1c95d9e4b50aee1698137f7555ea9762517675baf6c8",
+      "outputs": [
+        "images/atlases/content/rooms_room12-repair_c07b9354.png",
+        "images/atlases/content/rooms_room12-repair_c07b9354.webp",
+        "images/atlases/content/rooms_room12-repair_c07b9354.json",
+        "images/atlases/content/rooms_room12-repair_c07b9354.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:29:44.547801+00:00"
+    },
+    "rooms_room12-surfaces": {
+      "sourceDir": "images/rooms/room12-surfaces",
+      "digest": "8b4233cf692978d21d63270b0ef84cebb44d7aa1851d2f2f04113a0bb1a79e92",
+      "outputs": [
+        "images/atlases/content/rooms_room12-surfaces_8b4233cf.png",
+        "images/atlases/content/rooms_room12-surfaces_8b4233cf.webp",
+        "images/atlases/content/rooms_room12-surfaces_8b4233cf.json",
+        "images/atlases/content/rooms_room12-surfaces_8b4233cf.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:29:54.464396+00:00"
+    },
+    "rooms_room13-decor": {
+      "sourceDir": "images/rooms/room13-decor",
+      "digest": "4ed789b1bca92e891a32ddf8d44c0ddb05eb6dc7751fa0883847cd93ac91c8ca",
+      "outputs": [
+        "images/atlases/content/rooms_room13-decor_4ed789b1.png",
+        "images/atlases/content/rooms_room13-decor_4ed789b1.webp",
+        "images/atlases/content/rooms_room13-decor_4ed789b1.json",
+        "images/atlases/content/rooms_room13-decor_4ed789b1.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:30:07.189394+00:00"
+    },
+    "rooms_room13-repair": {
+      "sourceDir": "images/rooms/room13-repair",
+      "digest": "51c7f9629828a4b2bfc6b9ba19dfc090615918e9767ac934f95019f6d53fcb06",
+      "outputs": [
+        "images/atlases/content/rooms_room13-repair_51c7f962.png",
+        "images/atlases/content/rooms_room13-repair_51c7f962.webp",
+        "images/atlases/content/rooms_room13-repair_51c7f962.json",
+        "images/atlases/content/rooms_room13-repair_51c7f962.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:30:17.779358+00:00"
+    },
+    "rooms_room13-surfaces": {
+      "sourceDir": "images/rooms/room13-surfaces",
+      "digest": "9881ee59cca317ffad652a0d059d936322cc2173dc501faee91a3ae51ce62e84",
+      "outputs": [
+        "images/atlases/content/rooms_room13-surfaces_9881ee59.png",
+        "images/atlases/content/rooms_room13-surfaces_9881ee59.webp",
+        "images/atlases/content/rooms_room13-surfaces_9881ee59.json",
+        "images/atlases/content/rooms_room13-surfaces_9881ee59.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:30:28.900892+00:00"
+    },
+    "rooms_room14-decor": {
+      "sourceDir": "images/rooms/room14-decor",
+      "digest": "1c5131c13a32b3df5902111fd14264b9fac2267c164358372d0d09497f07e496",
+      "outputs": [
+        "images/atlases/content/rooms_room14-decor_1c5131c1.png",
+        "images/atlases/content/rooms_room14-decor_1c5131c1.webp",
+        "images/atlases/content/rooms_room14-decor_1c5131c1.json",
+        "images/atlases/content/rooms_room14-decor_1c5131c1.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:30:39.945742+00:00"
+    },
+    "rooms_room14-repair": {
+      "sourceDir": "images/rooms/room14-repair",
+      "digest": "423fb3dafe9555ec4926ef55d2c8db67c00edb5a687ca113dcdd5657e9ecce95",
+      "outputs": [
+        "images/atlases/content/rooms_room14-repair_423fb3da.png",
+        "images/atlases/content/rooms_room14-repair_423fb3da.webp",
+        "images/atlases/content/rooms_room14-repair_423fb3da.json",
+        "images/atlases/content/rooms_room14-repair_423fb3da.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:30:46.928562+00:00"
+    },
+    "rooms_room14-surfaces": {
+      "sourceDir": "images/rooms/room14-surfaces",
+      "digest": "d62fd61379100468d6cb9de8123e0eb4444b688df3d2106bf4d33e6f53eb249d",
+      "outputs": [
+        "images/atlases/content/rooms_room14-surfaces_d62fd613.png",
+        "images/atlases/content/rooms_room14-surfaces_d62fd613.webp",
+        "images/atlases/content/rooms_room14-surfaces_d62fd613.json",
+        "images/atlases/content/rooms_room14-surfaces_d62fd613.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:30:55.314612+00:00"
+    },
+    "rooms_room15-decor": {
+      "sourceDir": "images/rooms/room15-decor",
+      "digest": "28e3859e2c272b7c12a98d6caee9c42821f80af4ffff0ac1796dbfb3c0079bf6",
+      "outputs": [
+        "images/atlases/content/rooms_room15-decor_28e3859e.png",
+        "images/atlases/content/rooms_room15-decor_28e3859e.webp",
+        "images/atlases/content/rooms_room15-decor_28e3859e.json",
+        "images/atlases/content/rooms_room15-decor_28e3859e.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:31:05.184340+00:00"
+    },
+    "rooms_room15-repair": {
+      "sourceDir": "images/rooms/room15-repair",
+      "digest": "8324e000375294bb54a97c921283c1e4673f75826ea8945bde6342053c1b420f",
+      "outputs": [
+        "images/atlases/content/rooms_room15-repair_8324e000.png",
+        "images/atlases/content/rooms_room15-repair_8324e000.webp",
+        "images/atlases/content/rooms_room15-repair_8324e000.json",
+        "images/atlases/content/rooms_room15-repair_8324e000.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:31:15.172898+00:00"
+    },
+    "rooms_room15-surfaces": {
+      "sourceDir": "images/rooms/room15-surfaces",
+      "digest": "b73560ea26ec3e12f3dfdcc93be22f5939ccd4080c3dc7adf5a52c2089114f9f",
+      "outputs": [
+        "images/atlases/content/rooms_room15-surfaces_b73560ea.png",
+        "images/atlases/content/rooms_room15-surfaces_b73560ea.webp",
+        "images/atlases/content/rooms_room15-surfaces_b73560ea.json",
+        "images/atlases/content/rooms_room15-surfaces_b73560ea.webp.json"
+      ],
+      "updatedAt": "2026-11-23T07:31:26.154438+00:00"
     },
     "rooms_room2-decor": {
       "sourceDir": "images/rooms/room2-decor",
@@ -949,25 +1235,25 @@
     },
     "ui_room_preview": {
       "sourceDir": "images/ui/room_preview",
-      "digest": "b515678cd043f37e77956e4438e96d1e85306a0c686092e9820805a040ecbf68",
+      "digest": "7e49f64cc6f9a2e79ee4744d78d8c3cc129564e6a763a415c09d65b2d5350801",
       "outputs": [
-        "images/atlases/content/ui_room_preview_b515678c.png",
-        "images/atlases/content/ui_room_preview_b515678c.webp",
-        "images/atlases/content/ui_room_preview_b515678c.json",
-        "images/atlases/content/ui_room_preview_b515678c.webp.json"
+        "images/atlases/content/ui_room_preview_7e49f64c.png",
+        "images/atlases/content/ui_room_preview_7e49f64c.webp",
+        "images/atlases/content/ui_room_preview_7e49f64c.json",
+        "images/atlases/content/ui_room_preview_7e49f64c.webp.json"
       ],
-      "updatedAt": "2026-10-19T00:19:54.608113+00:00"
+      "updatedAt": "2026-11-23T07:31:36.019772+00:00"
     },
     "ui_shop": {
       "sourceDir": "images/ui/shop",
-      "digest": "9ccbb492bd793d2ab2988cd54baf78a2acb60424c803bcbee16da1230967f2b3",
+      "digest": "9bf8baa0aa6218ed0d8dcbb6d9704582c9770adf10bebf837f7424e5795c4887",
       "outputs": [
-        "images/atlases/ui/ui_shop_9ccbb492.png",
-        "images/atlases/ui/ui_shop_9ccbb492.webp",
-        "images/atlases/ui/ui_shop_9ccbb492.json",
-        "images/atlases/ui/ui_shop_9ccbb492.webp.json"
+        "images/atlases/ui/ui_shop_9bf8baa0.png",
+        "images/atlases/ui/ui_shop_9bf8baa0.webp",
+        "images/atlases/ui/ui_shop_9bf8baa0.json",
+        "images/atlases/ui/ui_shop_9bf8baa0.webp.json"
       ],
-      "updatedAt": "2026-11-17T00:30:25.443565+00:00"
+      "updatedAt": "2026-11-21T21:52:53.009074+00:00"
     }
   }
 }

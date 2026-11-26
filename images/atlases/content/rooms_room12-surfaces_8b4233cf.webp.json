@@ -1,0 +1,136 @@
+{
+  "frames": {
+    "room12_floor_A": {
+      "frame": {
+        "x": 722,
+        "y": 963,
+        "w": 720,
+        "h": 410
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 410
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 410
+      }
+    },
+    "room12_floor_B": {
+      "frame": {
+        "x": 0,
+        "y": 963,
+        "w": 720,
+        "h": 410
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 410
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 410
+      }
+    },
+    "room12_floor_C": {
+      "frame": {
+        "x": 722,
+        "y": 486,
+        "w": 720,
+        "h": 410
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 410
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 410
+      }
+    },
+    "room12_walls_A": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 484
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 484
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 484
+      }
+    },
+    "room12_walls_B": {
+      "frame": {
+        "x": 0,
+        "y": 486,
+        "w": 720,
+        "h": 475
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 475
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 475
+      }
+    },
+    "room12_walls_C": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 720,
+        "h": 476
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 476
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 476
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room12-surfaces_8b4233cf.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1373
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room12-surfaces"
+  }
+}

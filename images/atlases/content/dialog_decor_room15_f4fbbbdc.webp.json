@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "room15_bucket": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 213,
+        "h": 167
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 213,
+        "h": 167
+      },
+      "sourceSize": {
+        "w": 213,
+        "h": 167
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_room15_f4fbbbdc.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 256,
+      "h": 167
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/room15"
+  }
+}

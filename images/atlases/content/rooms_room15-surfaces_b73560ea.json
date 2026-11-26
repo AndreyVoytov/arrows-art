@@ -1,0 +1,196 @@
+{
+  "frames": {
+    "room15_floor_A": {
+      "frame": {
+        "x": 714,
+        "y": 1205,
+        "w": 712,
+        "h": 471
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 712,
+        "h": 471
+      },
+      "sourceSize": {
+        "w": 712,
+        "h": 471
+      }
+    },
+    "room15_floor_B": {
+      "frame": {
+        "x": 0,
+        "y": 1205,
+        "w": 712,
+        "h": 471
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 712,
+        "h": 471
+      },
+      "sourceSize": {
+        "w": 712,
+        "h": 471
+      }
+    },
+    "room15_floor_C": {
+      "frame": {
+        "x": 713,
+        "y": 636,
+        "w": 712,
+        "h": 471
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 712,
+        "h": 471
+      },
+      "sourceSize": {
+        "w": 712,
+        "h": 471
+      }
+    },
+    "room15_wall_lantern_A": {
+      "frame": {
+        "x": 1489,
+        "y": 0,
+        "w": 53,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 53,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 53,
+        "h": 72
+      }
+    },
+    "room15_wall_lantern_B": {
+      "frame": {
+        "x": 1544,
+        "y": 0,
+        "w": 50,
+        "h": 53
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 50,
+        "h": 53
+      },
+      "sourceSize": {
+        "w": 50,
+        "h": 53
+      }
+    },
+    "room15_wall_lantern_C": {
+      "frame": {
+        "x": 1440,
+        "y": 0,
+        "w": 47,
+        "h": 80
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 47,
+        "h": 80
+      },
+      "sourceSize": {
+        "w": 47,
+        "h": 80
+      }
+    },
+    "room15_walls_A": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 716,
+        "h": 605
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 605
+      },
+      "sourceSize": {
+        "w": 716,
+        "h": 605
+      }
+    },
+    "room15_walls_B": {
+      "frame": {
+        "x": 0,
+        "y": 636,
+        "w": 711,
+        "h": 567
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 711,
+        "h": 567
+      },
+      "sourceSize": {
+        "w": 711,
+        "h": 567
+      }
+    },
+    "room15_walls_C": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 634
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 634
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 634
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "rooms_room15-surfaces_b73560ea.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 1676
+    },
+    "scale": "1",
+    "sourceDir": "images/rooms/room15-surfaces"
+  }
+}
