@@ -740,14 +740,14 @@
     },
     "rooms_room11-decor": {
       "sourceDir": "images/rooms/room11-decor",
-      "digest": "c760b58c3022b0fc9dcf192d95932deea65aaa09b68d390026449a53ad42ec69",
+      "digest": "aa9810cdbf7f4b9b2653f3c32a56afc07969f84fe0dece1f902b4ee95e30dc13",
       "outputs": [
-        "images/atlases/content/rooms_room11-decor_c760b58c.png",
-        "images/atlases/content/rooms_room11-decor_c760b58c.webp",
-        "images/atlases/content/rooms_room11-decor_c760b58c.json",
-        "images/atlases/content/rooms_room11-decor_c760b58c.webp.json"
+        "images/atlases/content/rooms_room11-decor_aa9810cd.png",
+        "images/atlases/content/rooms_room11-decor_aa9810cd.webp",
+        "images/atlases/content/rooms_room11-decor_aa9810cd.json",
+        "images/atlases/content/rooms_room11-decor_aa9810cd.webp.json"
       ],
-      "updatedAt": "2026-11-23T07:29:03.686340+00:00"
+      "updatedAt": "2026-11-26T20:41:44.041599+00:00"
     },
     "rooms_room11-repair": {
       "sourceDir": "images/rooms/room11-repair",
@@ -762,14 +762,14 @@
     },
     "rooms_room11-surfaces": {
       "sourceDir": "images/rooms/room11-surfaces",
-      "digest": "106e1200935c9e90f8dcdf9c21dc240a9c7ac291e7f9042c2ead37ed7a1e8558",
+      "digest": "2e93db7daa82e0e51b2f140dce594fe2335e0928aab8dbd27cff3f825e33f4fd",
       "outputs": [
-        "images/atlases/content/rooms_room11-surfaces_106e1200.png",
-        "images/atlases/content/rooms_room11-surfaces_106e1200.webp",
-        "images/atlases/content/rooms_room11-surfaces_106e1200.json",
-        "images/atlases/content/rooms_room11-surfaces_106e1200.webp.json"
+        "images/atlases/content/rooms_room11-surfaces_2e93db7d.png",
+        "images/atlases/content/rooms_room11-surfaces_2e93db7d.webp",
+        "images/atlases/content/rooms_room11-surfaces_2e93db7d.json",
+        "images/atlases/content/rooms_room11-surfaces_2e93db7d.webp.json"
       ],
-      "updatedAt": "2026-11-23T07:38:20.704887+00:00"
+      "updatedAt": "2026-11-26T20:41:56.287891+00:00"
     },
     "rooms_room12-decor": {
       "sourceDir": "images/rooms/room12-decor",
@@ -839,14 +839,14 @@
     },
     "rooms_room14-decor": {
       "sourceDir": "images/rooms/room14-decor",
-      "digest": "1c5131c13a32b3df5902111fd14264b9fac2267c164358372d0d09497f07e496",
+      "digest": "2e4554b7416a8622a60cf33f6a6e938a686e67f6700a2505ebe217b86aed1ce9",
       "outputs": [
-        "images/atlases/content/rooms_room14-decor_1c5131c1.png",
-        "images/atlases/content/rooms_room14-decor_1c5131c1.webp",
-        "images/atlases/content/rooms_room14-decor_1c5131c1.json",
-        "images/atlases/content/rooms_room14-decor_1c5131c1.webp.json"
+        "images/atlases/content/rooms_room14-decor_2e4554b7.png",
+        "images/atlases/content/rooms_room14-decor_2e4554b7.webp",
+        "images/atlases/content/rooms_room14-decor_2e4554b7.json",
+        "images/atlases/content/rooms_room14-decor_2e4554b7.webp.json"
       ],
-      "updatedAt": "2026-11-23T07:30:39.945742+00:00"
+      "updatedAt": "2026-11-26T20:51:01.004025+00:00"
     },
     "rooms_room14-repair": {
       "sourceDir": "images/rooms/room14-repair",
@@ -1235,14 +1235,14 @@
     },
     "ui_room_preview": {
       "sourceDir": "images/ui/room_preview",
-      "digest": "7e49f64cc6f9a2e79ee4744d78d8c3cc129564e6a763a415c09d65b2d5350801",
+      "digest": "2f90a6751ac9a2d3e6d2afc0564c33b9998b0bd3b5b269ad3d8e0447a0558128",
       "outputs": [
-        "images/atlases/content/ui_room_preview_7e49f64c.png",
-        "images/atlases/content/ui_room_preview_7e49f64c.webp",
-        "images/atlases/content/ui_room_preview_7e49f64c.json",
-        "images/atlases/content/ui_room_preview_7e49f64c.webp.json"
+        "images/atlases/content/ui_room_preview_2f90a675.png",
+        "images/atlases/content/ui_room_preview_2f90a675.webp",
+        "images/atlases/content/ui_room_preview_2f90a675.json",
+        "images/atlases/content/ui_room_preview_2f90a675.webp.json"
       ],
-      "updatedAt": "2026-11-23T07:31:36.019772+00:00"
+      "updatedAt": "2026-11-26T20:51:16.865785+00:00"
     },
     "ui_shop": {
       "sourceDir": "images/ui/shop",

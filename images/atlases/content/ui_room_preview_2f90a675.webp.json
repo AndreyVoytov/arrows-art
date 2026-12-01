@@ -2,8 +2,8 @@
   "frames": {
     "room10_preview": {
       "frame": {
-        "x": 1258,
-        "y": 1148,
+        "x": 0,
+        "y": 1577,
         "w": 627,
         "h": 285
       },
@@ -22,28 +22,28 @@
     },
     "room11_preview": {
       "frame": {
-        "x": 629,
-        "y": 1148,
-        "w": 627,
-        "h": 285
+        "x": 942,
+        "y": 0,
+        "w": 940,
+        "h": 427
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 627,
-        "h": 285
+        "w": 940,
+        "h": 427
       },
       "sourceSize": {
-        "w": 627,
-        "h": 285
+        "w": 940,
+        "h": 427
       }
     },
     "room12_preview": {
       "frame": {
-        "x": 0,
-        "y": 1148,
+        "x": 1258,
+        "y": 1290,
         "w": 627,
         "h": 285
       },
@@ -62,8 +62,8 @@
     },
     "room13_preview": {
       "frame": {
-        "x": 1258,
-        "y": 861,
+        "x": 629,
+        "y": 1290,
         "w": 627,
         "h": 285
       },
@@ -82,28 +82,28 @@
     },
     "room14_preview": {
       "frame": {
-        "x": 629,
-        "y": 861,
-        "w": 627,
-        "h": 285
+        "x": 0,
+        "y": 0,
+        "w": 940,
+        "h": 427
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 627,
-        "h": 285
+        "w": 940,
+        "h": 427
       },
       "sourceSize": {
-        "w": 627,
-        "h": 285
+        "w": 940,
+        "h": 427
       }
     },
     "room15_preview": {
       "frame": {
         "x": 0,
-        "y": 861,
+        "y": 1290,
         "w": 627,
         "h": 285
       },
@@ -123,7 +123,7 @@
     "room1_preview": {
       "frame": {
         "x": 1258,
-        "y": 574,
+        "y": 1003,
         "w": 627,
         "h": 285
       },
@@ -143,7 +143,7 @@
     "room2_preview": {
       "frame": {
         "x": 629,
-        "y": 574,
+        "y": 1003,
         "w": 627,
         "h": 285
       },
@@ -163,7 +163,7 @@
     "room3_preview": {
       "frame": {
         "x": 0,
-        "y": 574,
+        "y": 1003,
         "w": 627,
         "h": 285
       },
@@ -183,7 +183,7 @@
     "room4_preview": {
       "frame": {
         "x": 1258,
-        "y": 287,
+        "y": 716,
         "w": 627,
         "h": 285
       },
@@ -203,7 +203,7 @@
     "room5_preview": {
       "frame": {
         "x": 629,
-        "y": 287,
+        "y": 716,
         "w": 627,
         "h": 285
       },
@@ -223,7 +223,7 @@
     "room6_preview": {
       "frame": {
         "x": 0,
-        "y": 287,
+        "y": 716,
         "w": 627,
         "h": 285
       },
@@ -243,7 +243,7 @@
     "room7_preview": {
       "frame": {
         "x": 1258,
-        "y": 0,
+        "y": 429,
         "w": 627,
         "h": 285
       },
@@ -263,7 +263,7 @@
     "room8_preview": {
       "frame": {
         "x": 629,
-        "y": 0,
+        "y": 429,
         "w": 627,
         "h": 285
       },
@@ -283,7 +283,7 @@
     "room9_preview": {
       "frame": {
         "x": 0,
-        "y": 0,
+        "y": 429,
         "w": 627,
         "h": 285
       },
@@ -304,11 +304,11 @@
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "ui_room_preview_7e49f64c.webp",
+    "image": "ui_room_preview_2f90a675.webp",
     "format": "RGBA8888",
     "size": {
       "w": 2048,
-      "h": 1433
+      "h": 1862
     },
     "scale": "1",
     "sourceDir": "images/ui/room_preview"

@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Keşke pencereden bana el sallasan!",
   "room11_d10_r5_loc": "Bana söylediğine sevindim.",
   "room12_d6_r6_loc": "Bana gecelemeyle ilgili hiçbir şey söylemedi. Bırakın Alex ve ben konuşalım.",
-  "event_black_friday_d1_r9_loc": "Sizi çok iyi anlıyorum! Gelin, birlikte bir şeyler yapmayı deneyelim."
+  "event_black_friday_d1_r9_loc": "Sizi çok iyi anlıyorum! Gelin, birlikte bir şeyler yapmayı deneyelim.",
+  "ui_reset_progress_text": "İlerlemenizi sıfırlamak istediğinizden emin misiniz?"
 }

@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "要是你能从窗户向我挥手就好了！",
   "room11_d10_r5_loc": "我很高兴你告诉我。",
   "room12_d6_r6_loc": "他没有告诉我任何有关过夜的事情。让亚历克斯和我谈谈。",
-  "event_black_friday_d1_r9_loc": "我太理解您的感受了！我们一起想想能做些什么吧。"
+  "event_black_friday_d1_r9_loc": "我太理解您的感受了！我们一起想想能做些什么吧。",
+  "ui_reset_progress_text": "您确定要重置进度吗？"
 }

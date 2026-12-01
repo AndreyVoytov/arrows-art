@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Dacă ai putea să-mi faci semn de la fereastră!",
   "room11_d10_r5_loc": "Mă bucur că mi-ai spus.",
   "room12_d6_r6_loc": "Nu mi-a spus nimic despre cazarea peste noapte. Lasă-l pe Alex și pe mine să vorbim.",
-  "event_black_friday_d1_r9_loc": "Vă înțeleg perfect! Haideți să vedem ce putem face împreună."
+  "event_black_friday_d1_r9_loc": "Vă înțeleg perfect! Haideți să vedem ce putem face împreună.",
+  "ui_reset_progress_text": "Sigur doriți să vă resetați progresul?"
 }

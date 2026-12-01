@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "¡Si tan sólo pudieras saludarme desde la ventana!",
   "room11_d10_r5_loc": "Me alegro que me lo dijeras.",
   "room12_d6_r6_loc": "No me dijo nada sobre la pernoctación. Deja que Alex y yo hablemos.",
-  "event_black_friday_d1_r9_loc": "¡La comprendo perfectamente! Veamos qué podemos hacer juntas."
+  "event_black_friday_d1_r9_loc": "¡La comprendo perfectamente! Veamos qué podemos hacer juntas.",
+  "ui_reset_progress_text": "¿Estás seguro de que quieres restablecer tu progreso?"
 }

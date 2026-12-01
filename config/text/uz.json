@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "O‘shanda derazadan menga qo‘l siltab qo‘ysangiz edi!",
   "room11_d10_r5_loc": "Menga aytganingizdan xursandman.",
   "room12_d6_r6_loc": "U menga tunash haqida hech narsa aytmadi. Aleks va men gaplashaylik.",
-  "event_black_friday_d1_r9_loc": "Sizni juda yaxshi tushunaman! Keling, birgalikda biror narsa qilib ko‘raylik."
+  "event_black_friday_d1_r9_loc": "Sizni juda yaxshi tushunaman! Keling, birgalikda biror narsa qilib ko‘raylik.",
+  "ui_reset_progress_text": "Haqiqatan ham o‘yinni boshidan boshlamoqchimisiz?"
 }

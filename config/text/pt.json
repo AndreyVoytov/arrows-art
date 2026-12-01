@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Se ao menos você pudesse acenar para mim da janela, então!",
   "room11_d10_r5_loc": "Estou feliz que você me contou.",
   "room12_d6_r6_loc": "Ele não me contou nada sobre a pernoite. Deixe Alex e eu conversar.",
-  "event_black_friday_d1_r9_loc": "Entendo muito bem o que você está sentindo! Vamos ver o que podemos fazer juntas."
+  "event_black_friday_d1_r9_loc": "Entendo muito bem o que você está sentindo! Vamos ver o que podemos fazer juntas.",
+  "ui_reset_progress_text": "Tem certeza de que deseja redefinir seu progresso?"
 }

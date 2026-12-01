@@ -2,10 +2,10 @@
   "frames": {
     "room11_cat_bed_A": {
       "frame": {
-        "x": 0,
-        "y": 234,
+        "x": 1316,
+        "y": 0,
         "w": 186,
-        "h": 139
+        "h": 152
       },
       "rotated": false,
       "trimmed": false,
@@ -13,19 +13,19 @@
         "x": 0,
         "y": 0,
         "w": 186,
-        "h": 139
+        "h": 152
       },
       "sourceSize": {
         "w": 186,
-        "h": 139
+        "h": 152
       }
     },
     "room11_cat_bed_B": {
       "frame": {
-        "x": 1534,
-        "y": 0,
+        "x": 550,
+        "y": 228,
         "w": 186,
-        "h": 155
+        "h": 127
       },
       "rotated": false,
       "trimmed": false,
@@ -33,19 +33,19 @@
         "x": 0,
         "y": 0,
         "w": 186,
-        "h": 155
+        "h": 127
       },
       "sourceSize": {
         "w": 186,
-        "h": 155
+        "h": 127
       }
     },
     "room11_cat_bed_C": {
       "frame": {
-        "x": 1722,
+        "x": 1504,
         "y": 0,
         "w": 186,
-        "h": 149
+        "h": 148
       },
       "rotated": false,
       "trimmed": false,
@@ -53,91 +53,91 @@
         "x": 0,
         "y": 0,
         "w": 186,
-        "h": 149
+        "h": 148
       },
       "sourceSize": {
         "w": 186,
-        "h": 149
+        "h": 148
       }
     },
     "room11_cat_rug_A": {
       "frame": {
-        "x": 1097,
+        "x": 738,
         "y": 0,
-        "w": 308,
-        "h": 182
+        "w": 287,
+        "h": 165
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 308,
-        "h": 182
+        "w": 287,
+        "h": 165
       },
       "sourceSize": {
-        "w": 308,
-        "h": 182
+        "w": 287,
+        "h": 165
       }
     },
     "room11_cat_rug_B": {
       "frame": {
-        "x": 448,
+        "x": 1027,
         "y": 0,
-        "w": 299,
-        "h": 186
+        "w": 287,
+        "h": 164
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 299,
-        "h": 186
+        "w": 287,
+        "h": 164
       },
       "sourceSize": {
-        "w": 299,
-        "h": 186
+        "w": 287,
+        "h": 164
       }
     },
     "room11_cat_rug_C": {
       "frame": {
-        "x": 749,
+        "x": 447,
         "y": 0,
-        "w": 346,
-        "h": 183
+        "w": 289,
+        "h": 166
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 346,
-        "h": 183
+        "w": 289,
+        "h": 166
       },
       "sourceSize": {
-        "w": 346,
-        "h": 183
+        "w": 289,
+        "h": 166
       }
     },
     "room11_cat_tree_A": {
       "frame": {
-        "x": 298,
+        "x": 149,
         "y": 0,
-        "w": 148,
-        "h": 206
+        "w": 147,
+        "h": 204
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 148,
-        "h": 206
+        "w": 147,
+        "h": 204
       },
       "sourceSize": {
-        "w": 148,
-        "h": 206
+        "w": 147,
+        "h": 204
       }
     },
     "room11_cat_tree_B": {
@@ -145,7 +145,7 @@
         "x": 0,
         "y": 0,
         "w": 147,
-        "h": 232
+        "h": 226
       },
       "rotated": false,
       "trimmed": false,
@@ -153,19 +153,19 @@
         "x": 0,
         "y": 0,
         "w": 147,
-        "h": 232
+        "h": 226
       },
       "sourceSize": {
         "w": 147,
-        "h": 232
+        "h": 226
       }
     },
     "room11_cat_tree_C": {
       "frame": {
-        "x": 149,
+        "x": 298,
         "y": 0,
         "w": 147,
-        "h": 227
+        "h": 200
       },
       "rotated": false,
       "trimmed": false,
@@ -173,19 +173,19 @@
         "x": 0,
         "y": 0,
         "w": 147,
-        "h": 227
+        "h": 200
       },
       "sourceSize": {
         "w": 147,
-        "h": 227
+        "h": 200
       }
     },
     "room11_cat_tree_secondary_A": {
       "frame": {
-        "x": 1910,
+        "x": 1692,
         "y": 0,
         "w": 125,
-        "h": 140
+        "h": 145
       },
       "rotated": false,
       "trimmed": false,
@@ -193,19 +193,19 @@
         "x": 0,
         "y": 0,
         "w": 125,
-        "h": 140
+        "h": 145
       },
       "sourceSize": {
         "w": 125,
-        "h": 140
+        "h": 145
       }
     },
     "room11_cat_tree_secondary_B": {
       "frame": {
-        "x": 1407,
+        "x": 1819,
         "y": 0,
         "w": 125,
-        "h": 170
+        "h": 141
       },
       "rotated": false,
       "trimmed": false,
@@ -213,79 +213,79 @@
         "x": 0,
         "y": 0,
         "w": 125,
-        "h": 170
+        "h": 141
       },
       "sourceSize": {
         "w": 125,
-        "h": 170
+        "h": 141
       }
     },
     "room11_cat_tree_secondary_C": {
       "frame": {
-        "x": 188,
-        "y": 234,
-        "w": 126,
-        "h": 138
+        "x": 0,
+        "y": 228,
+        "w": 125,
+        "h": 140
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 126,
-        "h": 138
+        "w": 125,
+        "h": 140
       },
       "sourceSize": {
-        "w": 126,
-        "h": 138
+        "w": 125,
+        "h": 140
       }
     },
     "room11_feeding_station_A": {
       "frame": {
-        "x": 1207,
-        "y": 234,
-        "w": 102,
-        "h": 90
+        "x": 910,
+        "y": 228,
+        "w": 103,
+        "h": 85
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 102,
-        "h": 90
+        "w": 103,
+        "h": 85
       },
       "sourceSize": {
-        "w": 102,
-        "h": 90
+        "w": 103,
+        "h": 85
       }
     },
     "room11_feeding_station_B": {
       "frame": {
-        "x": 856,
-        "y": 234,
-        "w": 102,
-        "h": 101
+        "x": 1296,
+        "y": 228,
+        "w": 103,
+        "h": 71
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 102,
-        "h": 101
+        "w": 103,
+        "h": 71
       },
       "sourceSize": {
-        "w": 102,
-        "h": 101
+        "w": 103,
+        "h": 71
       }
     },
     "room11_feeding_station_C": {
       "frame": {
-        "x": 1102,
-        "y": 234,
+        "x": 1015,
+        "y": 228,
         "w": 103,
-        "h": 93
+        "h": 76
       },
       "rotated": false,
       "trimmed": false,
@@ -293,19 +293,19 @@
         "x": 0,
         "y": 0,
         "w": 103,
-        "h": 93
+        "h": 76
       },
       "sourceSize": {
         "w": 103,
-        "h": 93
+        "h": 76
       }
     },
     "room11_flower_planter_A": {
       "frame": {
-        "x": 770,
-        "y": 234,
+        "x": 738,
+        "y": 228,
         "w": 84,
-        "h": 113
+        "h": 115
       },
       "rotated": false,
       "trimmed": false,
@@ -313,19 +313,19 @@
         "x": 0,
         "y": 0,
         "w": 84,
-        "h": 113
+        "h": 115
       },
       "sourceSize": {
         "w": 84,
-        "h": 113
+        "h": 115
       }
     },
     "room11_flower_planter_B": {
       "frame": {
-        "x": 684,
-        "y": 234,
+        "x": 824,
+        "y": 228,
         "w": 84,
-        "h": 114
+        "h": 104
       },
       "rotated": false,
       "trimmed": false,
@@ -333,19 +333,19 @@
         "x": 0,
         "y": 0,
         "w": 84,
-        "h": 114
+        "h": 104
       },
       "sourceSize": {
         "w": 84,
-        "h": 114
+        "h": 104
       }
     },
     "room11_flower_planter_C": {
       "frame": {
-        "x": 598,
-        "y": 234,
+        "x": 1946,
+        "y": 0,
         "w": 84,
-        "h": 116
+        "h": 115
       },
       "rotated": false,
       "trimmed": false,
@@ -353,19 +353,19 @@
         "x": 0,
         "y": 0,
         "w": 84,
-        "h": 116
+        "h": 115
       },
       "sourceSize": {
         "w": 84,
-        "h": 116
+        "h": 115
       }
     },
     "room11_toy_basket_A": {
       "frame": {
-        "x": 1399,
-        "y": 234,
+        "x": 1208,
+        "y": 228,
         "w": 86,
-        "h": 70
+        "h": 72
       },
       "rotated": false,
       "trimmed": false,
@@ -373,19 +373,19 @@
         "x": 0,
         "y": 0,
         "w": 86,
-        "h": 70
+        "h": 72
       },
       "sourceSize": {
         "w": 86,
-        "h": 70
+        "h": 72
       }
     },
     "room11_toy_basket_B": {
       "frame": {
-        "x": 1487,
-        "y": 234,
+        "x": 1401,
+        "y": 228,
         "w": 86,
-        "h": 68
+        "h": 70
       },
       "rotated": false,
       "trimmed": false,
@@ -393,19 +393,19 @@
         "x": 0,
         "y": 0,
         "w": 86,
-        "h": 68
+        "h": 70
       },
       "sourceSize": {
         "w": 86,
-        "h": 68
+        "h": 70
       }
     },
     "room11_toy_basket_C": {
       "frame": {
-        "x": 1311,
-        "y": 234,
+        "x": 1120,
+        "y": 228,
         "w": 86,
-        "h": 74
+        "h": 72
       },
       "rotated": false,
       "trimmed": false,
@@ -413,19 +413,19 @@
         "x": 0,
         "y": 0,
         "w": 86,
-        "h": 74
+        "h": 72
       },
       "sourceSize": {
         "w": 86,
-        "h": 74
+        "h": 72
       }
     },
     "room11_window_perch_A": {
       "frame": {
-        "x": 316,
-        "y": 234,
+        "x": 268,
+        "y": 228,
         "w": 139,
-        "h": 132
+        "h": 129
       },
       "rotated": false,
       "trimmed": false,
@@ -433,19 +433,19 @@
         "x": 0,
         "y": 0,
         "w": 139,
-        "h": 132
+        "h": 129
       },
       "sourceSize": {
         "w": 139,
-        "h": 132
+        "h": 129
       }
     },
     "room11_window_perch_B": {
       "frame": {
-        "x": 457,
-        "y": 234,
+        "x": 409,
+        "y": 228,
         "w": 139,
-        "h": 118
+        "h": 128
       },
       "rotated": false,
       "trimmed": false,
@@ -453,102 +453,102 @@
         "x": 0,
         "y": 0,
         "w": 139,
-        "h": 118
+        "h": 128
       },
       "sourceSize": {
         "w": 139,
-        "h": 118
+        "h": 128
       }
     },
     "room11_window_perch_C": {
       "frame": {
-        "x": 960,
-        "y": 234,
-        "w": 140,
-        "h": 98
+        "x": 127,
+        "y": 228,
+        "w": 139,
+        "h": 129
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 140,
-        "h": 98
+        "w": 139,
+        "h": 129
       },
       "sourceSize": {
-        "w": 140,
-        "h": 98
+        "w": 139,
+        "h": 129
       }
     },
     "room11_yarn_ball_A": {
       "frame": {
-        "x": 1575,
-        "y": 234,
-        "w": 27,
-        "h": 25
+        "x": 1549,
+        "y": 228,
+        "w": 29,
+        "h": 22
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 27,
-        "h": 25
+        "w": 29,
+        "h": 22
       },
       "sourceSize": {
-        "w": 27,
-        "h": 25
+        "w": 29,
+        "h": 22
       }
     },
     "room11_yarn_ball_B": {
       "frame": {
-        "x": 1604,
-        "y": 234,
-        "w": 26,
-        "h": 25
+        "x": 1520,
+        "y": 228,
+        "w": 27,
+        "h": 23
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 26,
-        "h": 25
+        "w": 27,
+        "h": 23
       },
       "sourceSize": {
-        "w": 26,
-        "h": 25
+        "w": 27,
+        "h": 23
       }
     },
     "room11_yarn_ball_C": {
       "frame": {
-        "x": 1632,
-        "y": 234,
-        "w": 26,
-        "h": 24
+        "x": 1489,
+        "y": 228,
+        "w": 29,
+        "h": 26
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 26,
-        "h": 24
+        "w": 29,
+        "h": 26
       },
       "sourceSize": {
-        "w": 26,
-        "h": 24
+        "w": 29,
+        "h": 26
       }
     }
   },
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "rooms_room11-decor_c760b58c.png",
+    "image": "rooms_room11-decor_aa9810cd.png",
     "format": "RGBA8888",
     "size": {
       "w": 2048,
-      "h": 373
+      "h": 368
     },
     "scale": "1",
     "sourceDir": "images/rooms/room11-decor"

@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Kdybys mi tak mohl zamávat z okna!",
   "room11_d10_r5_loc": "Jsem rád, že jsi mi to řekl.",
   "room12_d6_r6_loc": "O přenocování mi nic neřekl. Nech mě a Alex mluvit.",
-  "event_black_friday_d1_r9_loc": "Moc dobře vám rozumím! Zkusme s tím společně něco udělat."
+  "event_black_friday_d1_r9_loc": "Moc dobře vám rozumím! Zkusme s tím společně něco udělat.",
+  "ui_reset_progress_text": "Opravdu chcete resetovat svůj postup?"
 }

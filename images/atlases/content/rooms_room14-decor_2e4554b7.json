@@ -2,10 +2,10 @@
   "frames": {
     "room14_barbecue_station_A": {
       "frame": {
-        "x": 865,
+        "x": 811,
         "y": 0,
         "w": 134,
-        "h": 151
+        "h": 159
       },
       "rotated": false,
       "trimmed": false,
@@ -13,57 +13,57 @@
         "x": 0,
         "y": 0,
         "w": 134,
-        "h": 151
+        "h": 159
       },
       "sourceSize": {
         "w": 134,
-        "h": 151
+        "h": 159
       }
     },
     "room14_barbecue_station_B": {
       "frame": {
-        "x": 726,
+        "x": 947,
         "y": 0,
-        "w": 137,
-        "h": 151
+        "w": 134,
+        "h": 152
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 137,
-        "h": 151
+        "w": 134,
+        "h": 152
       },
       "sourceSize": {
-        "w": 137,
-        "h": 151
+        "w": 134,
+        "h": 152
       }
     },
     "room14_barbecue_station_C": {
       "frame": {
-        "x": 589,
+        "x": 1083,
         "y": 0,
-        "w": 135,
-        "h": 160
+        "w": 134,
+        "h": 145
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 135,
-        "h": 160
+        "w": 134,
+        "h": 145
       },
       "sourceSize": {
-        "w": 135,
-        "h": 160
+        "w": 134,
+        "h": 145
       }
     },
     "room14_bench_back_A": {
       "frame": {
-        "x": 1119,
-        "y": 186,
+        "x": 895,
+        "y": 176,
         "w": 113,
         "h": 94
       },
@@ -82,30 +82,30 @@
     },
     "room14_bench_back_B": {
       "frame": {
-        "x": 889,
-        "y": 186,
-        "w": 112,
-        "h": 96
+        "x": 780,
+        "y": 176,
+        "w": 113,
+        "h": 94
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 96
+        "w": 113,
+        "h": 94
       },
       "sourceSize": {
-        "w": 112,
-        "h": 96
+        "w": 113,
+        "h": 94
       }
     },
     "room14_bench_back_C": {
       "frame": {
-        "x": 660,
-        "y": 186,
+        "x": 1126,
+        "y": 176,
         "w": 113,
-        "h": 103
+        "h": 93
       },
       "rotated": false,
       "trimmed": false,
@@ -113,17 +113,17 @@
         "x": 0,
         "y": 0,
         "w": 113,
-        "h": 103
+        "h": 93
       },
       "sourceSize": {
         "w": 113,
-        "h": 103
+        "h": 93
       }
     },
     "room14_bench_front_A": {
       "frame": {
-        "x": 1003,
-        "y": 186,
+        "x": 664,
+        "y": 176,
         "w": 114,
         "h": 94
       },
@@ -142,49 +142,49 @@
     },
     "room14_bench_front_B": {
       "frame": {
-        "x": 775,
-        "y": 186,
-        "w": 112,
-        "h": 98
+        "x": 548,
+        "y": 176,
+        "w": 114,
+        "h": 94
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 98
+        "w": 114,
+        "h": 94
       },
       "sourceSize": {
-        "w": 112,
-        "h": 98
+        "w": 114,
+        "h": 94
       }
     },
     "room14_bench_front_C": {
       "frame": {
-        "x": 545,
-        "y": 186,
-        "w": 113,
-        "h": 104
+        "x": 1010,
+        "y": 176,
+        "w": 114,
+        "h": 93
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 113,
-        "h": 104
+        "w": 114,
+        "h": 93
       },
       "sourceSize": {
-        "w": 113,
-        "h": 104
+        "w": 114,
+        "h": 93
       }
     },
     "room14_flower_planter_A": {
       "frame": {
-        "x": 1388,
-        "y": 186,
-        "w": 50,
+        "x": 1292,
+        "y": 176,
+        "w": 49,
         "h": 61
       },
       "rotated": false,
@@ -192,120 +192,120 @@
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 50,
+        "w": 49,
         "h": 61
       },
       "sourceSize": {
-        "w": 50,
+        "w": 49,
         "h": 61
       }
     },
     "room14_flower_planter_B": {
       "frame": {
-        "x": 1285,
-        "y": 186,
-        "w": 50,
-        "h": 66
+        "x": 1241,
+        "y": 176,
+        "w": 49,
+        "h": 63
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 50,
-        "h": 66
+        "w": 49,
+        "h": 63
       },
       "sourceSize": {
-        "w": 50,
-        "h": 66
+        "w": 49,
+        "h": 63
       }
     },
     "room14_flower_planter_C": {
       "frame": {
-        "x": 1977,
+        "x": 1973,
         "y": 0,
-        "w": 50,
-        "h": 73
+        "w": 49,
+        "h": 63
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 50,
-        "h": 73
+        "w": 49,
+        "h": 63
       },
       "sourceSize": {
-        "w": 50,
-        "h": 73
+        "w": 49,
+        "h": 63
       }
     },
     "room14_flower_planter_left_A": {
       "frame": {
-        "x": 1600,
-        "y": 186,
-        "w": 47,
-        "h": 59
+        "x": 1598,
+        "y": 176,
+        "w": 46,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 47,
-        "h": 59
+        "w": 46,
+        "h": 60
       },
       "sourceSize": {
-        "w": 47,
-        "h": 59
+        "w": 46,
+        "h": 60
       }
     },
     "room14_flower_planter_left_B": {
       "frame": {
-        "x": 1337,
-        "y": 186,
-        "w": 49,
-        "h": 65
+        "x": 1550,
+        "y": 176,
+        "w": 46,
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 49,
-        "h": 65
+        "w": 46,
+        "h": 60
       },
       "sourceSize": {
-        "w": 49,
-        "h": 65
+        "w": 46,
+        "h": 60
       }
     },
     "room14_flower_planter_left_C": {
       "frame": {
-        "x": 1234,
-        "y": 186,
-        "w": 49,
-        "h": 72
+        "x": 1343,
+        "y": 176,
+        "w": 46,
+        "h": 61
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 49,
-        "h": 72
+        "w": 46,
+        "h": 61
       },
       "sourceSize": {
-        "w": 49,
-        "h": 72
+        "w": 46,
+        "h": 61
       }
     },
     "room14_lemonade_cart_A": {
       "frame": {
-        "x": 319,
+        "x": 700,
         "y": 0,
         "w": 109,
-        "h": 171
+        "h": 173
       },
       "rotated": false,
       "trimmed": false,
@@ -313,59 +313,59 @@
         "x": 0,
         "y": 0,
         "w": 109,
-        "h": 171
+        "h": 173
       },
       "sourceSize": {
         "w": 109,
-        "h": 171
+        "h": 173
       }
     },
     "room14_lemonade_cart_B": {
       "frame": {
-        "x": 1411,
+        "x": 589,
         "y": 0,
-        "w": 112,
-        "h": 134
+        "w": 109,
+        "h": 173
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 112,
-        "h": 134
+        "w": 109,
+        "h": 173
       },
       "sourceSize": {
-        "w": 112,
-        "h": 134
+        "w": 109,
+        "h": 173
       }
     },
     "room14_lemonade_cart_C": {
       "frame": {
-        "x": 1001,
+        "x": 478,
         "y": 0,
-        "w": 110,
-        "h": 149
+        "w": 109,
+        "h": 173
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 110,
-        "h": 149
+        "w": 109,
+        "h": 173
       },
       "sourceSize": {
-        "w": 110,
-        "h": 149
+        "w": 109,
+        "h": 173
       }
     },
     "room14_lounger_left_A": {
       "frame": {
-        "x": 1827,
+        "x": 1519,
         "y": 0,
         "w": 148,
-        "h": 131
+        "h": 132
       },
       "rotated": false,
       "trimmed": false,
@@ -373,39 +373,39 @@
         "x": 0,
         "y": 0,
         "w": 148,
-        "h": 131
+        "h": 132
       },
       "sourceSize": {
         "w": 148,
-        "h": 131
+        "h": 132
       }
     },
     "room14_lounger_left_B": {
       "frame": {
-        "x": 1262,
+        "x": 1369,
         "y": 0,
-        "w": 147,
-        "h": 135
+        "w": 148,
+        "h": 132
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 147,
-        "h": 135
+        "w": 148,
+        "h": 132
       },
       "sourceSize": {
-        "w": 147,
-        "h": 135
+        "w": 148,
+        "h": 132
       }
     },
     "room14_lounger_left_C": {
       "frame": {
-        "x": 1525,
+        "x": 1219,
         "y": 0,
         "w": 148,
-        "h": 133
+        "h": 132
       },
       "rotated": false,
       "trimmed": false,
@@ -413,16 +413,16 @@
         "x": 0,
         "y": 0,
         "w": 148,
-        "h": 133
+        "h": 132
       },
       "sourceSize": {
         "w": 148,
-        "h": 133
+        "h": 132
       }
     },
     "room14_lounger_right_A": {
       "frame": {
-        "x": 1675,
+        "x": 1669,
         "y": 0,
         "w": 150,
         "h": 131
@@ -442,90 +442,90 @@
     },
     "room14_lounger_right_B": {
       "frame": {
-        "x": 1113,
-        "y": 0,
-        "w": 147,
-        "h": 135
+        "x": 0,
+        "y": 176,
+        "w": 150,
+        "h": 130
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 147,
-        "h": 135
+        "w": 150,
+        "h": 130
       },
       "sourceSize": {
-        "w": 147,
-        "h": 135
+        "w": 150,
+        "h": 130
       }
     },
     "room14_lounger_right_C": {
       "frame": {
-        "x": 0,
-        "y": 186,
-        "w": 149,
-        "h": 128
+        "x": 1821,
+        "y": 0,
+        "w": 150,
+        "h": 130
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 149,
-        "h": 128
+        "w": 150,
+        "h": 130
       },
       "sourceSize": {
-        "w": 149,
-        "h": 128
+        "w": 150,
+        "h": 130
       }
     },
     "room14_parasol_A": {
       "frame": {
-        "x": 160,
+        "x": 159,
         "y": 0,
-        "w": 157,
-        "h": 172
+        "w": 158,
+        "h": 173
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 157,
-        "h": 172
+        "w": 158,
+        "h": 173
       },
       "sourceSize": {
-        "w": 157,
-        "h": 172
+        "w": 158,
+        "h": 173
       }
     },
     "room14_parasol_B": {
       "frame": {
         "x": 0,
         "y": 0,
-        "w": 158,
-        "h": 184
+        "w": 157,
+        "h": 174
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 158,
-        "h": 184
+        "w": 157,
+        "h": 174
       },
       "sourceSize": {
-        "w": 158,
-        "h": 184
+        "w": 157,
+        "h": 174
       }
     },
     "room14_parasol_C": {
       "frame": {
-        "x": 430,
+        "x": 319,
         "y": 0,
         "w": 157,
-        "h": 170
+        "h": 173
       },
       "rotated": false,
       "trimmed": false,
@@ -533,17 +533,17 @@
         "x": 0,
         "y": 0,
         "w": 157,
-        "h": 170
+        "h": 173
       },
       "sourceSize": {
         "w": 157,
-        "h": 170
+        "h": 173
       }
     },
     "room14_picnic_basket_A": {
       "frame": {
-        "x": 1494,
-        "y": 186,
+        "x": 1497,
+        "y": 176,
         "w": 51,
         "h": 60
       },
@@ -562,10 +562,10 @@
     },
     "room14_picnic_basket_B": {
       "frame": {
-        "x": 1547,
-        "y": 186,
+        "x": 1444,
+        "y": 176,
         "w": 51,
-        "h": 59
+        "h": 60
       },
       "rotated": false,
       "trimmed": false,
@@ -573,18 +573,18 @@
         "x": 0,
         "y": 0,
         "w": 51,
-        "h": 59
+        "h": 60
       },
       "sourceSize": {
         "w": 51,
-        "h": 59
+        "h": 60
       }
     },
     "room14_picnic_basket_C": {
       "frame": {
-        "x": 1440,
-        "y": 186,
-        "w": 52,
+        "x": 1391,
+        "y": 176,
+        "w": 51,
         "h": 60
       },
       "rotated": false,
@@ -592,20 +592,20 @@
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 52,
+        "w": 51,
         "h": 60
       },
       "sourceSize": {
-        "w": 52,
+        "w": 51,
         "h": 60
       }
     },
     "room14_picnic_table_A": {
       "frame": {
-        "x": 282,
-        "y": 186,
+        "x": 416,
+        "y": 176,
         "w": 130,
-        "h": 119
+        "h": 118
       },
       "rotated": false,
       "trimmed": false,
@@ -613,59 +613,59 @@
         "x": 0,
         "y": 0,
         "w": 130,
-        "h": 119
+        "h": 118
       },
       "sourceSize": {
         "w": 130,
-        "h": 119
+        "h": 118
       }
     },
     "room14_picnic_table_B": {
       "frame": {
-        "x": 414,
-        "y": 186,
-        "w": 129,
-        "h": 117
+        "x": 152,
+        "y": 176,
+        "w": 130,
+        "h": 119
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 129,
-        "h": 117
+        "w": 130,
+        "h": 119
       },
       "sourceSize": {
-        "w": 129,
-        "h": 117
+        "w": 130,
+        "h": 119
       }
     },
     "room14_picnic_table_C": {
       "frame": {
-        "x": 151,
-        "y": 186,
-        "w": 129,
-        "h": 121
+        "x": 284,
+        "y": 176,
+        "w": 130,
+        "h": 118
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 129,
-        "h": 121
+        "w": 130,
+        "h": 118
       },
       "sourceSize": {
-        "w": 129,
-        "h": 121
+        "w": 130,
+        "h": 118
       }
     },
     "room14_pool_float_A": {
       "frame": {
-        "x": 1713,
-        "y": 186,
+        "x": 1776,
+        "y": 176,
         "w": 63,
-        "h": 40
+        "h": 41
       },
       "rotated": false,
       "trimmed": false,
@@ -673,18 +673,18 @@
         "x": 0,
         "y": 0,
         "w": 63,
-        "h": 40
+        "h": 41
       },
       "sourceSize": {
         "w": 63,
-        "h": 40
+        "h": 41
       }
     },
     "room14_pool_float_B": {
       "frame": {
-        "x": 1649,
-        "y": 186,
-        "w": 62,
+        "x": 1711,
+        "y": 176,
+        "w": 63,
         "h": 41
       },
       "rotated": false,
@@ -692,20 +692,20 @@
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 62,
+        "w": 63,
         "h": 41
       },
       "sourceSize": {
-        "w": 62,
+        "w": 63,
         "h": 41
       }
     },
     "room14_pool_float_C": {
       "frame": {
-        "x": 1778,
-        "y": 186,
+        "x": 1646,
+        "y": 176,
         "w": 63,
-        "h": 35
+        "h": 41
       },
       "rotated": false,
       "trimmed": false,
@@ -713,22 +713,22 @@
         "x": 0,
         "y": 0,
         "w": 63,
-        "h": 35
+        "h": 41
       },
       "sourceSize": {
         "w": 63,
-        "h": 35
+        "h": 41
       }
     }
   },
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "rooms_room14-decor_1c5131c1.webp",
+    "image": "rooms_room14-decor_2e4554b7.png",
     "format": "RGBA8888",
     "size": {
       "w": 2048,
-      "h": 314
+      "h": 306
     },
     "scale": "1",
     "sourceDir": "images/rooms/room14-decor"

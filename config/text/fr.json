@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Si seulement tu pouvais me faire signe depuis la fenêtre alors !",
   "room11_d10_r5_loc": "Je suis contente que tu me l'aies dit.",
   "room12_d6_r6_loc": "Il ne m'a rien dit sur la nuit. Laissons Alex et moi parler.",
-  "event_black_friday_d1_r9_loc": "Je vous comprends tellement bien ! Voyons ce qu’on peut faire ensemble."
+  "event_black_friday_d1_r9_loc": "Je vous comprends tellement bien ! Voyons ce qu’on peut faire ensemble.",
+  "ui_reset_progress_text": "Êtes-vous sûr de vouloir réinitialiser votre progression ?"
 }

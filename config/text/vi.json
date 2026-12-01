@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Giá như bạn có thể vẫy tay chào tôi từ cửa sổ!",
   "room11_d10_r5_loc": "Tôi vui vì bạn đã nói với tôi.",
   "room12_d6_r6_loc": "Anh ấy không nói với tôi bất cứ điều gì về việc ở lại qua đêm. Hãy để Alex và tôi nói chuyện.",
-  "event_black_friday_d1_r9_loc": "Tôi hiểu cảm giác của cô lắm! Chúng ta cùng thử làm gì đó nhé."
+  "event_black_friday_d1_r9_loc": "Tôi hiểu cảm giác của cô lắm! Chúng ta cùng thử làm gì đó nhé.",
+  "ui_reset_progress_text": "Bạn có chắc chắn muốn đặt lại tiến trình của mình không?"
 }

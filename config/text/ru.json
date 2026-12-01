@@ -1744,6 +1744,7 @@
   "ui_popup_win_button_refuse": "Нет, спасибо",
   "ui_popup_win_header": "Победа!",
   "ui_replace_panel_text": "Выберите элемент для замены",
+  "ui_reset_progress_text": "Вы действительно хотите сбросить прогресс?",
   "ui_restore_lifes": "Восстановите энергию",
   "ui_restore_lifes_header": "Купить энергию",
   "ui_restore_lifes_max": "Макс.",

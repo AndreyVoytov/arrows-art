@@ -62,10 +62,10 @@
     },
     "room11_wall_art_A": {
       "frame": {
-        "x": 1444,
+        "x": 1487,
         "y": 0,
         "w": 52,
-        "h": 73
+        "h": 72
       },
       "rotated": false,
       "trimmed": false,
@@ -73,51 +73,51 @@
         "x": 0,
         "y": 0,
         "w": 52,
-        "h": 73
+        "h": 72
       },
       "sourceSize": {
         "w": 52,
-        "h": 73
+        "h": 72
       }
     },
     "room11_wall_art_B": {
       "frame": {
-        "x": 1498,
+        "x": 1386,
         "y": 0,
-        "w": 42,
-        "h": 73
+        "w": 47,
+        "h": 77
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 42,
-        "h": 73
+        "w": 47,
+        "h": 77
       },
       "sourceSize": {
-        "w": 42,
-        "h": 73
+        "w": 47,
+        "h": 77
       }
     },
     "room11_wall_art_C": {
       "frame": {
-        "x": 1386,
+        "x": 1435,
         "y": 0,
-        "w": 56,
-        "h": 73
+        "w": 50,
+        "h": 76
       },
       "rotated": false,
       "trimmed": false,
       "spriteSourceSize": {
         "x": 0,
         "y": 0,
-        "w": 56,
-        "h": 73
+        "w": 50,
+        "h": 76
       },
       "sourceSize": {
-        "w": 56,
-        "h": 73
+        "w": 50,
+        "h": 76
       }
     },
     "room11_walls_A": {
@@ -184,7 +184,7 @@
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "rooms_room11-surfaces_106e1200.webp",
+    "image": "rooms_room11-surfaces_2e93db7d.webp",
     "format": "RGBA8888",
     "size": {
       "w": 2048,

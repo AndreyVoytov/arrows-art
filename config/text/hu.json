@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Ha integethetnél nekem az ablakból!",
   "room11_d10_r5_loc": "Örülök, hogy elmondtad.",
   "room12_d6_r6_loc": "Nem mondott nekem semmit az éjszakázásról. Hadd beszéljünk Alexszel.",
-  "event_black_friday_d1_r9_loc": "Nagyon is megértem, mit érez! Próbáljunk meg együtt tenni valamit."
+  "event_black_friday_d1_r9_loc": "Nagyon is megértem, mit érez! Próbáljunk meg együtt tenni valamit.",
+  "ui_reset_progress_text": "Biztosan elölről szeretné kezdeni a játékot?"
 }

@@ -223,8 +223,8 @@
         "room11_cat_rug_variant_2",
         "room11_cat_rug_variant_3"
       ],
-      "x": 333,
-      "y": 493
+      "x": 320.5,
+      "y": 507.5
     },
     {
       "key": "room11_cat_bed",
@@ -236,7 +236,7 @@
         "room11_cat_bed_variant_3"
       ],
       "x": 165,
-      "y": 495.5
+      "y": 489
     },
     {
       "key": "room11_cat_tree",
@@ -247,8 +247,8 @@
         "room11_cat_tree_variant_2",
         "room11_cat_tree_variant_3"
       ],
-      "x": 388,
-      "y": 369
+      "x": 377.5,
+      "y": 393.0
     },
     {
       "key": "room11_cat_tree_secondary",
@@ -260,7 +260,7 @@
         "room11_cat_tree_secondary_variant_3"
       ],
       "x": 468.6,
-      "y": 550
+      "y": 547.5
     },
     {
       "key": "room11_feeding_station",
@@ -271,8 +271,8 @@
         "room11_feeding_station_variant_2",
         "room11_feeding_station_variant_3"
       ],
-      "x": 585,
-      "y": 485
+      "x": 551.5,
+      "y": 515.5
     },
     {
       "key": "room11_window_perch",
@@ -284,7 +284,7 @@
         "room11_window_perch_variant_3"
       ],
       "x": 299.5,
-      "y": 570
+      "y": 571.5
     },
     {
       "key": "room11_toy_basket",
@@ -296,7 +296,7 @@
         "room11_toy_basket_variant_3"
       ],
       "x": 388.8,
-      "y": 627
+      "y": 626.0
     },
     {
       "key": "room11_flower_planter",
@@ -307,8 +307,8 @@
         "room11_flower_planter_variant_2",
         "room11_flower_planter_variant_3"
       ],
-      "x": 551.7,
-      "y": 550.1
+      "x": 605.7,
+      "y": 531.1
     },
     {
       "key": "room11_wall_art",
@@ -320,7 +320,7 @@
         "room11_wall_art_variant_3"
       ],
       "x": 245,
-      "y": 240.5
+      "y": 241
     },
     {
       "key": "room11_yarn_ball",
@@ -331,8 +331,8 @@
         "room11_yarn_ball_variant_2",
         "room11_yarn_ball_variant_3"
       ],
-      "x": 303.2,
-      "y": 651.3
+      "x": 304.2,
+      "y": 652.8
     },
     {
       "key": "room11_pay_dialogue1",
@@ -891,24 +891,24 @@
       "key": "room11_cat_rug_A",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 333,
-      "y": 493,
+      "x": 320.5,
+      "y": 507.5,
       "angle": 180
     },
     {
       "key": "room11_cat_rug_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 328.5,
-      "y": 499,
+      "x": 320.5,
+      "y": 507,
       "angle": 180
     },
     {
       "key": "room11_cat_rug_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 353,
-      "y": 499.5,
+      "x": 321.5,
+      "y": 508,
       "angle": 180
     },
     {
@@ -916,47 +916,47 @@
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
       "x": 165,
-      "y": 495.5,
+      "y": 489,
       "angle": 180
     },
     {
       "key": "room11_cat_bed_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 173,
-      "y": 487.5,
+      "x": 165,
+      "y": 501.5,
       "angle": 180
     },
     {
       "key": "room11_cat_bed_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 169,
-      "y": 489.5,
+      "x": 165,
+      "y": 491,
       "angle": 180
     },
     {
       "key": "room11_cat_tree_A",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 382,
-      "y": 369,
+      "x": 371.5,
+      "y": 393,
       "angle": 180
     },
     {
       "key": "room11_cat_tree_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 386.5,
-      "y": 356,
+      "x": 371.5,
+      "y": 382,
       "angle": 180
     },
     {
       "key": "room11_cat_tree_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 391.5,
-      "y": 357.5,
+      "x": 371.5,
+      "y": 395,
       "angle": 180
     },
     {
@@ -964,47 +964,47 @@
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
       "x": 463.5,
-      "y": 554,
+      "y": 551.5,
       "angle": 180
     },
     {
       "key": "room11_cat_tree_secondary_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 469.5,
-      "y": 539,
+      "x": 463.5,
+      "y": 553.5,
       "angle": 180
     },
     {
       "key": "room11_cat_tree_secondary_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 469,
-      "y": 555,
+      "x": 463.5,
+      "y": 554,
       "angle": 180
     },
     {
       "key": "room11_feeding_station_A",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 585,
-      "y": 485,
+      "x": 551.5,
+      "y": 515.5,
       "angle": 180
     },
     {
       "key": "room11_feeding_station_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 585,
-      "y": 480.5,
+      "x": 551.5,
+      "y": 522.5,
       "angle": 180
     },
     {
       "key": "room11_feeding_station_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 584.5,
-      "y": 483.5,
+      "x": 551.5,
+      "y": 520,
       "angle": 180
     },
     {
@@ -1012,7 +1012,7 @@
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
       "x": 299.5,
-      "y": 570,
+      "y": 571.5,
       "angle": 90
     },
     {
@@ -1020,15 +1020,15 @@
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
       "x": 299.5,
-      "y": 577,
+      "y": 572,
       "angle": 90
     },
     {
       "key": "room11_window_perch_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 298,
-      "y": 586,
+      "x": 299.5,
+      "y": 571.5,
       "angle": 90
     },
     {
@@ -1036,71 +1036,71 @@
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
       "x": 381,
-      "y": 621,
+      "y": 620,
       "angle": 180
     },
     {
       "key": "room11_yarn_ball_A",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 321.5,
-      "y": 616.5,
+      "x": 322.5,
+      "y": 618,
       "angle": 180
     },
     {
       "key": "room11_toy_basket_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 384,
-      "y": 622,
+      "x": 381,
+      "y": 621,
       "angle": 180
     },
     {
       "key": "room11_yarn_ball_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 322,
-      "y": 616.5,
+      "x": 324.5,
+      "y": 618.5,
       "angle": 180
     },
     {
       "key": "room11_toy_basket_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 387,
-      "y": 619,
+      "x": 381,
+      "y": 620,
       "angle": 180
     },
     {
       "key": "room11_yarn_ball_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 322,
-      "y": 616,
+      "x": 322.5,
+      "y": 617,
       "angle": 180
     },
     {
       "key": "room11_flower_planter_A",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 550,
-      "y": 546.5,
+      "x": 604,
+      "y": 527.5,
       "angle": 180
     },
     {
       "key": "room11_flower_planter_B",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 551,
-      "y": 544,
+      "x": 604,
+      "y": 533,
       "angle": 180
     },
     {
       "key": "room11_flower_planter_C",
       "type": "decor",
       "atlas_name": "rooms_room11-decor",
-      "x": 550,
-      "y": 548,
+      "x": 604,
+      "y": 527.5,
       "angle": 180
     },
     {
@@ -1108,15 +1108,15 @@
       "type": "decor",
       "atlas_name": "rooms_room11-surfaces",
       "x": 245,
-      "y": 240.5,
+      "y": 241,
       "angle": 315
     },
     {
       "key": "room11_wall_art_B",
       "type": "decor",
       "atlas_name": "rooms_room11-surfaces",
-      "x": 245,
-      "y": 240.5,
+      "x": 245.5,
+      "y": 241.5,
       "angle": 315
     },
     {
@@ -1124,13 +1124,13 @@
       "type": "decor",
       "atlas_name": "rooms_room11-surfaces",
       "x": 245,
-      "y": 240.5,
+      "y": 241,
       "angle": 315
     }
   ],
   "award": 55,
   "hasRepair": true,
-  "sourcePsdRevision": "9adb87c6402d5d9de6292090fca29ff5eb2394b61799293838634a9432679a21",
+  "sourcePsdRevision": "57cdc6c9d20118249919d419d492cc536bb1de82f8859353d79c4f7e0a649b4a",
   "dialogs": [
     {
       "id": "room11_d1",

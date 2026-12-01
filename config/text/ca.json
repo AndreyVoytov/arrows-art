@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "Si només em poguessis saludar des de la finestra!",
   "room11_d10_r5_loc": "M'alegro que m'ho hagis dit.",
   "room12_d6_r6_loc": "No em va dir res de la nit. Deixa que l'Àlex i jo parlem.",
-  "event_black_friday_d1_r9_loc": "L'entenc perfectament! Mirem què hi podem fer plegades."
+  "event_black_friday_d1_r9_loc": "L'entenc perfectament! Mirem què hi podem fer plegades.",
+  "ui_reset_progress_text": "Esteu segur que voleu restablir el vostre progrés?"
 }

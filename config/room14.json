@@ -252,7 +252,7 @@
         "room14_lemonade_cart_variant_3"
       ],
       "x": 393.5,
-      "y": 359.5
+      "y": 358.5
     },
     {
       "key": "room14_lounger_left",
@@ -264,7 +264,7 @@
         "room14_lounger_left_variant_3"
       ],
       "x": 532.1,
-      "y": 484.5
+      "y": 484.0
     },
     {
       "key": "room14_lounger_right",
@@ -287,8 +287,8 @@
         "room14_parasol_variant_2",
         "room14_parasol_variant_3"
       ],
-      "x": 124,
-      "y": 372.3
+      "x": 124.5,
+      "y": 371.8
     },
     {
       "key": "room14_barbecue_station",
@@ -300,7 +300,7 @@
         "room14_barbecue_station_variant_3"
       ],
       "x": 218,
-      "y": 364.6
+      "y": 360.6
     },
     {
       "key": "room14_bench_back",
@@ -323,8 +323,8 @@
         "room14_flower_planter_left_variant_2",
         "room14_flower_planter_left_variant_3"
       ],
-      "x": 171,
-      "y": 572.5
+      "x": 171.5,
+      "y": 572.0
     },
     {
       "key": "room14_flower_planter",
@@ -335,7 +335,7 @@
         "room14_flower_planter_variant_2",
         "room14_flower_planter_variant_3"
       ],
-      "x": 594.5,
+      "x": 595.0,
       "y": 522.5
     },
     {
@@ -348,7 +348,7 @@
         "room14_pool_float_variant_3"
       ],
       "x": 418.2,
-      "y": 581.7
+      "y": 581.2
     },
     {
       "key": "room14_picnic_table",
@@ -360,7 +360,7 @@
         "room14_picnic_table_variant_3"
       ],
       "x": 244.8,
-      "y": 460.1
+      "y": 460.6
     },
     {
       "key": "room14_bench_front",
@@ -1020,23 +1020,23 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 393.5,
-      "y": 359.5,
+      "y": 358.5,
       "angle": 90
     },
     {
       "key": "room14_lemonade_cart_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 393,
-      "y": 377,
+      "x": 393.5,
+      "y": 358.5,
       "angle": 90
     },
     {
       "key": "room14_lemonade_cart_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 393,
-      "y": 370.5,
+      "x": 393.5,
+      "y": 358.5,
       "angle": 90
     },
     {
@@ -1044,23 +1044,23 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 536,
-      "y": 483.5,
+      "y": 483,
       "angle": 180
     },
     {
       "key": "room14_lounger_left_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 536.5,
-      "y": 480.5,
+      "x": 536,
+      "y": 483,
       "angle": 180
     },
     {
       "key": "room14_lounger_left_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 537,
-      "y": 482.5,
+      "x": 536,
+      "y": 483,
       "angle": 180
     },
     {
@@ -1075,32 +1075,32 @@
       "key": "room14_lounger_right_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 603.5,
-      "y": 507.5,
+      "x": 604,
+      "y": 509,
       "angle": 180
     },
     {
       "key": "room14_lounger_right_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 604.5,
-      "y": 510,
+      "x": 604,
+      "y": 509,
       "angle": 180
     },
     {
       "key": "room14_parasol_A",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 120.5,
-      "y": 378,
+      "x": 121,
+      "y": 377.5,
       "angle": 90
     },
     {
       "key": "room14_parasol_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 121,
-      "y": 372,
+      "x": 120.5,
+      "y": 377,
       "angle": 90
     },
     {
@@ -1108,7 +1108,7 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 120.5,
-      "y": 379,
+      "y": 377.5,
       "angle": 90
     },
     {
@@ -1116,23 +1116,23 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 222,
-      "y": 371.5,
+      "y": 367.5,
       "angle": 180
     },
     {
       "key": "room14_barbecue_station_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 221.5,
-      "y": 371.5,
+      "x": 222,
+      "y": 371,
       "angle": 180
     },
     {
       "key": "room14_barbecue_station_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 223.5,
-      "y": 368,
+      "x": 222,
+      "y": 374.5,
       "angle": 180
     },
     {
@@ -1147,8 +1147,8 @@
       "key": "room14_bench_back_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 174,
-      "y": 425,
+      "x": 174.5,
+      "y": 427,
       "angle": 180
     },
     {
@@ -1156,38 +1156,38 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 174.5,
-      "y": 423.5,
+      "y": 427.5,
       "angle": 180
     },
     {
       "key": "room14_flower_planter_left_A",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 96.5,
-      "y": 508.5,
+      "x": 97,
+      "y": 508,
       "angle": 180
     },
     {
       "key": "room14_flower_planter_left_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 96.5,
-      "y": 504.5,
+      "x": 97,
+      "y": 508,
       "angle": 180
     },
     {
       "key": "room14_flower_planter_left_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 96.5,
-      "y": 501,
+      "x": 97,
+      "y": 507.5,
       "angle": 180
     },
     {
       "key": "room14_flower_planter_A",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 652,
+      "x": 652.5,
       "y": 522.5,
       "angle": 180
     },
@@ -1195,16 +1195,16 @@
       "key": "room14_flower_planter_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 652,
-      "y": 519,
+      "x": 652.5,
+      "y": 521.5,
       "angle": 180
     },
     {
       "key": "room14_flower_planter_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 652,
-      "y": 515.5,
+      "x": 652.5,
+      "y": 521.5,
       "angle": 180
     },
     {
@@ -1212,14 +1212,14 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 351.5,
-      "y": 561,
+      "y": 560.5,
       "angle": 180
     },
     {
       "key": "room14_pool_float_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 352,
+      "x": 351.5,
       "y": 560.5,
       "angle": 180
     },
@@ -1228,7 +1228,7 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 351.5,
-      "y": 563.5,
+      "y": 560.5,
       "angle": 180
     },
     {
@@ -1236,23 +1236,23 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 183,
-      "y": 443.5,
+      "y": 444,
       "angle": 180
     },
     {
       "key": "room14_picnic_table_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 182.5,
-      "y": 445.5,
+      "x": 183,
+      "y": 443.5,
       "angle": 180
     },
     {
       "key": "room14_picnic_table_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 182.5,
-      "y": 443.5,
+      "x": 183,
+      "y": 444,
       "angle": 180
     },
     {
@@ -1267,16 +1267,16 @@
       "key": "room14_bench_front_B",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 115,
-      "y": 477,
+      "x": 116,
+      "y": 478,
       "angle": 180
     },
     {
       "key": "room14_bench_front_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 115.5,
-      "y": 474,
+      "x": 116,
+      "y": 478.5,
       "angle": 180
     },
     {
@@ -1292,21 +1292,21 @@
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
       "x": 140.5,
-      "y": 531.5,
+      "y": 531,
       "angle": 180
     },
     {
       "key": "room14_picnic_basket_C",
       "type": "decor",
       "atlas_name": "rooms_room14-decor",
-      "x": 141,
-      "y": 530,
+      "x": 140.5,
+      "y": 531,
       "angle": 180
     }
   ],
   "award": 60,
   "hasRepair": true,
-  "sourcePsdRevision": "16f202acc343a9a7a1990e8a93f4d591e0b6f7357a63033141c8c1e0f5d8846a",
+  "sourcePsdRevision": "7ee8f143b7e7516f102ffab37248493c348bca10f8d2b367067fcea120215f39",
   "dialogs": [
     {
       "id": "room14_d1",

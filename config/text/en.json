@@ -1759,5 +1759,6 @@
   "room11_d9_r4_loc": "If only you could wave to me from the window then!",
   "room11_d10_r5_loc": "I'm glad you told me.",
   "room12_d6_r6_loc": "He didn't tell me anything about the overnight stay. Let Alex and I talk.",
-  "event_black_friday_d1_r9_loc": "I know exactly how you feel! Let's see what we can do together."
+  "event_black_friday_d1_r9_loc": "I know exactly how you feel! Let's see what we can do together.",
+  "ui_reset_progress_text": "Are you sure you want to reset your progress?"
 }
