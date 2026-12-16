@@ -1,0 +1,76 @@
+{
+  "frames": {
+    "jerry_neutral": {
+      "frame": {
+        "x": 598,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "sourceSize": {
+        "w": 297,
+        "h": 447
+      }
+    },
+    "jerry_smile": {
+      "frame": {
+        "x": 299,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "sourceSize": {
+        "w": 297,
+        "h": 447
+      }
+    },
+    "jerry_smug": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "sourceSize": {
+        "w": 297,
+        "h": 447
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_jerry_1febfb74.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 447
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/jerry"
+  }
+}

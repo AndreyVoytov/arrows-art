@@ -1,0 +1,116 @@
+{
+  "frames": {
+    "crouch_angry": {
+      "frame": {
+        "x": 1372,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "crouch_haughty": {
+      "frame": {
+        "x": 1029,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "crouch_neutral": {
+      "frame": {
+        "x": 686,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "crouch_smile": {
+      "frame": {
+        "x": 343,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    },
+    "crouch_surprised": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_crouch_efcc1212.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 512
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/crouch"
+  }
+}

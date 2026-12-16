@@ -1,0 +1,1706 @@
+{
+  "key": "event_new_year",
+  "background": "event_new_year_background",
+  "backgroundAtlasKey": "event_new_year",
+  "atlases": [
+    "event_new_year",
+    "characters_alex",
+    "characters_robert",
+    "characters_anna",
+    "characters_henry",
+    "characters_nick",
+    "characters_crouch",
+    "characters_lisa",
+    "characters_jerry",
+    "characters_annie",
+    "characters_snowball",
+    "dialog_decor_event_new_year"
+  ],
+  "sourcePsdRevision": "30265e114fe63caefaf14fdceb7d2613c148f93d4050291d397fd34f54c75d01",
+  "content": {
+    "actionPointOrder": [
+      "event_new_year_cocoa_cart",
+      "event_new_year_new_year_tree",
+      "event_new_year_winter_bench",
+      "event_new_year_rink_lamp_left",
+      "event_new_year_winter_sign",
+      "event_new_year_cocoa_service",
+      "event_new_year_snowman",
+      "event_new_year_winter_wreath",
+      "event_new_year_skating_rink",
+      "event_new_year_rink_lamp_right",
+      "event_new_year_gingerbread",
+      "event_new_year_tree_baubles",
+      "event_new_year_pay_dialogue1",
+      "event_new_year_bench_cushion",
+      "event_new_year_snowman_star",
+      "event_new_year_red_sled",
+      "event_new_year_sled_blankets",
+      "event_new_year_ice_skates",
+      "event_new_year_snow_lantern",
+      "event_new_year_snowball_basket",
+      "event_new_year_pay_dialogue2",
+      "event_new_year_tree_star"
+    ]
+  },
+  "allActionPoints": [
+    {
+      "key": "event_new_year_new_year_tree",
+      "name_key": "event_new_year_new_year_tree_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_new_year_tree"
+      ],
+      "x": 219.0,
+      "y": 295.5,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_tree_star",
+      "name_key": "event_new_year_tree_star_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_tree_star"
+      ],
+      "x": 229.0,
+      "y": 97.5,
+      "price": 200,
+      "priceType": "coins",
+      "weight": 3
+    },
+    {
+      "key": "event_new_year_tree_baubles",
+      "name_key": "event_new_year_tree_baubles_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_tree_baubles"
+      ],
+      "x": 221.5,
+      "y": 285.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_cocoa_cart",
+      "name_key": "event_new_year_cocoa_cart_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_cocoa_cart"
+      ],
+      "x": 455.5,
+      "y": 364.5,
+      "price": 100,
+      "priceType": "coins",
+      "weight": 3
+    },
+    {
+      "key": "event_new_year_cocoa_service",
+      "name_key": "event_new_year_cocoa_service_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_cocoa_service"
+      ],
+      "x": 390.0,
+      "y": 246.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_gingerbread",
+      "name_key": "event_new_year_gingerbread_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_gingerbread"
+      ],
+      "x": 511.5,
+      "y": 353.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_winter_wreath",
+      "name_key": "event_new_year_winter_wreath_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_winter_wreath"
+      ],
+      "x": 404.5,
+      "y": 446.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_snowman",
+      "name_key": "event_new_year_snowman_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_snowman"
+      ],
+      "x": 590.5,
+      "y": 401.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_snowman_star",
+      "name_key": "event_new_year_snowman_star_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_snowman_star"
+      ],
+      "x": 582.5,
+      "y": 354.5,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_winter_sign",
+      "name_key": "event_new_year_winter_sign_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_winter_sign"
+      ],
+      "x": 521.0,
+      "y": 466.0,
+      "price": 50,
+      "priceType": "coins",
+      "weight": 3
+    },
+    {
+      "key": "event_new_year_skating_rink",
+      "name_key": "event_new_year_skating_rink_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_skating_rink"
+      ],
+      "x": 364.0,
+      "y": 591.5,
+      "price": 200,
+      "priceType": "coins",
+      "weight": 3
+    },
+    {
+      "key": "event_new_year_rink_lamp_left",
+      "name_key": "event_new_year_rink_lamp_left_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_rink_lamp_left"
+      ],
+      "x": 116.0,
+      "y": 486.0,
+      "price": 50,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_rink_lamp_right",
+      "name_key": "event_new_year_rink_lamp_right_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_rink_lamp_right"
+      ],
+      "x": 582.0,
+      "y": 570.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_winter_bench",
+      "name_key": "event_new_year_winter_bench_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_winter_bench"
+      ],
+      "x": 223.0,
+      "y": 693.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_bench_cushion",
+      "name_key": "event_new_year_bench_cushion_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_bench_cushion"
+      ],
+      "x": 193.0,
+      "y": 622.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_red_sled",
+      "name_key": "event_new_year_red_sled_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_red_sled"
+      ],
+      "x": 504.0,
+      "y": 788.0,
+      "price": 200,
+      "priceType": "coins",
+      "weight": 3
+    },
+    {
+      "key": "event_new_year_sled_blankets",
+      "name_key": "event_new_year_sled_blankets_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_sled_blankets"
+      ],
+      "x": 531.5,
+      "y": 761.0,
+      "price": 100,
+      "priceType": "coins",
+      "weight": 3
+    },
+    {
+      "key": "event_new_year_ice_skates",
+      "name_key": "event_new_year_ice_skates_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_ice_skates"
+      ],
+      "x": 143.5,
+      "y": 743.0,
+      "price": 150,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_snow_lantern",
+      "name_key": "event_new_year_snow_lantern_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_snow_lantern"
+      ],
+      "x": 497.0,
+      "y": 738.0,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_snowball_basket",
+      "name_key": "event_new_year_snowball_basket_loc",
+      "type": "placement",
+      "multiply": true,
+      "multiobjects": [
+        "event_new_year_snowball_basket"
+      ],
+      "x": 322.0,
+      "y": 760.5,
+      "price": 100,
+      "priceType": "coins"
+    },
+    {
+      "key": "event_new_year_pay_dialogue1",
+      "type": "dialog",
+      "dialogId": "event_new_year_pay_dialogue1",
+      "multiobject": "",
+      "price": 0,
+      "priceType": "coins",
+      "x": 210.333,
+      "y": 433.667,
+      "phase": "placement"
+    },
+    {
+      "key": "event_new_year_pay_dialogue2",
+      "type": "dialog",
+      "dialogId": "event_new_year_pay_dialogue2",
+      "multiobject": "",
+      "price": 0,
+      "priceType": "coins",
+      "weight": 3,
+      "x": 565.667,
+      "y": 837.0,
+      "phase": "placement"
+    }
+  ],
+  "allMultiobjects": [
+    {
+      "key": "event_new_year_new_year_tree",
+      "parts": [
+        "event_new_year_new_year_tree_1",
+        "event_new_year_new_year_tree_2"
+      ]
+    },
+    {
+      "key": "event_new_year_tree_star",
+      "parts": [
+        "event_new_year_tree_star"
+      ]
+    },
+    {
+      "key": "event_new_year_tree_baubles",
+      "parts": [
+        "event_new_year_tree_baubles"
+      ]
+    },
+    {
+      "key": "event_new_year_cocoa_cart",
+      "parts": [
+        "event_new_year_cocoa_cart"
+      ]
+    },
+    {
+      "key": "event_new_year_cocoa_service",
+      "parts": [
+        "event_new_year_cocoa_service"
+      ]
+    },
+    {
+      "key": "event_new_year_gingerbread",
+      "parts": [
+        "event_new_year_gingerbread"
+      ]
+    },
+    {
+      "key": "event_new_year_winter_wreath",
+      "parts": [
+        "event_new_year_winter_wreath"
+      ]
+    },
+    {
+      "key": "event_new_year_snowman",
+      "parts": [
+        "event_new_year_snowman"
+      ]
+    },
+    {
+      "key": "event_new_year_snowman_star",
+      "parts": [
+        "event_new_year_snowman_star"
+      ]
+    },
+    {
+      "key": "event_new_year_winter_sign",
+      "parts": [
+        "event_new_year_winter_sign"
+      ]
+    },
+    {
+      "key": "event_new_year_skating_rink",
+      "parts": [
+        "event_new_year_skating_rink"
+      ]
+    },
+    {
+      "key": "event_new_year_rink_lamp_left",
+      "parts": [
+        "event_new_year_rink_lamp_left"
+      ]
+    },
+    {
+      "key": "event_new_year_rink_lamp_right",
+      "parts": [
+        "event_new_year_rink_lamp_right"
+      ]
+    },
+    {
+      "key": "event_new_year_winter_bench",
+      "parts": [
+        "event_new_year_winter_bench"
+      ]
+    },
+    {
+      "key": "event_new_year_bench_cushion",
+      "parts": [
+        "event_new_year_bench_cushion"
+      ]
+    },
+    {
+      "key": "event_new_year_red_sled",
+      "parts": [
+        "event_new_year_red_sled_1",
+        "event_new_year_red_sled_2"
+      ]
+    },
+    {
+      "key": "event_new_year_sled_blankets",
+      "parts": [
+        "event_new_year_sled_blankets"
+      ]
+    },
+    {
+      "key": "event_new_year_ice_skates",
+      "parts": [
+        "event_new_year_ice_skates"
+      ]
+    },
+    {
+      "key": "event_new_year_snow_lantern",
+      "parts": [
+        "event_new_year_snow_lantern"
+      ]
+    },
+    {
+      "key": "event_new_year_snowball_basket",
+      "parts": [
+        "event_new_year_snowball_basket"
+      ]
+    }
+  ],
+  "allParts": [
+    {
+      "key": "event_new_year_new_year_tree_1",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 219.0,
+      "y": 295.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_tree_star",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 229.0,
+      "y": 97.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_tree_baubles",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 221.5,
+      "y": 285.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_new_year_tree_2",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 212.0,
+      "y": 437.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_cocoa_cart",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 455.5,
+      "y": 364.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_cocoa_service",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 429.0,
+      "y": 339.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_gingerbread",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 511.5,
+      "y": 353.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_winter_wreath",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 437.5,
+      "y": 416.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_snowman",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 557.5,
+      "y": 412.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_snowman_star",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 582.5,
+      "y": 354.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_winter_sign",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 521.0,
+      "y": 466.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_skating_rink",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 364.0,
+      "y": 591.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_rink_lamp_left",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 152.0,
+      "y": 425.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_rink_lamp_right",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 582.0,
+      "y": 570.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_winter_bench",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 223.0,
+      "y": 693.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_bench_cushion",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 193.0,
+      "y": 622.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_red_sled_1",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 504.0,
+      "y": 788.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_sled_blankets",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 531.5,
+      "y": 761.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_ice_skates",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 218.5,
+      "y": 803.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_snow_lantern",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 395.0,
+      "y": 760.0,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_snowball_basket",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 320.0,
+      "y": 814.5,
+      "angle": 180
+    },
+    {
+      "key": "event_new_year_red_sled_2",
+      "type": "decor",
+      "atlas_name": "event_new_year",
+      "x": 565.5,
+      "y": 841.5,
+      "angle": 180
+    }
+  ],
+  "dialogs": [
+    {
+      "id": "event_new_year_d1",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "on_room_enter",
+          "trigger_key": "event_new_year"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d1_r1",
+          "char_key": "alex",
+          "char_state": "alex_sad",
+          "position": "left",
+          "text_key": "event_new_year_d1_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d1_r2",
+          "char_key": "robert",
+          "char_state": "robert_worried",
+          "position": "right",
+          "text_key": "event_new_year_d1_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d1_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d1_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d1_r4",
+          "char_key": "robert",
+          "char_state": "robert_sad",
+          "position": "right",
+          "text_key": "event_new_year_d1_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d1_r5",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d1_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d1_r6",
+          "char_key": "robert",
+          "char_state": "robert_worried",
+          "position": "right",
+          "text_key": "event_new_year_d1_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d1_r7",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_new_year_d1_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d2",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_cocoa_cart"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d2_r1",
+          "char_key": "henry",
+          "char_state": "henry_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d2_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d2_r2",
+          "char_key": "nick",
+          "char_state": "nick_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d2_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d2_r3",
+          "char_key": "henry",
+          "char_state": "henry_smile",
+          "position": "left",
+          "text_key": "event_new_year_d2_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d2_r4",
+          "char_key": "nick",
+          "char_state": "nick_laugh",
+          "position": "right",
+          "text_key": "event_new_year_d2_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d2_r5",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d2_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d2_r6",
+          "char_key": "nick",
+          "char_state": "nick_smile",
+          "position": "right",
+          "text_key": "event_new_year_d2_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d3",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_new_year_tree"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d3_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d3_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d3_r2",
+          "char_key": "nick",
+          "char_state": "nick_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d3_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d3_r3",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d3_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d4",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_winter_bench"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d4_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d4_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d4_r2",
+          "char_key": "henry",
+          "char_state": "henry_smile",
+          "position": "right",
+          "text_key": "event_new_year_d4_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d5",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_winter_sign"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d5_r1",
+          "char_key": "crouch",
+          "char_state": "crouch_angry",
+          "position": "right",
+          "text_key": "event_new_year_d5_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d5_r2",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d5_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d5_r3",
+          "char_key": "crouch",
+          "char_state": "crouch_haughty",
+          "position": "right",
+          "text_key": "event_new_year_d5_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d5_r4",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d5_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d5_r5",
+          "char_key": "crouch",
+          "char_state": "crouch_angry",
+          "position": "right",
+          "text_key": "event_new_year_d5_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d5_r6",
+          "char_key": "alex",
+          "char_state": "alex_sad",
+          "position": "left",
+          "text_key": "event_new_year_d5_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d6",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_cocoa_service"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d6_r1",
+          "char_key": "lisa",
+          "char_state": "lisa_smile",
+          "position": "right",
+          "text_key": "event_new_year_d6_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d6_r2",
+          "char_key": "jerry",
+          "char_state": "jerry_smug",
+          "position": "left",
+          "text_key": "event_new_year_d6_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d6_r3",
+          "char_key": "lisa",
+          "char_state": "lisa_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d6_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d7",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_snowman"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d7_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d7_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d7_r2",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_new_year_d7_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d7_r3",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d7_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d7_r4",
+          "char_key": "annie",
+          "char_state": "annie_wink",
+          "position": "right",
+          "text_key": "event_new_year_d7_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d8",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_skating_rink"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d8_r1",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d8_r1_loc",
+          "decor_key": "snowball_collar",
+          "dialog_decor_atlas": "dialog_decor_event_new_year"
+        },
+        {
+          "id": "event_new_year_d8_r2",
+          "char_key": "crouch",
+          "char_state": "crouch_surprised",
+          "position": "right",
+          "text_key": "event_new_year_d8_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d8_r3",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d8_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d8_r4",
+          "char_key": "crouch",
+          "char_state": "crouch_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d8_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d8_r5",
+          "char_key": "alex",
+          "char_state": "alex_sad",
+          "position": "left",
+          "text_key": "event_new_year_d8_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d8_r6",
+          "char_key": "crouch",
+          "char_state": "crouch_angry",
+          "position": "right",
+          "text_key": "event_new_year_d8_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d8_r7",
+          "char_key": "anna",
+          "char_state": "anna_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d8_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d9",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_gingerbread"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d9_r1",
+          "char_key": "lisa",
+          "char_state": "lisa_worried",
+          "position": "right",
+          "text_key": "event_new_year_d9_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d9_r2",
+          "char_key": "jerry",
+          "char_state": "jerry_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d9_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d9_r3",
+          "char_key": "lisa",
+          "char_state": "lisa_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d9_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d9_r4",
+          "char_key": "jerry",
+          "char_state": "jerry_smile",
+          "position": "left",
+          "text_key": "event_new_year_d9_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d10",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_rink_lamp_right"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d10_r1",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d10_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d10_r2",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "right",
+          "text_key": "event_new_year_d10_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d10_r3",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d10_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_pay_dialogue1",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "event_new_year_pay_dialogue1"
+        }
+      ],
+      "award": 5,
+      "replicas": [
+        {
+          "id": "event_new_year_pay_dialogue1_r1",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_pay_dialogue1_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_pay_dialogue1_r2",
+          "char_key": "annie",
+          "char_state": "annie_wink",
+          "position": "right",
+          "text_key": "event_new_year_pay_dialogue1_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_pay_dialogue1_r3",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_pay_dialogue1_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "diamonds"
+    },
+    {
+      "id": "event_new_year_d11",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_bench_cushion"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d11_r1",
+          "char_key": "crouch",
+          "char_state": "crouch_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d11_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d11_r2",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_new_year_d11_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d11_r3",
+          "char_key": "crouch",
+          "char_state": "crouch_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d11_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d12",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_red_sled"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d12_r1",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d12_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d12_r2",
+          "char_key": "snowball",
+          "char_state": "snowball_angry",
+          "position": "right",
+          "text_key": "event_new_year_d12_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d12_r3",
+          "char_key": "alex",
+          "char_state": "alex_sad",
+          "position": "left",
+          "text_key": "event_new_year_d12_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d12_r4",
+          "char_key": "nick",
+          "char_state": "nick_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d12_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d12_r5",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d12_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d12_r6",
+          "char_key": "snowball",
+          "char_state": "snowball_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d12_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d12_r7",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d12_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d13",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_sled_blankets"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d13_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d13_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d13_r2",
+          "char_key": "crouch",
+          "char_state": "crouch_surprised",
+          "position": "right",
+          "text_key": "event_new_year_d13_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d13_r3",
+          "char_key": "snowball",
+          "char_state": "snowball_joy",
+          "position": "right",
+          "text_key": "event_new_year_d13_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d13_r4",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d13_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d13_r5",
+          "char_key": "crouch",
+          "char_state": "crouch_smile",
+          "position": "right",
+          "text_key": "event_new_year_d13_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d13_r6",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_new_year_d13_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d14",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_ice_skates"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d14_r1",
+          "char_key": "robert",
+          "char_state": "robert_worried",
+          "position": "right",
+          "text_key": "event_new_year_d14_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d14_r2",
+          "char_key": "annie",
+          "char_state": "annie_wink",
+          "position": "left",
+          "text_key": "event_new_year_d14_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d14_r3",
+          "char_key": "robert",
+          "char_state": "robert_sad",
+          "position": "right",
+          "text_key": "event_new_year_d14_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d14_r4",
+          "char_key": "annie",
+          "char_state": "annie_smile",
+          "position": "left",
+          "text_key": "event_new_year_d14_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_pay_dialogue2",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "dialog_point",
+          "trigger_key": "event_new_year_pay_dialogue2"
+        }
+      ],
+      "award": 1,
+      "replicas": [
+        {
+          "id": "event_new_year_pay_dialogue2_r1",
+          "char_key": "henry",
+          "char_state": "henry_neutral",
+          "position": "left",
+          "text_key": "event_new_year_pay_dialogue2_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_pay_dialogue2_r2",
+          "char_key": "nick",
+          "char_state": "nick_embarrassed",
+          "position": "right",
+          "text_key": "event_new_year_pay_dialogue2_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_pay_dialogue2_r3",
+          "char_key": "henry",
+          "char_state": "henry_smile",
+          "position": "left",
+          "text_key": "event_new_year_pay_dialogue2_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_pay_dialogue2_r4",
+          "char_key": "nick",
+          "char_state": "nick_smile",
+          "position": "right",
+          "text_key": "event_new_year_pay_dialogue2_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": "wand"
+    },
+    {
+      "id": "event_new_year_d15",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "after_action",
+          "trigger_key": "event_new_year_tree_star"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d15_r1",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d15_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d15_r2",
+          "char_key": "nick",
+          "char_state": "nick_laugh",
+          "position": "right",
+          "text_key": "event_new_year_d15_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d15_r3",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d15_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d15_r4",
+          "char_key": "crouch",
+          "char_state": "crouch_smile",
+          "position": "right",
+          "text_key": "event_new_year_d15_r4_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d15_r5",
+          "char_key": "snowball",
+          "char_state": "snowball_joy",
+          "position": "right",
+          "text_key": "event_new_year_d15_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d15_r6",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d15_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    },
+    {
+      "id": "event_new_year_d16",
+      "roomId": "event_new_year",
+      "conditions": [
+        {
+          "trigger_type": "on_room_finished",
+          "trigger_key": "event_new_year"
+        }
+      ],
+      "award": null,
+      "replicas": [
+        {
+          "id": "event_new_year_d16_r1",
+          "char_key": "robert",
+          "char_state": "robert_sad",
+          "position": "right",
+          "text_key": "event_new_year_d16_r1_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r2",
+          "char_key": "anna",
+          "char_state": "anna_smile",
+          "position": "left",
+          "text_key": "event_new_year_d16_r2_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r3",
+          "char_key": "robert",
+          "char_state": "robert_worried",
+          "position": "right",
+          "text_key": "event_new_year_d16_r3_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r4",
+          "char_key": "jerry",
+          "char_state": "jerry_smile",
+          "position": "left",
+          "text_key": "event_new_year_d16_r4_loc",
+          "decor_key": "gift_sleigh",
+          "dialog_decor_atlas": "dialog_decor_event_new_year"
+        },
+        {
+          "id": "event_new_year_d16_r5",
+          "char_key": "lisa",
+          "char_state": "lisa_smile",
+          "position": "right",
+          "text_key": "event_new_year_d16_r5_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r6",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d16_r6_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r7",
+          "char_key": "robert",
+          "char_state": "robert_worried",
+          "position": "right",
+          "text_key": "event_new_year_d16_r7_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r8",
+          "char_key": "henry",
+          "char_state": "henry_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d16_r8_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r9",
+          "char_key": "crouch",
+          "char_state": "crouch_neutral",
+          "position": "right",
+          "text_key": "event_new_year_d16_r9_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r10",
+          "char_key": "alex",
+          "char_state": "alex_neutral",
+          "position": "left",
+          "text_key": "event_new_year_d16_r10_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r11",
+          "char_key": "annie",
+          "char_state": "annie_wink",
+          "position": "right",
+          "text_key": "event_new_year_d16_r11_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        },
+        {
+          "id": "event_new_year_d16_r12",
+          "char_key": "alex",
+          "char_state": "alex_joy",
+          "position": "left",
+          "text_key": "event_new_year_d16_r12_loc",
+          "decor_key": "",
+          "dialog_decor_atlas": ""
+        }
+      ],
+      "award_type": ""
+    }
+  ],
+  "hasRepair": false,
+  "award": 0,
+  "allPartsOrderComment": "Порядок слоёв по z: от заднего плана к переднему; меняется в decor-viewer."
+}

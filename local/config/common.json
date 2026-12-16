@@ -1,0 +1,4019 @@
+{
+  "languages": {
+    "ru": "Русский",
+    "tr": "Türkçe",
+    "en": "English",
+    "es": "Español",
+    "pt": "Português",
+    "ar": "العربية",
+    "id": "Bahasa Indonesia",
+    "fr": "Français",
+    "ja": "日本語",
+    "it": "Italiano",
+    "de": "Deutsch",
+    "hi": "हिन्दी",
+    "az": "Azərbaycan dili",
+    "be": "Беларуская",
+    "he": "עברית",
+    "hy": "Հայերեն",
+    "ka": "ქართული",
+    "kk": "Қазақ тілі",
+    "ro": "Română",
+    "tk": "Türkmen dili",
+    "uk": "Українська",
+    "uz": "Oʻzbekcha",
+    "bg": "Български",
+    "ca": "Català",
+    "cs": "Čeština",
+    "fa": "فارسی",
+    "hu": "Magyar",
+    "ko": "한국어",
+    "nl": "Nederlands",
+    "pl": "Polski",
+    "sk": "Slovenčina",
+    "sr": "Српски",
+    "th": "ไทย",
+    "vi": "Tiếng Việt",
+    "zh": "中文"
+  },
+  "rooms": [
+    "room1",
+    "room2",
+    "room3",
+    "room4",
+    "room5"
+  ],
+  "levelsCount": 300,
+  "colorMapping": {
+    "yellow": "#ffcf3d",
+    "red": "#ff5b62",
+    "blue": "#53a7ff",
+    "green": "#92e85f",
+    "purple": "#bc7cff",
+    "gray": "#9ca0a6",
+    "b1": "#3b4253",
+    "b2": "#282d40",
+    "b3": "#3845a8",
+    "b4": "#818ffe",
+    "b5": "#6c63ff",
+    "c1": "#2d86c5",
+    "c2": "#26619e",
+    "c3": "#53759a",
+    "c4": "#c7cfd8",
+    "c5": "#0466e2",
+    "c6": "#2d7ff9",
+    "c7": "#86b2f9",
+    "c8": "#a0c4ff",
+    "c9": "#044bcd",
+    "g1": "#96a847",
+    "g2": "#bdf311",
+    "g3": "#5d943d",
+    "g4": "#50db00",
+    "g5": "#57c62f",
+    "g6": "#2bfe01",
+    "g7": "#31ae1a",
+    "g8": "#21723a",
+    "g9": "#065727",
+    "g10": "#066a2f",
+    "g11": "#388362",
+    "g12": "#57cc99",
+    "g13": "#8dafa5",
+    "k1": "#1e1c1c",
+    "n1": "#7d6b7d",
+    "n2": "#798386",
+    "n3": "#a39a93",
+    "o1": "#7e2200",
+    "o2": "#b94e14",
+    "o3": "#de5504",
+    "o4": "#ff8c42",
+    "o5": "#4e2809",
+    "o6": "#715033",
+    "o7": "#b07d4f",
+    "o8": "#d17915",
+    "o9": "#b46f0e",
+    "o10": "#f5a01e",
+    "o11": "#92610c",
+    "o12": "#deaf4a",
+    "o13": "#ffd166",
+    "o14": "#f0bb28",
+    "p1": "#603267",
+    "p2": "#cb00e6",
+    "p3": "#950983",
+    "p4": "#d41c87",
+    "p5": "#f72585",
+    "p6": "#ff70a6",
+    "p7": "#a3486a",
+    "p8": "#fc96b7",
+    "r1": "#b31d1b",
+    "r2": "#ff7f6e",
+    "r3": "#ff4d2d",
+    "r4": "#ff6b4a",
+    "r5": "#ef476f",
+    "r6": "#d7263d",
+    "t1": "#5bdcc2",
+    "t2": "#2a9d8f",
+    "t3": "#16c1c8",
+    "t4": "#2c5a5f",
+    "t5": "#7beafc",
+    "t6": "#1ea4cc",
+    "t7": "#4cc9f0",
+    "v1": "#633c93",
+    "v2": "#9b5de5",
+    "v3": "#784fa3",
+    "v4": "#7b00e0",
+    "w1": "#adb09f",
+    "w2": "#94fbff",
+    "y1": "#bdab75",
+    "y2": "#ffdf3d",
+    "y3": "#a38f27",
+    "y4": "#585d0b",
+    "f1": "#084a8a",
+    "f2": "#e52319",
+    "f3": "#c183ce",
+    "f4": "#d19e0b",
+    "f5": "#731f97",
+    "f6": "#4c6475",
+    "f7": "#075fc9",
+    "f8": "#115274",
+    "f9": "#a9499a",
+    "f10": "#b9340b",
+    "f11": "#258233",
+    "f12": "#0629a7",
+    "f13": "#539610",
+    "f14": "#d94909",
+    "f15": "#0c5157",
+    "f16": "#ba26c5",
+    "f17": "#594980",
+    "f18": "#f98e02",
+    "f19": "#9580ff",
+    "f20": "#a42d0b",
+    "f21": "#c45212",
+    "f22": "#729493",
+    "f23": "#e65703",
+    "f24": "#077401",
+    "f25": "#4f6892",
+    "f26": "#441209",
+    "f27": "#07b3ca",
+    "f28": "#0497b4",
+    "f29": "#1e99d2",
+    "f30": "#da1c22",
+    "f31": "#123a7c",
+    "f32": "#31c309",
+    "f33": "#235ea6",
+    "f34": "#c9493b",
+    "f35": "#2d5c1d",
+    "f36": "#f37d01",
+    "f37": "#9ab92d",
+    "f38": "#d40caf",
+    "f39": "#8b8adb",
+    "f40": "#8b9149"
+  },
+  "level_awards": {
+    "complexities": [
+      {
+        "id": "Educational",
+        "name_key": "complexity_educational_loc"
+      },
+      {
+        "id": "Easy",
+        "name_key": "complexity_easy_loc"
+      },
+      {
+        "id": "Medium",
+        "name_key": "complexity_medium_loc"
+      },
+      {
+        "id": "Hard",
+        "name_key": "complexity_hard_loc"
+      },
+      {
+        "id": "Legendary",
+        "name_key": "complexity_legendary_loc"
+      }
+    ],
+    "bonusTypes": [
+      {
+        "id": "bulb"
+      },
+      {
+        "id": "eraser"
+      },
+      {
+        "id": "wand"
+      },
+      {
+        "id": "ruler"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "complexity": "Educational",
+        "award": 0,
+        "bonus": "bulb",
+        "bonusCount": 3
+      },
+      {
+        "level": 2,
+        "complexity": "Educational",
+        "award": 0,
+        "bonus": "eraser",
+        "bonusCount": 3
+      },
+      {
+        "level": 3,
+        "complexity": "Easy",
+        "award": 60,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 4,
+        "complexity": "Easy",
+        "award": 60,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 5,
+        "complexity": "Easy",
+        "award": 60,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 6,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": "wand",
+        "bonusCount": 3
+      },
+      {
+        "level": 7,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 8,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 9,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": "ruler",
+        "bonusCount": 3
+      },
+      {
+        "level": 10,
+        "complexity": "Hard",
+        "award": 100,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 11,
+        "complexity": "Easy",
+        "award": 60,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 12,
+        "complexity": "Easy",
+        "award": 60,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 13,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 14,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 15,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 16,
+        "complexity": "Hard",
+        "award": 100,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 17,
+        "complexity": "Easy",
+        "award": 60,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 18,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 19,
+        "complexity": "Medium",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 20,
+        "complexity": "Hard",
+        "award": 100,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 21,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 22,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 23,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 24,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 25,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": "bulb",
+        "bonusCount": 1
+      },
+      {
+        "level": 26,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 27,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 28,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 29,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 30,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 31,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 32,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 33,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 34,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 35,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 36,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": "eraser",
+        "bonusCount": 1
+      },
+      {
+        "level": 37,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 38,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 39,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 40,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 41,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 42,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 43,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 44,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 45,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 46,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 47,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 48,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 49,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 50,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": "wand",
+        "bonusCount": 1
+      },
+      {
+        "level": 51,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 52,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 53,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 54,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 55,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 56,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 57,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 58,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 59,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 60,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 61,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": "ruler",
+        "bonusCount": 2
+      },
+      {
+        "level": 62,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 63,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 64,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 65,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 66,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 67,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 68,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 69,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 70,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 71,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 72,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 73,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 74,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 75,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 76,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": "bulb",
+        "bonusCount": 1
+      },
+      {
+        "level": 77,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 78,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 79,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 80,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 81,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 82,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 83,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 84,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 85,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 86,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 87,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 88,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 89,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 90,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 91,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": "eraser",
+        "bonusCount": 1
+      },
+      {
+        "level": 92,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 93,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 94,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 95,
+        "complexity": "Medium",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 96,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 97,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 98,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 99,
+        "complexity": "Easy",
+        "award": 70,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 100,
+        "complexity": "Legendary",
+        "award": 150,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 101,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 102,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 103,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 104,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 105,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 106,
+        "complexity": "Legendary",
+        "award": 200,
+        "bonus": "wand",
+        "bonusCount": 1
+      },
+      {
+        "level": 107,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 108,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 109,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 110,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 111,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 112,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 113,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 114,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 115,
+        "complexity": "Legendary",
+        "award": 200,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 116,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 117,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 118,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 119,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 120,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 121,
+        "complexity": "Legendary",
+        "award": 200,
+        "bonus": "ruler",
+        "bonusCount": 2
+      },
+      {
+        "level": 122,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 123,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 124,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 125,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 126,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 127,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 128,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 129,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 130,
+        "complexity": "Legendary",
+        "award": 200,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 131,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 132,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 133,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 134,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 135,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 136,
+        "complexity": "Legendary",
+        "award": 200,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 137,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 138,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 139,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 140,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 141,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 142,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 143,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 144,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 145,
+        "complexity": "Legendary",
+        "award": 200,
+        "bonus": "bulb",
+        "bonusCount": 1
+      },
+      {
+        "level": 146,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 147,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 148,
+        "complexity": "Hard",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 149,
+        "complexity": "Easy",
+        "award": 80,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 150,
+        "complexity": "Medium",
+        "award": 105,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 151,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 152,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 153,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 154,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 155,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 156,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 157,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 158,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 159,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 160,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 161,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 162,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 163,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 164,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 165,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 166,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": "eraser",
+        "bonusCount": 1
+      },
+      {
+        "level": 167,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 168,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 169,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 170,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 171,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 172,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 173,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 174,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 175,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 176,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 177,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 178,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 179,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 180,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 181,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 182,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 183,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 184,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 185,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 186,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 187,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 188,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 189,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 190,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": "wand",
+        "bonusCount": 1
+      },
+      {
+        "level": 191,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 192,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 193,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 194,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 195,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 196,
+        "complexity": "Legendary",
+        "award": 250,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 197,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 198,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 199,
+        "complexity": "Medium",
+        "award": 120,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 200,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 201,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 202,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 203,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 204,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 205,
+        "complexity": "Legendary",
+        "award": 300,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 206,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 207,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 208,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 209,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 210,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 211,
+        "complexity": "Legendary",
+        "award": 300,
+        "bonus": "ruler",
+        "bonusCount": 2
+      },
+      {
+        "level": 212,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 213,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 214,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 215,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 216,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 217,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 218,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 219,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 220,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 221,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 222,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 223,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 224,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 225,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 226,
+        "complexity": "Legendary",
+        "award": 300,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 227,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 228,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 229,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 230,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 231,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 232,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 233,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 234,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 235,
+        "complexity": "Legendary",
+        "award": 300,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 236,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 237,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 238,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 239,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 240,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 241,
+        "complexity": "Legendary",
+        "award": 300,
+        "bonus": "bulb",
+        "bonusCount": 1
+      },
+      {
+        "level": 242,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 243,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 244,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 245,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 246,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 247,
+        "complexity": "Hard",
+        "award": 110,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 248,
+        "complexity": "Medium",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 249,
+        "complexity": "Easy",
+        "award": 85,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 250,
+        "complexity": "Legendary",
+        "award": 300,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 251,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 252,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 253,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 254,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 255,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 256,
+        "complexity": "Legendary",
+        "award": 400,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 257,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 258,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 259,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 260,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 261,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 262,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 263,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 264,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 265,
+        "complexity": "Legendary",
+        "award": 400,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 266,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 267,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 268,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 269,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 270,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 271,
+        "complexity": "Legendary",
+        "award": 400,
+        "bonus": "eraser",
+        "bonusCount": 1
+      },
+      {
+        "level": 272,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 273,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 274,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 275,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 276,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 277,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 278,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 279,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 280,
+        "complexity": "Legendary",
+        "award": 400,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 281,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 282,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 283,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 284,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 285,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 286,
+        "complexity": "Legendary",
+        "award": 400,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 287,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 288,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 289,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 290,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 291,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 292,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 293,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 294,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 295,
+        "complexity": "Legendary",
+        "award": 400,
+        "bonus": "wand",
+        "bonusCount": 1
+      },
+      {
+        "level": 296,
+        "complexity": "Easy",
+        "award": 90,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 297,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 298,
+        "complexity": "Hard",
+        "award": 140,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 299,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      },
+      {
+        "level": 300,
+        "complexity": "Medium",
+        "award": 115,
+        "bonus": null,
+        "bonusCount": null
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "anna",
+      "states": [
+        "anna_angry",
+        "anna_neutral",
+        "anna_sad",
+        "anna_fear",
+        "anna_embarrassed",
+        "anna_happy",
+        "anna_smile"
+      ]
+    },
+    {
+      "id": "alex",
+      "states": [
+        "alex_neutral",
+        "alex_joy",
+        "alex_sad",
+        "alex_angry"
+      ]
+    },
+    {
+      "id": "victor",
+      "states": [
+        "victor_neutral",
+        "victor_smirk"
+      ]
+    },
+    {
+      "id": "mary",
+      "states": [
+        "mary_neutral",
+        "mary_smile",
+        "mary_angry"
+      ]
+    },
+    {
+      "id": "henry",
+      "states": [
+        "henry_neutral",
+        "henry_smile",
+        "henry_embarrassed"
+      ]
+    },
+    {
+      "id": "kate",
+      "states": [
+        "kate_neutral",
+        "kate_smile"
+      ]
+    },
+    {
+      "id": "cat",
+      "states": [
+        "cat_neutral",
+        "cat_joy",
+        "cat_embarrassed"
+      ]
+    },
+    {
+      "id": "annie",
+      "states": [
+        "annie_smile",
+        "annie_wink"
+      ]
+    },
+    {
+      "id": "robert",
+      "states": [
+        "robert_worried",
+        "robert_sad"
+      ]
+    },
+    {
+      "id": "jerry",
+      "states": [
+        "jerry_neutral",
+        "jerry_smile",
+        "jerry_smug"
+      ]
+    },
+    {
+      "id": "lisa",
+      "states": [
+        "lisa_neutral",
+        "lisa_smile",
+        "lisa_worried"
+      ]
+    },
+    {
+      "id": "nick",
+      "states": [
+        "nick_neutral",
+        "nick_laugh",
+        "nick_smile",
+        "nick_embarrassed"
+      ]
+    },
+    {
+      "id": "crouch",
+      "states": [
+        "crouch_angry",
+        "crouch_haughty",
+        "crouch_surprised",
+        "crouch_neutral",
+        "crouch_smile"
+      ]
+    },
+    {
+      "id": "snowball",
+      "states": [
+        "snowball_angry",
+        "snowball_neutral",
+        "snowball_joy"
+      ]
+    }
+  ],
+  "atlas_hashes": {
+    "characters_alex": "_d63122c0",
+    "characters_anna": "_2b1b34d4",
+    "characters_annie": "_50030120",
+    "characters_cat": "_8da4cb16",
+    "characters_crouch": "_efcc1212",
+    "characters_henry": "_470a78bb",
+    "characters_jerry": "_1febfb74",
+    "characters_kate": "_a274fc51",
+    "characters_lisa": "_10d74143",
+    "characters_mary": "_182c262b",
+    "characters_nick": "_65615669",
+    "characters_robert": "_c16809af",
+    "characters_snowball": "_ab6e6115",
+    "characters_victor": "_6aed95b1",
+    "dialog_decor_event_new_year": "_739c1703",
+    "dialog_decor_room1": "_a2571aa3",
+    "dialog_decor_room2": "_33f775db",
+    "dialog_decor_room3": "_a8b6eedb",
+    "dialog_decor_room4": "_005c6ef5",
+    "dialog_decor_room5": "_7c40b7ea",
+    "event_intro_new_year": "_47fd67ce",
+    "event_new_year": "_61f01b82",
+    "level_themes_summer": "_8c896f32",
+    "level_themes_winter": "_4b5a0970",
+    "offer_new_year_set": "_9d8d0124",
+    "offer_newbie_set": "_087d48cd",
+    "offer_no_ads": "_57f8a5ef",
+    "offer_room2_set": "_4b5458de",
+    "offer_room3_set": "_71b79316",
+    "offer_room4_set": "_80c231d5",
+    "offer_room5_set": "_72178874",
+    "rooms_room1-decor": "_a7a61bd3",
+    "rooms_room1-repair": "_63682474",
+    "rooms_room1-surfaces": "_2f17adae",
+    "rooms_room2-decor": "_b84cc50d",
+    "rooms_room2-repair": "_1fbefbd6",
+    "rooms_room2-surfaces": "_ff0d3986",
+    "rooms_room3-decor": "_9620223c",
+    "rooms_room3-repair": "_dccaa075",
+    "rooms_room3-surfaces": "_7c085b80",
+    "rooms_room4-decor": "_6d13ade2",
+    "rooms_room4-repair": "_07a89697",
+    "rooms_room4-surfaces": "_a846a269",
+    "rooms_room5-decor": "_7cea37f0",
+    "rooms_room5-repair": "_33706f48",
+    "rooms_room5-surfaces": "_eb425dd8",
+    "ui_daily_gift": "_98ad1539",
+    "ui_loader": "_b74270ae",
+    "ui_lobby": "_933b8344",
+    "ui_panel": "_84dd392b",
+    "ui_preloader": "_ae782933",
+    "ui_resources": "_8730a179",
+    "ui_room_preview": "_288b5b6b",
+    "ui_shop": "_159484b6"
+  },
+  "placement_multipliers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "constants": {
+    "lifes_refill_price": 25,
+    "lifes_refill_with_ad_count": 1,
+    "lifes_total_count": 5,
+    "bulb_rebuy_price": 45,
+    "bulb_rebuy_count": 3,
+    "bulb_rebuy_with_ad_count": 1,
+    "eraser_rebuy_price": 45,
+    "eraser_rebuy_count": 3,
+    "eraser_rebuy_with_ad_count": 1,
+    "wand_rebuy_price": 45,
+    "wand_rebuy_count": 3,
+    "wand_rebuy_with_ad_count": 1,
+    "ruler_rebuy_price": 75,
+    "ruler_rebuy_count": 5,
+    "ruler_rebuy_with_ad_count": 3,
+    "stars_rebuy_price": 25,
+    "stars_rebuy_count": 3,
+    "stars_rebuy_with_ad_count": 1,
+    "can_get_daily_gift_after_level": 5,
+    "superbooster_from_level": 0,
+    "superbooster_levels_to_activate": 10,
+    "superbooster_arrows_to_use": 4,
+    "level_of_day_from_level": 10,
+    "limited_stars_by_ads_from_level": 25000,
+    "limited_stars_by_ads_every_level": 1,
+    "events_from_level": 25,
+    "interstitial_from_level": 5,
+    "interstitial_delay_minutes": 3
+  },
+  "sounds": [
+    {
+      "key": "button_click",
+      "volume": 1
+    },
+    {
+      "key": "popup",
+      "volume": 1
+    },
+    {
+      "key": "arrow_complete",
+      "volume": 1
+    },
+    {
+      "key": "arrow_fail",
+      "volume": 1
+    },
+    {
+      "key": "win",
+      "volume": 1
+    },
+    {
+      "key": "loose",
+      "volume": 1
+    },
+    {
+      "key": "reward",
+      "volume": 1
+    },
+    {
+      "key": "booster_use",
+      "volume": 1
+    },
+    {
+      "key": "dialog_replica",
+      "volume": 1
+    },
+    {
+      "key": "dialog",
+      "volume": 1
+    },
+    {
+      "key": "repair",
+      "volume": 1
+    },
+    {
+      "key": "decor",
+      "volume": 1
+    },
+    {
+      "key": "phone",
+      "volume": 1
+    },
+    {
+      "key": "music_arrows_1",
+      "volume": 1
+    },
+    {
+      "key": "music_rooms_1",
+      "volume": 1
+    },
+    {
+      "key": "music_rooms_2",
+      "volume": 1
+    },
+    {
+      "key": "music_rooms_3",
+      "volume": 1
+    }
+  ],
+  "muzicVolume": 0.2,
+  "soundVolume": 0.3,
+  "shop": [
+    {
+      "id": 1,
+      "haveMark": false,
+      "key": "shop_lot1",
+      "type": "small",
+      "currencyType": "iap",
+      "imageKey": "diamonds1",
+      "backgroundKey": "shop_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 2,
+      "haveMark": false,
+      "key": "shop_lot2",
+      "type": "small",
+      "currencyType": "iap",
+      "imageKey": "diamonds2",
+      "backgroundKey": "shop_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 3,
+      "haveMark": false,
+      "key": "shop_lot3",
+      "type": "small",
+      "currencyType": "iap",
+      "imageKey": "diamonds3",
+      "backgroundKey": "shop_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 4,
+      "haveMark": false,
+      "key": "shop_lot4",
+      "type": "small",
+      "currencyType": "iap",
+      "imageKey": "diamonds4",
+      "backgroundKey": "shop_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 5,
+      "haveMark": true,
+      "key": "shop_lot5",
+      "type": "small",
+      "mark": "ui_hit",
+      "markImageKey": "hit_bg",
+      "markStrokeColor": "#c71e63",
+      "currencyType": "iap",
+      "imageKey": "diamonds5",
+      "backgroundKey": "shop_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 6,
+      "haveMark": false,
+      "key": "shop_lot6",
+      "type": "small",
+      "currencyType": "iap",
+      "imageKey": "diamonds6",
+      "backgroundKey": "shop_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 7,
+      "haveMark": false,
+      "key": "shop_lot7",
+      "type": "big",
+      "currencyType": "iap",
+      "imageKey": "bundle1_image",
+      "backgroundKey": "shop_big_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 8,
+      "haveMark": true,
+      "key": "shop_lot8",
+      "type": "big",
+      "mark": "ui_best_value",
+      "markImageKey": "best_value_bg",
+      "markStrokeColor": "#a83f1a",
+      "currencyType": "iap",
+      "imageKey": "bundle2_image",
+      "backgroundKey": "shop_big_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 9,
+      "haveMark": false,
+      "key": "shop_lot9",
+      "type": "big",
+      "currencyType": "iap",
+      "imageKey": "bundle3_image",
+      "backgroundKey": "shop_big_item_panel",
+      "atlasKey": "ui_shop"
+    },
+    {
+      "id": 10,
+      "haveMark": false,
+      "key": "shop_lot10",
+      "type": "big",
+      "currencyType": "iap",
+      "imageKey": "no_ads_bundle_image",
+      "backgroundKey": "shop_big_item_panel",
+      "atlasKey": "ui_shop"
+    }
+  ],
+  "lots": [
+    {
+      "id": 1,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 70
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 200
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 450
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 800
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 1500
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 100
+        },
+        {
+          "type": "bulb",
+          "count": 1
+        },
+        {
+          "type": "eraser",
+          "count": 1
+        },
+        {
+          "type": "wand",
+          "count": 1
+        },
+        {
+          "type": "ruler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 250
+        },
+        {
+          "type": "bulb",
+          "count": 3
+        },
+        {
+          "type": "eraser",
+          "count": 3
+        },
+        {
+          "type": "wand",
+          "count": 3
+        },
+        {
+          "type": "ruler",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 550
+        },
+        {
+          "type": "bulb",
+          "count": 7
+        },
+        {
+          "type": "eraser",
+          "count": 7
+        },
+        {
+          "type": "wand",
+          "count": 7
+        },
+        {
+          "type": "ruler",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "adsDisable": -1,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 0
+        },
+        {
+          "type": "bulb",
+          "count": 1
+        },
+        {
+          "type": "eraser",
+          "count": 1
+        },
+        {
+          "type": "wand",
+          "count": 1
+        },
+        {
+          "type": "ruler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "adsDisable": -1,
+      "rewards": [
+        {
+          "type": "bulb",
+          "count": 2
+        },
+        {
+          "type": "eraser",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 150
+        },
+        {
+          "type": "bulb",
+          "count": 1
+        },
+        {
+          "type": "eraser",
+          "count": 1
+        },
+        {
+          "type": "wand",
+          "count": 1
+        },
+        {
+          "type": "ruler",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 100
+        },
+        {
+          "type": "coins",
+          "count": 3000
+        },
+        {
+          "type": "bulb",
+          "count": 2
+        },
+        {
+          "type": "eraser",
+          "count": 2
+        },
+        {
+          "type": "wand",
+          "count": 2
+        },
+        {
+          "type": "ruler",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 100
+        },
+        {
+          "type": "coins",
+          "count": 5500
+        },
+        {
+          "type": "bulb",
+          "count": 2
+        },
+        {
+          "type": "eraser",
+          "count": 2
+        },
+        {
+          "type": "wand",
+          "count": 2
+        },
+        {
+          "type": "ruler",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 110
+        },
+        {
+          "type": "coins",
+          "count": 8500
+        },
+        {
+          "type": "bulb",
+          "count": 2
+        },
+        {
+          "type": "eraser",
+          "count": 2
+        },
+        {
+          "type": "wand",
+          "count": 2
+        },
+        {
+          "type": "ruler",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 120
+        },
+        {
+          "type": "coins",
+          "count": 9000
+        },
+        {
+          "type": "bulb",
+          "count": 2
+        },
+        {
+          "type": "eraser",
+          "count": 2
+        },
+        {
+          "type": "wand",
+          "count": 2
+        },
+        {
+          "type": "ruler",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 400
+        },
+        {
+          "type": "bulb",
+          "count": 3
+        },
+        {
+          "type": "eraser",
+          "count": 3
+        },
+        {
+          "type": "wand",
+          "count": 3
+        },
+        {
+          "type": "ruler",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "daily_gift": [
+    {
+      "id": 1,
+      "key": "daily_gift1",
+      "type": "small",
+      "backgroundKey": "daily_award_panel",
+      "backgroundInactiveKey": "daily_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "daily_gift2",
+      "type": "small",
+      "backgroundKey": "daily_award_panel",
+      "backgroundInactiveKey": "daily_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "bulb",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "daily_gift3",
+      "type": "small",
+      "backgroundKey": "daily_award_panel",
+      "backgroundInactiveKey": "daily_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "eraser",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "daily_gift4",
+      "type": "small",
+      "backgroundKey": "daily_award_panel",
+      "backgroundInactiveKey": "daily_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "wand",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "daily_gift5",
+      "type": "small",
+      "backgroundKey": "daily_award_panel",
+      "backgroundInactiveKey": "daily_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "coins",
+          "count": 2500
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": "daily_gift6",
+      "type": "small",
+      "backgroundKey": "daily_award_panel",
+      "backgroundInactiveKey": "daily_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "ruler",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": "daily_gift7",
+      "type": "big",
+      "backgroundKey": "daily_big_award_panel",
+      "backgroundInactiveKey": "daily_big_award_panel_inactive",
+      "atlasKey": "ui_daily_gift",
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 100
+        },
+        {
+          "type": "bulb",
+          "count": 3
+        },
+        {
+          "type": "eraser",
+          "count": 3
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": 101,
+      "afterHours": 24,
+      "titleKey": "return_1d_title",
+      "bodyKey": "return_1d_body"
+    },
+    {
+      "id": 102,
+      "afterHours": 48,
+      "titleKey": "return_2d_title",
+      "bodyKey": "return_2d_body"
+    },
+    {
+      "id": 103,
+      "afterHours": 72,
+      "titleKey": "return_3d_title",
+      "bodyKey": "return_3d_body"
+    },
+    {
+      "id": 105,
+      "afterHours": 120,
+      "titleKey": "return_5d_title",
+      "bodyKey": "return_5d_body"
+    },
+    {
+      "id": 107,
+      "afterHours": 168,
+      "titleKey": "return_7d_title",
+      "bodyKey": "return_7d_body"
+    },
+    {
+      "id": 114,
+      "afterHours": 336,
+      "titleKey": "return_14d_title",
+      "bodyKey": "return_14d_body"
+    },
+    {
+      "id": 130,
+      "afterHours": 720,
+      "titleKey": "return_30d_title",
+      "bodyKey": "return_30d_body"
+    }
+  ],
+  "level_of_the_day": [
+    {
+      "id": 1,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "bulb",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "eraser",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "bulb",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "wand",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "eraser",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "bulb",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 15
+        },
+        {
+          "type": "wand",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "level_themes": [
+    {
+      "key": "summer",
+      "priority": 1,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "atlas_key": "level_themes_summer",
+      "header_color": "#783e34"
+    },
+    {
+      "key": "winter",
+      "priority": 3,
+      "start_date": "2026-12-01",
+      "end_date": "2027-02-28",
+      "atlas_key": "level_themes_winter",
+      "header_color": "#1f3d59"
+    }
+  ],
+  "offers": [
+    {
+      "key": "no_ads",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#531E74"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#0D542F"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#642B09"
+        },
+        "time_left": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#634029"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#6F0104"
+        },
+        "description": {
+          "fill_color": "#E2A47B",
+          "is_stroke": true,
+          "stroke_color": "#482C19"
+        }
+      },
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": -4.333,
+          "y": -117.833
+        },
+        "shine": {
+          "x": 6.333,
+          "y": -285.167
+        },
+        "close_button": {
+          "x": 186,
+          "y": -209.833
+        },
+        "buy_button": {
+          "x": -2,
+          "y": 345.5
+        },
+        "price": {
+          "x": 5.333,
+          "y": 346.167
+        },
+        "safe_area": {
+          "x": -2.333,
+          "y": 103.5,
+          "width": 385,
+          "height": 308
+        },
+        "description": {
+          "x": -0.667,
+          "y": 256.833,
+          "width": 291,
+          "height": 57
+        },
+        "discount": {
+          "x": 200.333,
+          "y": 297.167,
+          "angle": -20
+        },
+        "discount_label": {
+          "x": 171,
+          "y": 316.833
+        },
+        "time_left": {
+          "x": 21,
+          "y": -55.833
+        }
+      },
+      "id": 101,
+      "atlasKey": "offer_no_ads",
+      "discount": "-50%",
+      "haveDescription": true,
+      "descriptionKey": "no_ads_desc",
+      "trigger": "on_inter_show",
+      "global_start": -1,
+      "global_end": -1,
+      "duration": 24
+    },
+    {
+      "key": "newbie_set",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#780F40"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#0D542F"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#642B09"
+        },
+        "time_left": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#965224"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#6F0104"
+        }
+      },
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": -0.5,
+          "y": -380.167
+        },
+        "shine": {
+          "x": -6.833,
+          "y": -353.167
+        },
+        "close_button": {
+          "x": 197.833,
+          "y": -256.5
+        },
+        "buy_button": {
+          "x": -2.167,
+          "y": 381.833
+        },
+        "price": {
+          "x": 4.833,
+          "y": 383.167
+        },
+        "safe_area": {
+          "x": 0.833,
+          "y": 179.833,
+          "width": 397,
+          "height": 319
+        },
+        "discount": {
+          "x": 200.5,
+          "y": 327.167,
+          "angle": -20
+        },
+        "discount_label": {
+          "x": 171.833,
+          "y": 348.5
+        },
+        "time_left": {
+          "x": 23.167,
+          "y": -26.167
+        }
+      },
+      "id": 102,
+      "atlasKey": "offer_newbie_set",
+      "discount": "-50%",
+      "haveDescription": false,
+      "descriptionKey": "newbie_set_desc",
+      "trigger": "on_level_complete_15",
+      "global_start": -1,
+      "global_end": -1,
+      "duration": 48
+    },
+    {
+      "key": "room2_set",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#531E74"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#0D542F"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#642B09"
+        },
+        "time_left": {
+          "fill_color": "#FFEBCE",
+          "is_stroke": true,
+          "stroke_color": "#6A4513"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#6F0104"
+        }
+      },
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": -5.833,
+          "y": -85
+        },
+        "shine": {
+          "x": 6.5,
+          "y": -260.667
+        },
+        "close_button": {
+          "x": 192.5,
+          "y": -182.667
+        },
+        "buy_button": {
+          "x": -2.167,
+          "y": 370.333
+        },
+        "price": {
+          "x": 2.167,
+          "y": 371.667
+        },
+        "safe_area": {
+          "x": 1.167,
+          "y": 158,
+          "width": 398,
+          "height": 318
+        },
+        "discount": {
+          "x": 207.833,
+          "y": 314.333,
+          "angle": -20
+        },
+        "discount_label": {
+          "x": 177.833,
+          "y": 335.667
+        },
+        "time_left": {
+          "x": 18.833,
+          "y": -22.333
+        }
+      },
+      "id": 103,
+      "atlasKey": "offer_room2_set",
+      "discount": "-75%",
+      "haveDescription": false,
+      "descriptionKey": "room2_set_desc",
+      "trigger": "on_room_start_room2",
+      "global_start": -1,
+      "global_end": -1,
+      "duration": 24
+    },
+    {
+      "key": "room3_set",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#084B4B"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#0D542F"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#642B09"
+        },
+        "time_left": {
+          "fill_color": "#FFEBCE",
+          "is_stroke": true,
+          "stroke_color": "#6A4513"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#6F0104"
+        }
+      },
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": 3.167,
+          "y": -86.833
+        },
+        "shine": {
+          "x": 15.5,
+          "y": -262.5
+        },
+        "close_button": {
+          "x": 277.5,
+          "y": -171.833
+        },
+        "buy_button": {
+          "x": 6.833,
+          "y": 368.5
+        },
+        "price": {
+          "x": 11.167,
+          "y": 369.833
+        },
+        "safe_area": {
+          "x": 10.167,
+          "y": 156.167,
+          "width": 398,
+          "height": 318
+        },
+        "discount": {
+          "x": 216.833,
+          "y": 312.5,
+          "angle": -20
+        },
+        "discount_label": {
+          "x": 186.833,
+          "y": 333.833
+        },
+        "time_left": {
+          "x": 24.5,
+          "y": -16.167
+        }
+      },
+      "id": 105,
+      "atlasKey": "offer_room3_set",
+      "discount": "-75%",
+      "haveDescription": false,
+      "descriptionKey": "room3_set_desc",
+      "trigger": "on_room_start_room3",
+      "global_start": -1,
+      "global_end": -1,
+      "duration": 24
+    },
+    {
+      "key": "room4_set",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#531E74"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#0D542F"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#642B09"
+        },
+        "time_left": {
+          "fill_color": "#FFEBCE",
+          "is_stroke": true,
+          "stroke_color": "#6A4513"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#6F0104"
+        }
+      },
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": 4.833,
+          "y": -80.667
+        },
+        "shine": {
+          "x": 16.5,
+          "y": -257.667
+        },
+        "close_button": {
+          "x": 202.5,
+          "y": -176
+        },
+        "buy_button": {
+          "x": 7.833,
+          "y": 377
+        },
+        "price": {
+          "x": 12.167,
+          "y": 378.333
+        },
+        "safe_area": {
+          "x": 11.167,
+          "y": 164.667,
+          "width": 398,
+          "height": 318
+        },
+        "discount": {
+          "x": 217.833,
+          "y": 321,
+          "angle": -20
+        },
+        "discount_label": {
+          "x": 187.833,
+          "y": 342.333
+        },
+        "time_left": {
+          "x": 28.833,
+          "y": -15.667
+        }
+      },
+      "id": 106,
+      "atlasKey": "offer_room4_set",
+      "discount": "-75%",
+      "haveDescription": false,
+      "descriptionKey": "room4_set_desc",
+      "trigger": "on_room_start_room4",
+      "global_start": -1,
+      "global_end": -1,
+      "duration": 24
+    },
+    {
+      "key": "room5_set",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#531E74"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#0D542F"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#642B09"
+        },
+        "time_left": {
+          "fill_color": "#FFEBCE",
+          "is_stroke": true,
+          "stroke_color": "#6A4513"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#6F0104"
+        }
+      },
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": -6.333,
+          "y": -22.667
+        },
+        "shine": {
+          "x": -90,
+          "y": -269.667
+        },
+        "close_button": {
+          "x": 182.667,
+          "y": -118.333
+        },
+        "buy_button": {
+          "x": -12,
+          "y": 434.667
+        },
+        "price": {
+          "x": -7.667,
+          "y": 436
+        },
+        "safe_area": {
+          "x": -2.667,
+          "y": 222.333,
+          "width": 398,
+          "height": 318
+        },
+        "discount": {
+          "x": 198,
+          "y": 378.667,
+          "angle": -20
+        },
+        "discount_label": {
+          "x": 168,
+          "y": 400
+        },
+        "time_left": {
+          "x": 21.667,
+          "y": 36
+        }
+      },
+      "id": 107,
+      "atlasKey": "offer_room5_set",
+      "discount": "-75%",
+      "haveDescription": false,
+      "descriptionKey": "room5_set_desc",
+      "trigger": "on_room_start_room5",
+      "global_start": -1,
+      "global_end": -1,
+      "duration": 24
+    },
+    {
+      "key": "new_year_set",
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": -0.167,
+          "y": -24.167
+        },
+        "shine": {
+          "x": 0.167,
+          "y": -268.167
+        },
+        "close_button": {
+          "x": 266.833,
+          "y": -53.5
+        },
+        "buy_button": {
+          "x": -0.167,
+          "y": 478.5
+        },
+        "price": {
+          "x": -0.167,
+          "y": 478.833
+        },
+        "safe_area": {
+          "x": -0.167,
+          "y": 256.833,
+          "width": 435,
+          "height": 299
+        },
+        "discount": {
+          "x": 203.5,
+          "y": 437.5,
+          "angle": 14
+        },
+        "discount_label": {
+          "x": 199.833,
+          "y": 438.833
+        },
+        "time_left": {
+          "x": -0.5,
+          "y": 61.5
+        }
+      },
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#431A30"
+        },
+        "price": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#11494B"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#633915"
+        },
+        "time_left": {
+          "fill_color": "#FFEBCE",
+          "is_stroke": true,
+          "stroke_color": "#431A30"
+        },
+        "discount": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#431A30"
+        }
+      },
+      "id": 123,
+      "atlasKey": "offer_new_year_set",
+      "discount": "-80%",
+      "haveDescription": false,
+      "descriptionKey": "new_year_set_desc",
+      "trigger": "on_lobby_enter",
+      "global_start": "2026-12-24",
+      "global_end": "2027-01-08",
+      "duration": -1
+    }
+  ],
+  "events": [
+    {
+      "elements_pos": {
+        "panel": {
+          "x": 0,
+          "y": 0
+        },
+        "header": {
+          "x": -0.167,
+          "y": -23.5
+        },
+        "play_button": {
+          "x": -0.167,
+          "y": 478.5
+        },
+        "play": {
+          "x": -0.5,
+          "y": 479.167
+        },
+        "close_button": {
+          "x": 266.833,
+          "y": -53.5
+        },
+        "description": {
+          "x": 0.167,
+          "y": 152.167,
+          "width": 470,
+          "height": 108
+        },
+        "safe_area": {
+          "x": -0.167,
+          "y": 336.167,
+          "width": 485,
+          "height": 121
+        },
+        "time_left": {
+          "x": -0.5,
+          "y": 68.833
+        },
+        "reward_title": {
+          "x": -0.167,
+          "y": 243.5
+        }
+      },
+      "rewardLayout": "row",
+      "elements_style": {
+        "header": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#431A30"
+        },
+        "time_left": {
+          "fill_color": "#FFEBCE",
+          "is_stroke": true,
+          "stroke_color": "#431A30"
+        },
+        "description": {
+          "fill_color": "#663926",
+          "is_stroke": true,
+          "stroke_color": "#FFF1DA"
+        },
+        "play": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#11494B"
+        },
+        "reward_title": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#431A30"
+        },
+        "count": {
+          "fill_color": "#FFFFFF",
+          "is_stroke": true,
+          "stroke_color": "#633915"
+        }
+      },
+      "key": "event_new_year",
+      "roomId": "event_new_year",
+      "atlasKey": "event_intro_new_year",
+      "descriptionKey": "event_new_year_desc",
+      "buttonTextKey": "event_play",
+      "rewardTitleKey": "event_rewards",
+      "haveDescription": true,
+      "rewards": [
+        {
+          "type": "diamonds",
+          "count": 50
+        },
+        {
+          "type": "coins",
+          "count": 3000
+        },
+        {
+          "type": "bulb",
+          "count": 2
+        },
+        {
+          "type": "eraser",
+          "count": 2
+        },
+        {
+          "type": "wand",
+          "count": 2
+        },
+        {
+          "type": "ruler",
+          "count": 2
+        }
+      ],
+      "trigger": "on_lobby_enter",
+      "global_start": "2026-12-13",
+      "global_end": "2027-01-08",
+      "duration": 120
+    }
+  ]
+}

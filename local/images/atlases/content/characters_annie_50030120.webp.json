@@ -1,0 +1,56 @@
+{
+  "frames": {
+    "annie_smile": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 515
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 515
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 515
+      }
+    },
+    "annie_wink": {
+      "frame": {
+        "x": 343,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 341,
+        "h": 512
+      },
+      "sourceSize": {
+        "w": 341,
+        "h": 512
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_annie_50030120.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 515
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/annie"
+  }
+}

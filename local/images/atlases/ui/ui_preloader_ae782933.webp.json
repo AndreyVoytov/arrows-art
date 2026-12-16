@@ -1,0 +1,56 @@
+{
+  "frames": {
+    "preload_logo": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 208,
+        "h": 209
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 208,
+        "h": 209
+      },
+      "sourceSize": {
+        "w": 208,
+        "h": 209
+      }
+    },
+    "spinner": {
+      "frame": {
+        "x": 210,
+        "y": 0,
+        "w": 93,
+        "h": 89
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 93,
+        "h": 89
+      },
+      "sourceSize": {
+        "w": 93,
+        "h": 89
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "ui_preloader_ae782933.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 209
+    },
+    "scale": "1",
+    "sourceDir": "images/ui/preloader"
+  }
+}
