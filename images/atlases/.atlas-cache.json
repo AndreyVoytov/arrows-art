@@ -36,14 +36,14 @@
     },
     "characters_annie": {
       "sourceDir": "images/characters/annie",
-      "digest": "8a8f42ec7e2ce774fe536eec4a5571fa172f1f30c23e73cbf8b8a7046ec7fae4",
+      "digest": "3210b78569815259219d7e7f993e6b4046a42454e7847b7a85a02f9bf2fa9e88",
       "outputs": [
-        "images/atlases/content/characters_annie_8a8f42ec.png",
-        "images/atlases/content/characters_annie_8a8f42ec.webp",
-        "images/atlases/content/characters_annie_8a8f42ec.json",
-        "images/atlases/content/characters_annie_8a8f42ec.webp.json"
+        "images/atlases/content/characters_annie_3210b785.png",
+        "images/atlases/content/characters_annie_3210b785.webp",
+        "images/atlases/content/characters_annie_3210b785.json",
+        "images/atlases/content/characters_annie_3210b785.webp.json"
       ],
-      "updatedAt": "2026-10-20T15:31:43.556505+00:00"
+      "updatedAt": "2026-12-12T00:11:10.487035+00:00"
     },
     "characters_arthur": {
       "sourceDir": "images/characters/arthur",
@@ -77,6 +77,17 @@
         "images/atlases/content/characters_clare_5fc6f1bd.webp.json"
       ],
       "updatedAt": "2026-10-09T20:59:53.278542+00:00"
+    },
+    "characters_crouch": {
+      "sourceDir": "images/characters/crouch",
+      "digest": "efcc1212c834a7f58cdbe33273ed92743a8ceb454c2082c4ebdc1a2918aba130",
+      "outputs": [
+        "images/atlases/content/characters_crouch_efcc1212.png",
+        "images/atlases/content/characters_crouch_efcc1212.webp",
+        "images/atlases/content/characters_crouch_efcc1212.json",
+        "images/atlases/content/characters_crouch_efcc1212.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:11:20.067164+00:00"
     },
     "characters_henry": {
       "sourceDir": "images/characters/henry",
@@ -144,6 +155,17 @@
       ],
       "updatedAt": "2026-10-09T21:00:02.679141+00:00"
     },
+    "characters_nick": {
+      "sourceDir": "images/characters/nick",
+      "digest": "656156693279311f8900875f0089c8382820c0df27050dd6a1c434f12080015d",
+      "outputs": [
+        "images/atlases/content/characters_nick_65615669.png",
+        "images/atlases/content/characters_nick_65615669.webp",
+        "images/atlases/content/characters_nick_65615669.json",
+        "images/atlases/content/characters_nick_65615669.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:11:33.789739+00:00"
+    },
     "characters_richard": {
       "sourceDir": "images/characters/richard",
       "digest": "3e3bd8716ca4c97842b794d53d3ddb206bfc2cf82b7e364eed9b01063173bff8",
@@ -157,14 +179,25 @@
     },
     "characters_robert": {
       "sourceDir": "images/characters/robert",
-      "digest": "dffdfca13902d1b8192aee657afb6753796ea39b5b75296179c34b4f7b3ed16d",
+      "digest": "aff75a329350679f9a04359994f851a2cb5e35e9d62585de687fc5cbdb719c3b",
       "outputs": [
-        "images/atlases/content/characters_robert_dffdfca1.png",
-        "images/atlases/content/characters_robert_dffdfca1.webp",
-        "images/atlases/content/characters_robert_dffdfca1.json",
-        "images/atlases/content/characters_robert_dffdfca1.webp.json"
+        "images/atlases/content/characters_robert_aff75a32.png",
+        "images/atlases/content/characters_robert_aff75a32.webp",
+        "images/atlases/content/characters_robert_aff75a32.json",
+        "images/atlases/content/characters_robert_aff75a32.webp.json"
       ],
-      "updatedAt": "2026-10-20T15:31:58.921956+00:00"
+      "updatedAt": "2026-12-12T00:11:43.045479+00:00"
+    },
+    "characters_snowball": {
+      "sourceDir": "images/characters/snowball",
+      "digest": "ab6e611525b7ccc3e3674a36788a1db59e0675e80d64dac7e429e2afe9cd6cec",
+      "outputs": [
+        "images/atlases/content/characters_snowball_ab6e6115.png",
+        "images/atlases/content/characters_snowball_ab6e6115.webp",
+        "images/atlases/content/characters_snowball_ab6e6115.json",
+        "images/atlases/content/characters_snowball_ab6e6115.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:11:49.751683+00:00"
     },
     "characters_victor": {
       "sourceDir": "images/characters/victor",
@@ -198,6 +231,17 @@
         "images/atlases/content/dialog_decor_event_halloween_24b161a3.webp.json"
       ],
       "updatedAt": "2026-10-23T21:43:11.299810+00:00"
+    },
+    "dialog_decor_event_new_year": {
+      "sourceDir": "images/dialog_decor/event_new_year",
+      "digest": "739c1703deddf0975beb164b759d0bdf07699d8460190b333d0c9ec6acf6952b",
+      "outputs": [
+        "images/atlases/content/dialog_decor_event_new_year_739c1703.png",
+        "images/atlases/content/dialog_decor_event_new_year_739c1703.webp",
+        "images/atlases/content/dialog_decor_event_new_year_739c1703.json",
+        "images/atlases/content/dialog_decor_event_new_year_739c1703.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:11:53.005011+00:00"
     },
     "dialog_decor_room1": {
       "sourceDir": "images/dialog_decor/room1",
@@ -386,6 +430,17 @@
       ],
       "updatedAt": "2026-10-26T13:33:56.065046+00:00"
     },
+    "event_new_year": {
+      "sourceDir": "images/event/new_year",
+      "digest": "61f01b82516902de1dd271cf69b551fed9d77e557189589271480d3ceec8d92b",
+      "outputs": [
+        "images/atlases/content/event_new_year_61f01b82.png",
+        "images/atlases/content/event_new_year_61f01b82.webp",
+        "images/atlases/content/event_new_year_61f01b82.json",
+        "images/atlases/content/event_new_year_61f01b82.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:12:08.345422+00:00"
+    },
     "event_intro_black_friday": {
       "sourceDir": "images/event_intro/black_friday",
       "digest": "179f66ac1353388ec6cbf4e843b9c4190574019e838df4c695f6204b0f71166e",
@@ -407,6 +462,17 @@
         "images/atlases/content/event_intro_halloween_54172c2b.webp.json"
       ],
       "updatedAt": "2026-10-21T14:42:50.098553+00:00"
+    },
+    "event_intro_new_year": {
+      "sourceDir": "images/event_intro/new_year",
+      "digest": "47fd67cef8e347cd5241ea6b91cd2e57791466d22a94f01e4f77cbcc8a9ae468",
+      "outputs": [
+        "images/atlases/content/event_intro_new_year_47fd67ce.png",
+        "images/atlases/content/event_intro_new_year_47fd67ce.webp",
+        "images/atlases/content/event_intro_new_year_47fd67ce.json",
+        "images/atlases/content/event_intro_new_year_47fd67ce.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:12:14.787856+00:00"
     },
     "level_themes_autumn": {
       "sourceDir": "images/level_themes/autumn",
@@ -495,6 +561,17 @@
         "images/atlases/content/offer_halloween_set_a9016200.webp.json"
       ],
       "updatedAt": "2026-10-21T14:42:59.497419+00:00"
+    },
+    "offer_new_year_set": {
+      "sourceDir": "images/offer/new_year_set",
+      "digest": "9d8d01243a9fdc9af9f0ef0bc830b3e415885716509580b1af740713734301ef",
+      "outputs": [
+        "images/atlases/content/offer_new_year_set_9d8d0124.png",
+        "images/atlases/content/offer_new_year_set_9d8d0124.webp",
+        "images/atlases/content/offer_new_year_set_9d8d0124.json",
+        "images/atlases/content/offer_new_year_set_9d8d0124.webp.json"
+      ],
+      "updatedAt": "2026-12-12T00:12:21.662009+00:00"
     },
     "offer_newbie_set": {
       "sourceDir": "images/offer/newbie_set",
@@ -1246,14 +1323,14 @@
     },
     "ui_shop": {
       "sourceDir": "images/ui/shop",
-      "digest": "9bf8baa0aa6218ed0d8dcbb6d9704582c9770adf10bebf837f7424e5795c4887",
+      "digest": "64e0bbfb2f822e794a20efe0935769e52516cb2dd2d47ed02100f66696bbb1f7",
       "outputs": [
-        "images/atlases/ui/ui_shop_9bf8baa0.png",
-        "images/atlases/ui/ui_shop_9bf8baa0.webp",
-        "images/atlases/ui/ui_shop_9bf8baa0.json",
-        "images/atlases/ui/ui_shop_9bf8baa0.webp.json"
+        "images/atlases/ui/ui_shop_64e0bbfb.png",
+        "images/atlases/ui/ui_shop_64e0bbfb.webp",
+        "images/atlases/ui/ui_shop_64e0bbfb.json",
+        "images/atlases/ui/ui_shop_64e0bbfb.webp.json"
       ],
-      "updatedAt": "2026-11-21T21:52:53.009074+00:00"
+      "updatedAt": "2026-12-12T00:12:31.347204+00:00"
     }
   }
 }

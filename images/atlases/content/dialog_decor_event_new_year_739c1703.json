@@ -1,0 +1,56 @@
+{
+  "frames": {
+    "gift_sleigh": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 336,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 336,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 336,
+        "h": 300
+      }
+    },
+    "snowball_collar": {
+      "frame": {
+        "x": 338,
+        "y": 0,
+        "w": 317,
+        "h": 300
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 317,
+        "h": 300
+      },
+      "sourceSize": {
+        "w": 317,
+        "h": 300
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "dialog_decor_event_new_year_739c1703.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 1024,
+      "h": 300
+    },
+    "scale": "1",
+    "sourceDir": "images/dialog_decor/event_new_year"
+  }
+}
