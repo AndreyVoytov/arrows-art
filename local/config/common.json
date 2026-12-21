@@ -4011,7 +4011,7 @@
         }
       ],
       "trigger": "on_lobby_enter",
-      "global_start": "2026-12-13",
+      "global_start": "2026-12-30",
       "global_end": "2027-01-08",
       "duration": 120
     }
