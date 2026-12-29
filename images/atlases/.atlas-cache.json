@@ -432,14 +432,14 @@
     },
     "event_new_year": {
       "sourceDir": "images/event/new_year",
-      "digest": "61f01b82516902de1dd271cf69b551fed9d77e557189589271480d3ceec8d92b",
+      "digest": "b96664445561647ca825606275123db7d0c59b20f14a1ef12823ed6914e51bb3",
       "outputs": [
-        "images/atlases/content/event_new_year_61f01b82.png",
-        "images/atlases/content/event_new_year_61f01b82.webp",
-        "images/atlases/content/event_new_year_61f01b82.json",
-        "images/atlases/content/event_new_year_61f01b82.webp.json"
+        "images/atlases/content/event_new_year_b9666444.png",
+        "images/atlases/content/event_new_year_b9666444.webp",
+        "images/atlases/content/event_new_year_b9666444.json",
+        "images/atlases/content/event_new_year_b9666444.webp.json"
       ],
-      "updatedAt": "2026-12-12T00:12:08.345422+00:00"
+      "updatedAt": "2026-12-29T12:30:42.523688+00:00"
     },
     "event_intro_black_friday": {
       "sourceDir": "images/event_intro/black_friday",
@@ -564,14 +564,14 @@
     },
     "offer_new_year_set": {
       "sourceDir": "images/offer/new_year_set",
-      "digest": "9d8d01243a9fdc9af9f0ef0bc830b3e415885716509580b1af740713734301ef",
+      "digest": "623baf8fa57ed57a37a91b8167de04613edafe828a8bda2bcc679b4c952a2f82",
       "outputs": [
-        "images/atlases/content/offer_new_year_set_9d8d0124.png",
-        "images/atlases/content/offer_new_year_set_9d8d0124.webp",
-        "images/atlases/content/offer_new_year_set_9d8d0124.json",
-        "images/atlases/content/offer_new_year_set_9d8d0124.webp.json"
+        "images/atlases/content/offer_new_year_set_623baf8f.png",
+        "images/atlases/content/offer_new_year_set_623baf8f.webp",
+        "images/atlases/content/offer_new_year_set_623baf8f.json",
+        "images/atlases/content/offer_new_year_set_623baf8f.webp.json"
       ],
-      "updatedAt": "2026-12-12T00:12:21.662009+00:00"
+      "updatedAt": "2026-12-29T12:27:14.720992+00:00"
     },
     "offer_newbie_set": {
       "sourceDir": "images/offer/newbie_set",

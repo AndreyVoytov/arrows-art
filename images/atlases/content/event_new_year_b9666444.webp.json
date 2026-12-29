@@ -1,0 +1,476 @@
+{
+  "frames": {
+    "event_new_year_background": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1920
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1920
+      },
+      "sourceSize": {
+        "w": 720,
+        "h": 1920
+      }
+    },
+    "event_new_year_bench_cushion": {
+      "frame": {
+        "x": 501,
+        "y": 1922,
+        "w": 110,
+        "h": 95
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 110,
+        "h": 95
+      },
+      "sourceSize": {
+        "w": 110,
+        "h": 95
+      }
+    },
+    "event_new_year_cocoa_cart": {
+      "frame": {
+        "x": 1172,
+        "y": 0,
+        "w": 329,
+        "h": 288
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 329,
+        "h": 288
+      },
+      "sourceSize": {
+        "w": 329,
+        "h": 288
+      }
+    },
+    "event_new_year_cocoa_service": {
+      "frame": {
+        "x": 613,
+        "y": 1922,
+        "w": 100,
+        "h": 81
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 100,
+        "h": 81
+      },
+      "sourceSize": {
+        "w": 100,
+        "h": 81
+      }
+    },
+    "event_new_year_gingerbread": {
+      "frame": {
+        "x": 654,
+        "y": 2005,
+        "w": 71,
+        "h": 41
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 71,
+        "h": 41
+      },
+      "sourceSize": {
+        "w": 71,
+        "h": 41
+      }
+    },
+    "event_new_year_ice_skates": {
+      "frame": {
+        "x": 1028,
+        "y": 537,
+        "w": 120,
+        "h": 103
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 120,
+        "h": 103
+      },
+      "sourceSize": {
+        "w": 120,
+        "h": 103
+      }
+    },
+    "event_new_year_new_year_tree_1": {
+      "frame": {
+        "x": 722,
+        "y": 0,
+        "w": 244,
+        "h": 303
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 244,
+        "h": 303
+      },
+      "sourceSize": {
+        "w": 244,
+        "h": 303
+      }
+    },
+    "event_new_year_new_year_tree_2": {
+      "frame": {
+        "x": 1686,
+        "y": 209,
+        "w": 78,
+        "h": 65
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 78,
+        "h": 65
+      },
+      "sourceSize": {
+        "w": 78,
+        "h": 65
+      }
+    },
+    "event_new_year_red_sled_1": {
+      "frame": {
+        "x": 722,
+        "y": 537,
+        "w": 304,
+        "h": 142
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 304,
+        "h": 142
+      },
+      "sourceSize": {
+        "w": 304,
+        "h": 142
+      }
+    },
+    "event_new_year_red_sled_2": {
+      "frame": {
+        "x": 1503,
+        "y": 209,
+        "w": 92,
+        "h": 78
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 78
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 78
+      }
+    },
+    "event_new_year_rink_lamp_left": {
+      "frame": {
+        "x": 968,
+        "y": 291,
+        "w": 187,
+        "h": 244
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 187,
+        "h": 244
+      },
+      "sourceSize": {
+        "w": 187,
+        "h": 244
+      }
+    },
+    "event_new_year_rink_lamp_right": {
+      "frame": {
+        "x": 968,
+        "y": 0,
+        "w": 202,
+        "h": 289
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 202,
+        "h": 289
+      },
+      "sourceSize": {
+        "w": 202,
+        "h": 289
+      }
+    },
+    "event_new_year_skating_rink": {
+      "frame": {
+        "x": 1172,
+        "y": 290,
+        "w": 699,
+        "h": 283
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 699,
+        "h": 283
+      },
+      "sourceSize": {
+        "w": 699,
+        "h": 283
+      }
+    },
+    "event_new_year_sled_blankets": {
+      "frame": {
+        "x": 254,
+        "y": 1922,
+        "w": 144,
+        "h": 108
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 144,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 144,
+        "h": 108
+      }
+    },
+    "event_new_year_snow_lantern": {
+      "frame": {
+        "x": 722,
+        "y": 305,
+        "w": 241,
+        "h": 197
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 241,
+        "h": 197
+      },
+      "sourceSize": {
+        "w": 241,
+        "h": 197
+      }
+    },
+    "event_new_year_snowball_basket": {
+      "frame": {
+        "x": 131,
+        "y": 1922,
+        "w": 121,
+        "h": 116
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 121,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 121,
+        "h": 116
+      }
+    },
+    "event_new_year_snowman": {
+      "frame": {
+        "x": 1873,
+        "y": 215,
+        "w": 164,
+        "h": 190
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 164,
+        "h": 190
+      },
+      "sourceSize": {
+        "w": 164,
+        "h": 190
+      }
+    },
+    "event_new_year_snowman_star": {
+      "frame": {
+        "x": 613,
+        "y": 2005,
+        "w": 39,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 39,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 39,
+        "h": 42
+      }
+    },
+    "event_new_year_tree_baubles": {
+      "frame": {
+        "x": 1873,
+        "y": 0,
+        "w": 153,
+        "h": 213
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 153,
+        "h": 213
+      },
+      "sourceSize": {
+        "w": 153,
+        "h": 213
+      }
+    },
+    "event_new_year_tree_star": {
+      "frame": {
+        "x": 0,
+        "y": 1922,
+        "w": 129,
+        "h": 117
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 129,
+        "h": 117
+      },
+      "sourceSize": {
+        "w": 129,
+        "h": 117
+      }
+    },
+    "event_new_year_winter_bench": {
+      "frame": {
+        "x": 1503,
+        "y": 0,
+        "w": 333,
+        "h": 207
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 333,
+        "h": 207
+      },
+      "sourceSize": {
+        "w": 333,
+        "h": 207
+      }
+    },
+    "event_new_year_winter_sign": {
+      "frame": {
+        "x": 400,
+        "y": 1922,
+        "w": 99,
+        "h": 100
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 99,
+        "h": 100
+      },
+      "sourceSize": {
+        "w": 99,
+        "h": 100
+      }
+    },
+    "event_new_year_winter_wreath": {
+      "frame": {
+        "x": 1597,
+        "y": 209,
+        "w": 87,
+        "h": 75
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 87,
+        "h": 75
+      },
+      "sourceSize": {
+        "w": 87,
+        "h": 75
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "event_new_year_b9666444.webp",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2048,
+      "h": 2047
+    },
+    "scale": "1",
+    "sourceDir": "images/event/new_year"
+  }
+}

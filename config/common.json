@@ -35435,7 +35435,7 @@
     "event_intro_black_friday": "_179f66ac",
     "event_intro_halloween": "_54172c2b",
     "event_intro_new_year": "_47fd67ce",
-    "event_new_year": "_61f01b82",
+    "event_new_year": "_b9666444",
     "level_themes_autumn": "_b7b39fad",
     "level_themes_halloween": "_0fb9b5a0",
     "level_themes_spring": "_89770cbc",
@@ -35444,7 +35444,7 @@
     "offer_autamn_set": "_96cbb5ee",
     "offer_black_friday_set": "_3d3c15bc",
     "offer_halloween_set": "_a9016200",
-    "offer_new_year_set": "_9d8d0124",
+    "offer_new_year_set": "_623baf8f",
     "offer_newbie_set": "_087d48cd",
     "offer_no_ads": "_57f8a5ef",
     "offer_room10_set": "_fa22f77e",
@@ -38368,43 +38368,43 @@
           "y": 0
         },
         "header": {
-          "x": -0.167,
-          "y": -24.167
+          "x": 0,
+          "y": 1
         },
         "shine": {
-          "x": 0.167,
-          "y": -268.167
+          "x": 0.333,
+          "y": -197.667
         },
         "close_button": {
-          "x": 266.833,
-          "y": -53.5
+          "x": 255,
+          "y": -33.667
         },
         "buy_button": {
-          "x": -0.167,
-          "y": 478.5
+          "x": 0,
+          "y": 415.667
         },
         "price": {
-          "x": -0.167,
-          "y": 478.833
+          "x": 0,
+          "y": 415.333
         },
         "safe_area": {
-          "x": -0.167,
-          "y": 256.833,
-          "width": 435,
-          "height": 299
+          "x": 0,
+          "y": 230,
+          "width": 432,
+          "height": 260
         },
         "discount": {
-          "x": 203.5,
-          "y": 437.5,
+          "x": 210.333,
+          "y": 378,
           "angle": 14
         },
         "discount_label": {
-          "x": 199.833,
-          "y": 438.833
+          "x": 196,
+          "y": 376
         },
         "time_left": {
-          "x": -0.5,
-          "y": 61.5
+          "x": -0.333,
+          "y": 72
         }
       },
       "elements_style": {
@@ -38440,7 +38440,7 @@
       "haveDescription": false,
       "descriptionKey": "new_year_set_desc",
       "trigger": "on_lobby_enter",
-      "global_start": "2026-12-24",
+      "global_start": "2026-12-29",
       "global_end": "2027-01-08",
       "duration": -1
     }
@@ -38784,7 +38784,7 @@
         }
       ],
       "trigger": "on_lobby_enter",
-      "global_start": "2026-12-30",
+      "global_start": "2026-12-29",
       "global_end": "2027-01-08",
       "duration": 120
     }

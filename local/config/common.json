@@ -2378,6 +2378,8 @@
     {
       "id": "robert",
       "states": [
+        "robert_smile",
+        "robert_surprised",
         "robert_worried",
         "robert_sad"
       ]
@@ -2385,15 +2387,12 @@
     {
       "id": "jerry",
       "states": [
-        "jerry_neutral",
-        "jerry_smile",
-        "jerry_smug"
+        "jerry_smile"
       ]
     },
     {
       "id": "lisa",
       "states": [
-        "lisa_neutral",
         "lisa_smile",
         "lisa_worried"
       ]
@@ -2421,7 +2420,6 @@
       "id": "snowball",
       "states": [
         "snowball_angry",
-        "snowball_neutral",
         "snowball_joy"
       ]
     }
@@ -2433,25 +2431,25 @@
     "characters_cat": "_8da4cb16",
     "characters_crouch": "_efcc1212",
     "characters_henry": "_470a78bb",
-    "characters_jerry": "_1febfb74",
+    "characters_jerry": "_e7b1eaba",
     "characters_kate": "_a274fc51",
-    "characters_lisa": "_10d74143",
+    "characters_lisa": "_a7252a58",
     "characters_mary": "_182c262b",
     "characters_nick": "_65615669",
-    "characters_robert": "_c16809af",
-    "characters_snowball": "_ab6e6115",
+    "characters_robert": "_bacc2a2c",
+    "characters_snowball": "_fb16966a",
     "characters_victor": "_6aed95b1",
-    "dialog_decor_event_new_year": "_739c1703",
+    "dialog_decor_event_new_year": "_9ac47646",
     "dialog_decor_room1": "_a2571aa3",
     "dialog_decor_room2": "_33f775db",
     "dialog_decor_room3": "_a8b6eedb",
     "dialog_decor_room4": "_005c6ef5",
     "dialog_decor_room5": "_7c40b7ea",
     "event_intro_new_year": "_47fd67ce",
-    "event_new_year": "_61f01b82",
+    "event_new_year": "_b9666444",
     "level_themes_summer": "_8c896f32",
     "level_themes_winter": "_4b5a0970",
-    "offer_new_year_set": "_9d8d0124",
+    "offer_new_year_set": "_623baf8f",
     "offer_newbie_set": "_087d48cd",
     "offer_no_ads": "_57f8a5ef",
     "offer_room2_set": "_4b5458de",
@@ -3823,43 +3821,43 @@
           "y": 0
         },
         "header": {
-          "x": -0.167,
-          "y": -24.167
+          "x": 0,
+          "y": 1
         },
         "shine": {
-          "x": 0.167,
-          "y": -268.167
+          "x": 0.333,
+          "y": -197.667
         },
         "close_button": {
-          "x": 266.833,
-          "y": -53.5
+          "x": 255,
+          "y": -33.667
         },
         "buy_button": {
-          "x": -0.167,
-          "y": 478.5
+          "x": 0,
+          "y": 415.667
         },
         "price": {
-          "x": -0.167,
-          "y": 478.833
+          "x": 0,
+          "y": 415.333
         },
         "safe_area": {
-          "x": -0.167,
-          "y": 256.833,
-          "width": 435,
-          "height": 299
+          "x": 0,
+          "y": 230,
+          "width": 432,
+          "height": 260
         },
         "discount": {
-          "x": 203.5,
-          "y": 437.5,
+          "x": 210.333,
+          "y": 378,
           "angle": 14
         },
         "discount_label": {
-          "x": 199.833,
-          "y": 438.833
+          "x": 196,
+          "y": 376
         },
         "time_left": {
-          "x": -0.5,
-          "y": 61.5
+          "x": -0.333,
+          "y": 72
         }
       },
       "elements_style": {
@@ -3895,7 +3893,7 @@
       "haveDescription": false,
       "descriptionKey": "new_year_set_desc",
       "trigger": "on_lobby_enter",
-      "global_start": "2026-12-24",
+      "global_start": "2026-12-29",
       "global_end": "2027-01-08",
       "duration": -1
     }
@@ -4011,7 +4009,7 @@
         }
       ],
       "trigger": "on_lobby_enter",
-      "global_start": "2026-12-30",
+      "global_start": "2026-12-29",
       "global_end": "2027-01-08",
       "duration": 120
     }
