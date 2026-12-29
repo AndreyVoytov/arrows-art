@@ -531,14 +531,14 @@
     },
     "event_intro_new_year": {
       "sourceDir": "images/event_intro/new_year",
-      "digest": "47fd67cef8e347cd5241ea6b91cd2e57791466d22a94f01e4f77cbcc8a9ae468",
+      "digest": "f9c9f437784d11cff59c5c79b03d0afc3e79183a416a2c4a0afc97b25894434f",
       "outputs": [
-        "images/atlases/content/event_intro_new_year_47fd67ce.png",
-        "images/atlases/content/event_intro_new_year_47fd67ce.webp",
-        "images/atlases/content/event_intro_new_year_47fd67ce.json",
-        "images/atlases/content/event_intro_new_year_47fd67ce.webp.json"
+        "images/atlases/content/event_intro_new_year_f9c9f437.png",
+        "images/atlases/content/event_intro_new_year_f9c9f437.webp",
+        "images/atlases/content/event_intro_new_year_f9c9f437.json",
+        "images/atlases/content/event_intro_new_year_f9c9f437.webp.json"
       ],
-      "updatedAt": "2026-12-12T00:12:14.787856+00:00"
+      "updatedAt": "2026-12-29T19:39:55.087021+00:00"
     },
     "level_themes_autumn": {
       "sourceDir": "images/level_themes/autumn",
@@ -1378,14 +1378,14 @@
     },
     "ui_room_preview": {
       "sourceDir": "images/ui/room_preview",
-      "digest": "2f90a6751ac9a2d3e6d2afc0564c33b9998b0bd3b5b269ad3d8e0447a0558128",
+      "digest": "d3a69a79dc9dfc62906f2a42363bad37f9898d839afd8b8d287a937032ba855a",
       "outputs": [
-        "images/atlases/content/ui_room_preview_2f90a675.png",
-        "images/atlases/content/ui_room_preview_2f90a675.webp",
-        "images/atlases/content/ui_room_preview_2f90a675.json",
-        "images/atlases/content/ui_room_preview_2f90a675.webp.json"
+        "images/atlases/content/ui_room_preview_d3a69a79.png",
+        "images/atlases/content/ui_room_preview_d3a69a79.webp",
+        "images/atlases/content/ui_room_preview_d3a69a79.json",
+        "images/atlases/content/ui_room_preview_d3a69a79.webp.json"
       ],
-      "updatedAt": "2026-11-26T20:51:16.865785+00:00"
+      "updatedAt": "2026-12-29T19:40:14.995554+00:00"
     },
     "ui_shop": {
       "sourceDir": "images/ui/shop",

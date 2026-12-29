@@ -65,7 +65,7 @@
         "x": 0,
         "y": 0,
         "w": 635,
-        "h": 997
+        "h": 892
       },
       "rotated": false,
       "trimmed": false,
@@ -73,11 +73,11 @@
         "x": 0,
         "y": 0,
         "w": 635,
-        "h": 997
+        "h": 892
       },
       "sourceSize": {
         "w": 635,
-        "h": 997
+        "h": 892
       }
     },
     "play_button": {
@@ -104,11 +104,11 @@
   "meta": {
     "app": "scripts/build_atlases.py",
     "version": "13",
-    "image": "event_intro_new_year_47fd67ce.png",
+    "image": "event_intro_new_year_f9c9f437.png",
     "format": "RGBA8888",
     "size": {
       "w": 2048,
-      "h": 997
+      "h": 892
     },
     "scale": "1",
     "sourceDir": "images/event_intro/new_year"
