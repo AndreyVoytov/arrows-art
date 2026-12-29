@@ -12,6 +12,17 @@
       ],
       "updatedAt": "2026-10-21T08:23:39.121045+00:00"
     },
+    "characters_alex_winter": {
+      "sourceDir": "images/characters/alex_winter",
+      "digest": "32ed3beedf45c5d46d23e900b0b45279ac03e3ef54402002d4da0f5abe04342a",
+      "outputs": [
+        "images/atlases/content/characters_alex_winter_32ed3bee.png",
+        "images/atlases/content/characters_alex_winter_32ed3bee.webp",
+        "images/atlases/content/characters_alex_winter_32ed3bee.json",
+        "images/atlases/content/characters_alex_winter_32ed3bee.webp.json"
+      ],
+      "updatedAt": "2026-12-29T15:39:14.286681+00:00"
+    },
     "characters_alice": {
       "sourceDir": "images/characters/alice",
       "digest": "bd75019b0ef55bb3743d762997df5cc53cc309c0ef64f6faf1fb1e8a52ec6e83",
@@ -34,6 +45,17 @@
       ],
       "updatedAt": "2026-10-13T12:59:13.816285+00:00"
     },
+    "characters_anna_winter": {
+      "sourceDir": "images/characters/anna_winter",
+      "digest": "ba1552f1ca32e964965de6e99a10a9fefaa675c20a1a5c0b4d890f29f9145b08",
+      "outputs": [
+        "images/atlases/content/characters_anna_winter_ba1552f1.png",
+        "images/atlases/content/characters_anna_winter_ba1552f1.webp",
+        "images/atlases/content/characters_anna_winter_ba1552f1.json",
+        "images/atlases/content/characters_anna_winter_ba1552f1.webp.json"
+      ],
+      "updatedAt": "2026-12-29T15:39:26.047977+00:00"
+    },
     "characters_annie": {
       "sourceDir": "images/characters/annie",
       "digest": "3210b78569815259219d7e7f993e6b4046a42454e7847b7a85a02f9bf2fa9e88",
@@ -44,6 +66,17 @@
         "images/atlases/content/characters_annie_3210b785.webp.json"
       ],
       "updatedAt": "2026-12-12T00:11:10.487035+00:00"
+    },
+    "characters_annie_winter": {
+      "sourceDir": "images/characters/annie_winter",
+      "digest": "1f1f09ad36debbe1c767477f30fdd4591153cb79a8036096cc2ea4108ccb5607",
+      "outputs": [
+        "images/atlases/content/characters_annie_winter_1f1f09ad.png",
+        "images/atlases/content/characters_annie_winter_1f1f09ad.webp",
+        "images/atlases/content/characters_annie_winter_1f1f09ad.json",
+        "images/atlases/content/characters_annie_winter_1f1f09ad.webp.json"
+      ],
+      "updatedAt": "2026-12-29T15:39:31.452415+00:00"
     },
     "characters_arthur": {
       "sourceDir": "images/characters/arthur",
@@ -100,6 +133,17 @@
       ],
       "updatedAt": "2026-10-21T08:23:44.981047+00:00"
     },
+    "characters_henry_winter": {
+      "sourceDir": "images/characters/henry_winter",
+      "digest": "fe66d0d3d9c52e00733c5cc1b0a35115fb39193c07bd645a42fc5bb8494966e3",
+      "outputs": [
+        "images/atlases/content/characters_henry_winter_fe66d0d3.png",
+        "images/atlases/content/characters_henry_winter_fe66d0d3.webp",
+        "images/atlases/content/characters_henry_winter_fe66d0d3.json",
+        "images/atlases/content/characters_henry_winter_fe66d0d3.webp.json"
+      ],
+      "updatedAt": "2026-12-29T15:39:36.609327+00:00"
+    },
     "characters_jerry": {
       "sourceDir": "images/characters/jerry",
       "digest": "1febfb748f50a49b0139ed2a2210c046bd9afdaaf597fc3b9fea0601f006eda4",
@@ -110,6 +154,17 @@
         "images/atlases/content/characters_jerry_1febfb74.webp.json"
       ],
       "updatedAt": "2026-11-20T11:20:04.343160+00:00"
+    },
+    "characters_jerry_winter": {
+      "sourceDir": "images/characters/jerry_winter",
+      "digest": "c66bdbedecea016449d7219d21bc0d4847ee3a5fe91b0b515a853f5044f0b2ec",
+      "outputs": [
+        "images/atlases/content/characters_jerry_winter_c66bdbed.png",
+        "images/atlases/content/characters_jerry_winter_c66bdbed.webp",
+        "images/atlases/content/characters_jerry_winter_c66bdbed.json",
+        "images/atlases/content/characters_jerry_winter_c66bdbed.webp.json"
+      ],
+      "updatedAt": "2026-12-29T15:39:41.943682+00:00"
     },
     "characters_kate": {
       "sourceDir": "images/characters/kate",
@@ -132,6 +187,17 @@
         "images/atlases/content/characters_lisa_10d74143.webp.json"
       ],
       "updatedAt": "2026-11-20T11:20:09.479520+00:00"
+    },
+    "characters_lisa_winter": {
+      "sourceDir": "images/characters/lisa_winter",
+      "digest": "c5ea4dc913af5d4d8afc4080afa188e32dece69c232a2aef497a414ef4ac1e28",
+      "outputs": [
+        "images/atlases/content/characters_lisa_winter_c5ea4dc9.png",
+        "images/atlases/content/characters_lisa_winter_c5ea4dc9.webp",
+        "images/atlases/content/characters_lisa_winter_c5ea4dc9.json",
+        "images/atlases/content/characters_lisa_winter_c5ea4dc9.webp.json"
+      ],
+      "updatedAt": "2026-12-29T15:39:46.302580+00:00"
     },
     "characters_mary": {
       "sourceDir": "images/characters/mary",
@@ -157,14 +223,14 @@
     },
     "characters_nick": {
       "sourceDir": "images/characters/nick",
-      "digest": "656156693279311f8900875f0089c8382820c0df27050dd6a1c434f12080015d",
+      "digest": "cf4b0a9d72e7db573c33d71265e4e8acdeba744f1d6c393b00da02929149e4f3",
       "outputs": [
-        "images/atlases/content/characters_nick_65615669.png",
-        "images/atlases/content/characters_nick_65615669.webp",
-        "images/atlases/content/characters_nick_65615669.json",
-        "images/atlases/content/characters_nick_65615669.webp.json"
+        "images/atlases/content/characters_nick_cf4b0a9d.png",
+        "images/atlases/content/characters_nick_cf4b0a9d.webp",
+        "images/atlases/content/characters_nick_cf4b0a9d.json",
+        "images/atlases/content/characters_nick_cf4b0a9d.webp.json"
       ],
-      "updatedAt": "2026-12-12T00:11:33.789739+00:00"
+      "updatedAt": "2026-12-29T15:39:55.318007+00:00"
     },
     "characters_richard": {
       "sourceDir": "images/characters/richard",

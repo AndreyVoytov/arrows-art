@@ -1,0 +1,36 @@
+{
+  "frames": {
+    "jerry_winter_smile": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 297,
+        "h": 447
+      },
+      "sourceSize": {
+        "w": 297,
+        "h": 447
+      }
+    }
+  },
+  "meta": {
+    "app": "scripts/build_atlases.py",
+    "version": "13",
+    "image": "characters_jerry_winter_c66bdbed.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 447
+    },
+    "scale": "1",
+    "sourceDir": "images/characters/jerry_winter"
+  }
+}

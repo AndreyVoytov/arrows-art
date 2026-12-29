@@ -35390,24 +35390,76 @@
         "snowball_neutral",
         "snowball_joy"
       ]
+    },
+    {
+      "id": "anna_winter",
+      "states": [
+        "anna_winter_fear",
+        "anna_winter_smile",
+        "anna_winter_embarrassed",
+        "anna_winter_happy",
+        "anna_winter_neutral"
+      ]
+    },
+    {
+      "id": "alex_winter",
+      "states": [
+        "alex_winter_joy",
+        "alex_winter_neutral",
+        "alex_winter_sad"
+      ]
+    },
+    {
+      "id": "henry_winter",
+      "states": [
+        "henry_winter_smile",
+        "henry_winter_embarrassed",
+        "henry_winter_neutral"
+      ]
+    },
+    {
+      "id": "annie_winter",
+      "states": [
+        "annie_winter_smile",
+        "annie_winter_wink"
+      ]
+    },
+    {
+      "id": "lisa_winter",
+      "states": [
+        "lisa_winter_smile",
+        "lisa_winter_worried"
+      ]
+    },
+    {
+      "id": "jerry_winter",
+      "states": [
+        "jerry_winter_smile"
+      ]
     }
   ],
   "atlas_hashes": {
     "characters_alex": "_d63122c0",
+    "characters_alex_winter": "_32ed3bee",
     "characters_alice": "_bd75019b",
     "characters_anna": "_2b1b34d4",
+    "characters_anna_winter": "_ba1552f1",
     "characters_annie": "_3210b785",
+    "characters_annie_winter": "_1f1f09ad",
     "characters_arthur": "_db87e389",
     "characters_cat": "_8da4cb16",
     "characters_clare": "_5fc6f1bd",
     "characters_crouch": "_efcc1212",
     "characters_henry": "_470a78bb",
+    "characters_henry_winter": "_fe66d0d3",
     "characters_jerry": "_1febfb74",
+    "characters_jerry_winter": "_c66bdbed",
     "characters_kate": "_c4b1c52a",
     "characters_lisa": "_10d74143",
+    "characters_lisa_winter": "_c5ea4dc9",
     "characters_mary": "_182c262b",
     "characters_miller": "_0ea9d99e",
-    "characters_nick": "_65615669",
+    "characters_nick": "_cf4b0a9d",
     "characters_richard": "_3e3bd871",
     "characters_robert": "_aff75a32",
     "characters_snowball": "_ab6e6115",
@@ -38535,10 +38587,6 @@
           "count": 50
         },
         {
-          "type": "coins",
-          "count": 3000
-        },
-        {
           "type": "bulb",
           "count": 2
         },
@@ -38649,10 +38697,6 @@
           "count": 50
         },
         {
-          "type": "coins",
-          "count": 3000
-        },
-        {
           "type": "bulb",
           "count": 2
         },
@@ -38761,10 +38805,6 @@
         {
           "type": "diamonds",
           "count": 50
-        },
-        {
-          "type": "coins",
-          "count": 3000
         },
         {
           "type": "bulb",

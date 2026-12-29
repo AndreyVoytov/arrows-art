@@ -4,16 +4,16 @@
   "backgroundAtlasKey": "event_new_year",
   "atlases": [
     "event_new_year",
-    "characters_alex",
-    "characters_anna",
+    "characters_alex_winter",
+    "characters_anna_winter",
     "characters_robert",
-    "characters_henry",
+    "characters_henry_winter",
     "characters_crouch",
     "characters_snowball",
     "characters_nick",
-    "characters_lisa",
-    "characters_jerry",
-    "characters_annie",
+    "characters_lisa_winter",
+    "characters_jerry_winter",
+    "characters_annie_winter",
     "dialog_decor_event_new_year"
   ],
   "sourcePsdRevision": "d6ad4bbdca5d9b0bbfe814859cb1b0afda196d7d1a719ec34acf20a3b74cff2a",
@@ -650,8 +650,8 @@
       "replicas": [
         {
           "id": "event_new_year_d1_r1",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d1_r1_loc",
           "decor_key": "",
@@ -659,8 +659,8 @@
         },
         {
           "id": "event_new_year_d1_r2",
-          "char_key": "anna",
-          "char_state": "anna_fear",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_fear",
           "position": "left",
           "text_key": "event_new_year_d1_r2_loc",
           "decor_key": "",
@@ -695,8 +695,8 @@
         },
         {
           "id": "event_new_year_d1_r6",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d1_r6_loc",
           "decor_key": "",
@@ -704,8 +704,8 @@
         },
         {
           "id": "event_new_year_d1_r7",
-          "char_key": "anna",
-          "char_state": "anna_smile",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d1_r7_loc",
           "decor_key": "",
@@ -736,8 +736,8 @@
       "replicas": [
         {
           "id": "event_new_year_d2_r1",
-          "char_key": "henry",
-          "char_state": "henry_smile",
+          "char_key": "henry_winter",
+          "char_state": "henry_winter_smile",
           "position": "right",
           "text_key": "event_new_year_d2_r1_loc",
           "decor_key": "",
@@ -745,8 +745,8 @@
         },
         {
           "id": "event_new_year_d2_r2",
-          "char_key": "anna",
-          "char_state": "anna_embarrassed",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_embarrassed",
           "position": "left",
           "text_key": "event_new_year_d2_r2_loc",
           "decor_key": "",
@@ -754,8 +754,8 @@
         },
         {
           "id": "event_new_year_d2_r3",
-          "char_key": "henry",
-          "char_state": "henry_smile",
+          "char_key": "henry_winter",
+          "char_state": "henry_winter_smile",
           "position": "right",
           "text_key": "event_new_year_d2_r3_loc",
           "decor_key": "",
@@ -763,8 +763,8 @@
         },
         {
           "id": "event_new_year_d2_r4",
-          "char_key": "henry",
-          "char_state": "henry_embarrassed",
+          "char_key": "henry_winter",
+          "char_state": "henry_winter_embarrassed",
           "position": "right",
           "text_key": "event_new_year_d2_r4_loc",
           "decor_key": "",
@@ -786,8 +786,8 @@
       "replicas": [
         {
           "id": "event_new_year_d3_r1",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d3_r1_loc",
           "decor_key": "",
@@ -804,8 +804,8 @@
         },
         {
           "id": "event_new_year_d3_r3",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d3_r3_loc",
           "decor_key": "",
@@ -872,8 +872,8 @@
       "replicas": [
         {
           "id": "event_new_year_d4_r1",
-          "char_key": "anna",
-          "char_state": "anna_happy",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_happy",
           "position": "left",
           "text_key": "event_new_year_d4_r1_loc",
           "decor_key": "",
@@ -881,8 +881,8 @@
         },
         {
           "id": "event_new_year_d4_r2",
-          "char_key": "henry",
-          "char_state": "henry_neutral",
+          "char_key": "henry_winter",
+          "char_state": "henry_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d4_r2_loc",
           "decor_key": "",
@@ -917,8 +917,8 @@
         },
         {
           "id": "event_new_year_d4_r6",
-          "char_key": "henry",
-          "char_state": "henry_smile",
+          "char_key": "henry_winter",
+          "char_state": "henry_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d4_r6_loc",
           "decor_key": "",
@@ -976,8 +976,8 @@
         },
         {
           "id": "event_new_year_d5_r4",
-          "char_key": "anna",
-          "char_state": "anna_neutral",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d5_r4_loc",
           "decor_key": "",
@@ -994,8 +994,8 @@
         },
         {
           "id": "event_new_year_d5_r6",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d5_r6_loc",
           "decor_key": "",
@@ -1026,8 +1026,8 @@
       "replicas": [
         {
           "id": "event_new_year_d6_r1",
-          "char_key": "lisa",
-          "char_state": "lisa_smile",
+          "char_key": "lisa_winter",
+          "char_state": "lisa_winter_smile",
           "position": "right",
           "text_key": "event_new_year_d6_r1_loc",
           "decor_key": "",
@@ -1035,8 +1035,8 @@
         },
         {
           "id": "event_new_year_d6_r2",
-          "char_key": "jerry",
-          "char_state": "jerry_smile",
+          "char_key": "jerry_winter",
+          "char_state": "jerry_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d6_r2_loc",
           "decor_key": "",
@@ -1053,8 +1053,8 @@
         },
         {
           "id": "event_new_year_d6_r4",
-          "char_key": "lisa",
-          "char_state": "lisa_worried",
+          "char_key": "lisa_winter",
+          "char_state": "lisa_winter_worried",
           "position": "right",
           "text_key": "event_new_year_d6_r4_loc",
           "decor_key": "",
@@ -1062,8 +1062,8 @@
         },
         {
           "id": "event_new_year_d6_r5",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d6_r5_loc",
           "decor_key": "",
@@ -1080,8 +1080,8 @@
         },
         {
           "id": "event_new_year_d6_r7",
-          "char_key": "jerry",
-          "char_state": "jerry_smile",
+          "char_key": "jerry_winter",
+          "char_state": "jerry_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d6_r7_loc",
           "decor_key": "",
@@ -1103,8 +1103,8 @@
       "replicas": [
         {
           "id": "event_new_year_pay_dialogue1_r1",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue1_r1_loc",
           "decor_key": "",
@@ -1112,8 +1112,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue1_r2",
-          "char_key": "anna",
-          "char_state": "anna_smile",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_smile",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue1_r2_loc",
           "decor_key": "",
@@ -1121,8 +1121,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue1_r3",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue1_r3_loc",
           "decor_key": "",
@@ -1130,8 +1130,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue1_r4",
-          "char_key": "anna",
-          "char_state": "anna_smile",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_smile",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue1_r4_loc",
           "decor_key": "",
@@ -1139,8 +1139,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue1_r5",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue1_r5_loc",
           "decor_key": "",
@@ -1171,8 +1171,8 @@
         },
         {
           "id": "event_new_year_d7_r2",
-          "char_key": "alex",
-          "char_state": "alex_sad",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_sad",
           "position": "left",
           "text_key": "event_new_year_d7_r2_loc",
           "decor_key": "",
@@ -1189,8 +1189,8 @@
         },
         {
           "id": "event_new_year_d7_r4",
-          "char_key": "anna",
-          "char_state": "anna_neutral",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d7_r4_loc",
           "decor_key": "",
@@ -1198,8 +1198,8 @@
         },
         {
           "id": "event_new_year_d7_r5",
-          "char_key": "anna",
-          "char_state": "anna_neutral",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d7_r5_loc",
           "decor_key": "",
@@ -1230,8 +1230,8 @@
         },
         {
           "id": "event_new_year_d8_r2",
-          "char_key": "anna",
-          "char_state": "anna_neutral",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d8_r2_loc",
           "decor_key": "",
@@ -1257,8 +1257,8 @@
         },
         {
           "id": "event_new_year_d8_r5",
-          "char_key": "anna",
-          "char_state": "anna_smile",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d8_r5_loc",
           "decor_key": "",
@@ -1275,8 +1275,8 @@
         },
         {
           "id": "event_new_year_d8_r7",
-          "char_key": "anna",
-          "char_state": "anna_happy",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_happy",
           "position": "left",
           "text_key": "event_new_year_d8_r7_loc",
           "decor_key": "",
@@ -1307,8 +1307,8 @@
       "replicas": [
         {
           "id": "event_new_year_d9_r1",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d9_r1_loc",
           "decor_key": "",
@@ -1343,8 +1343,8 @@
         },
         {
           "id": "event_new_year_d9_r5",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d9_r5_loc",
           "decor_key": "",
@@ -1366,8 +1366,8 @@
       "replicas": [
         {
           "id": "event_new_year_pay_dialogue2_r1",
-          "char_key": "annie",
-          "char_state": "annie_smile",
+          "char_key": "annie_winter",
+          "char_state": "annie_winter_smile",
           "position": "right",
           "text_key": "event_new_year_pay_dialogue2_r1_loc",
           "decor_key": "",
@@ -1375,8 +1375,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue2_r2",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue2_r2_loc",
           "decor_key": "",
@@ -1384,8 +1384,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue2_r3",
-          "char_key": "annie",
-          "char_state": "annie_wink",
+          "char_key": "annie_winter",
+          "char_state": "annie_winter_wink",
           "position": "right",
           "text_key": "event_new_year_pay_dialogue2_r3_loc",
           "decor_key": "",
@@ -1393,8 +1393,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue2_r4",
-          "char_key": "annie",
-          "char_state": "annie_smile",
+          "char_key": "annie_winter",
+          "char_state": "annie_winter_smile",
           "position": "right",
           "text_key": "event_new_year_pay_dialogue2_r4_loc",
           "decor_key": "",
@@ -1402,8 +1402,8 @@
         },
         {
           "id": "event_new_year_pay_dialogue2_r5",
-          "char_key": "alex",
-          "char_state": "alex_neutral",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_pay_dialogue2_r5_loc",
           "decor_key": "",
@@ -1425,8 +1425,8 @@
       "replicas": [
         {
           "id": "event_new_year_d10_r1",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d10_r1_loc",
           "decor_key": "",
@@ -1434,8 +1434,8 @@
         },
         {
           "id": "event_new_year_d10_r2",
-          "char_key": "anna",
-          "char_state": "anna_fear",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_fear",
           "position": "left",
           "text_key": "event_new_year_d10_r2_loc",
           "decor_key": "",
@@ -1443,8 +1443,8 @@
         },
         {
           "id": "event_new_year_d10_r3",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d10_r3_loc",
           "decor_key": "",
@@ -1452,8 +1452,8 @@
         },
         {
           "id": "event_new_year_d10_r4",
-          "char_key": "jerry",
-          "char_state": "jerry_smile",
+          "char_key": "jerry_winter",
+          "char_state": "jerry_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d10_r4_loc",
           "decor_key": "",
@@ -1470,8 +1470,8 @@
         },
         {
           "id": "event_new_year_d10_r6",
-          "char_key": "lisa",
-          "char_state": "lisa_smile",
+          "char_key": "lisa_winter",
+          "char_state": "lisa_winter_smile",
           "position": "right",
           "text_key": "event_new_year_d10_r6_loc",
           "decor_key": "",
@@ -1507,7 +1507,7 @@
           "trigger_key": "event_new_year"
         }
       ],
-      "award": 25,
+      "award": 15,
       "replicas": [
         {
           "id": "event_new_year_d11_r1",
@@ -1520,8 +1520,8 @@
         },
         {
           "id": "event_new_year_d11_r2",
-          "char_key": "anna",
-          "char_state": "anna_smile",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_smile",
           "position": "left",
           "text_key": "event_new_year_d11_r2_loc",
           "decor_key": "",
@@ -1538,8 +1538,8 @@
         },
         {
           "id": "event_new_year_d11_r4",
-          "char_key": "annie",
-          "char_state": "annie_smile",
+          "char_key": "annie_winter",
+          "char_state": "annie_winter_smile",
           "position": "right",
           "text_key": "event_new_year_d11_r4_loc",
           "decor_key": "gift_sleigh",
@@ -1556,8 +1556,8 @@
         },
         {
           "id": "event_new_year_d11_r6",
-          "char_key": "anna",
-          "char_state": "anna_neutral",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_neutral",
           "position": "left",
           "text_key": "event_new_year_d11_r6_loc",
           "decor_key": "",
@@ -1565,8 +1565,8 @@
         },
         {
           "id": "event_new_year_d11_r7",
-          "char_key": "alex",
-          "char_state": "alex_joy",
+          "char_key": "alex_winter",
+          "char_state": "alex_winter_joy",
           "position": "left",
           "text_key": "event_new_year_d11_r7_loc",
           "decor_key": "",
@@ -1574,8 +1574,8 @@
         },
         {
           "id": "event_new_year_d11_r8",
-          "char_key": "annie",
-          "char_state": "annie_wink",
+          "char_key": "annie_winter",
+          "char_state": "annie_winter_wink",
           "position": "right",
           "text_key": "event_new_year_d11_r8_loc",
           "decor_key": "",
@@ -1583,8 +1583,8 @@
         },
         {
           "id": "event_new_year_d11_r9",
-          "char_key": "henry",
-          "char_state": "henry_neutral",
+          "char_key": "henry_winter",
+          "char_state": "henry_winter_neutral",
           "position": "right",
           "text_key": "event_new_year_d11_r9_loc",
           "decor_key": "",
@@ -1592,8 +1592,8 @@
         },
         {
           "id": "event_new_year_d11_r10",
-          "char_key": "anna",
-          "char_state": "anna_happy",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_happy",
           "position": "left",
           "text_key": "event_new_year_d11_r10_loc",
           "decor_key": "",
@@ -1601,8 +1601,8 @@
         },
         {
           "id": "event_new_year_d11_r11",
-          "char_key": "anna",
-          "char_state": "anna_happy",
+          "char_key": "anna_winter",
+          "char_state": "anna_winter_happy",
           "position": "left",
           "text_key": "event_new_year_d11_r11_loc",
           "decor_key": "",
